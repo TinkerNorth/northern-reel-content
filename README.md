@@ -1,0 +1,84 @@
+# Movie night trivia packs
+
+The Android TV app reads `v1/catalog.json` from this static site. The
+ready-to-serve copy is in [dist](dist/). Its four English packs contain
+138 questions.
+
+| Pack | Questions |
+| --- | ---: |
+| Back to the Future night | 60 |
+| Halloween movie night | 60 |
+| Sample: movie night | 11 |
+| Sample: space explorers | 7 |
+
+Back to the Future night is the quiz for the hour before the feature. Its
+questions cover other family films. Each full-length pack includes all nine
+rounds, with 30 seconds for each question and each answer. The two decks
+were written for children ages 6 to 12. The sample packs demonstrate the
+other looks, audio and portrait options supported by the app.
+
+## Build
+
+Install Python 3.10 or newer with Pillow. Place the original
+`trivia-builder` and [Android source](https://github.com/TinkerNorth/trivia-android)
+beside this checkout, or pass their locations explicitly.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python scripts/build_bundle.py
+```
+
+`--builder-root PATH` supplies the deck JSON and artwork in `spec/` and
+`assets/`. The supplemental photographs and emoji for these decks live in
+this checkout's `assets/`. Each portrait in the build is checked against
+the file hashes in [the attribution list](assets/portrait-attribution.json).
+Update the list and the full licence record when replacing photographs.
+A question's source number becomes its permanent ID within that pack.
+Reordering questions preserves their IDs.
+
+`--android-root PATH` supplies the two sample packs, fonts, notices and
+current `PRIVACY.md`. The hosted movie sample contains eleven supported
+questions. The published Android example also contains a deliberately
+unsupported question and an unavailable optional image for testing
+compatibility. The source example is kept separately in the Android
+repository.
+
+The builder prepares the full site in a temporary directory before
+replacing `dist/`. It checks the previous build manifest and file hashes before replacing any files. Use a new or empty directory with `--out PATH` for a separate build. The complete
+source and licence of every picture are listed in [CREDITS.md](CREDITS.md).
+Photographs are credited on the answer slides. The pause screen credits
+each pack's pictures and licences. Every question also carries a
+`credits` array for readers that expose per-question attribution.
+
+## Play locally
+
+With the Android repository beside this checkout, run the following
+commands in separate terminals.
+
+```sh
+python3 ../trivia-android/scripts/serve_sample_api.py --root dist --port 8798
+```
+
+```sh
+python3 ../trivia-android/scripts/check_trivia_server.py --strict http://127.0.0.1:8798
+adb reverse tcp:8798 tcp:8798
+```
+
+Install a debug build of the Android app, choose
+`http://127.0.0.1:8798` in Settings and select **Start new trivia**.
+Release builds use HTTPS servers.
+
+## Hosting
+
+[Hosting instructions](infra/README.md) cover the private S3 origin,
+CloudFront, certificate and DNS. When the publisher has approved going
+live, run this from the repository root with the actual profile and
+distribution ID.
+
+```sh
+AWS_PROFILE="<profile>" CLOUDFRONT_DISTRIBUTION_ID="<distribution-id>" ./deploy.sh
+```
+
+The checked-in [privacy page](dist/privacy/index.html) is generated from
+the Android policy. Hosting must match its access-logging disclosure.

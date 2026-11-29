@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "sample-space-explorers",
+  "title": "Sample: space explorers",
+  "questionSeconds": 30,
+  "answerSeconds": 25,
+  "theme": "sample-space",
+  "audio": "sample-chime",
+  "credits": [
+    "Astronaut photographs: NASA, public domain, via Wikimedia Commons.",
+    "Orbit illustration: Trivia sample, CC0 1.0.",
+    "Questions, theme art and music: the Trivia sample, public domain (CC0 1.0).",
+    "Display font: Roboto Mono by The Roboto Mono Project Authors, SIL Open Font License 1.1."
+  ],
+  "questions": [
+    {
+      "id": "star-armstrong",
+      "type": "mystery_star",
+      "name": "Neil Armstrong",
+      "clues": [
+        "I was a test pilot and flew the X-15 rocket plane.",
+        "I was the commander of Apollo 11.",
+        "In 1969 I became the first person to walk on the Moon."
+      ],
+      "reveal": "He stepped onto the Moon in July 1969.",
+      "portrait": {
+        "silhouette": "../media/space-neil-armstrong-silhouette-dc8fe17bb2a81b84.png",
+        "cutout": "../media/space-neil-armstrong-cutout-219fb57f9810c1c9.png",
+        "credit": "Photo: NASA, public domain, via Wikimedia Commons"
+      },
+      "questionSeconds": 40,
+      "credits": [
+        "Trivia sample question text, CC0 1.0.",
+        "Neil Armstrong photograph. NASA. Public domain in the United States.",
+        "Source: https://commons.wikimedia.org/wiki/File:Neil_Armstrong_pose.jpg",
+        "Cut-out and silhouette. Repackaged for the Trivia sample."
+      ]
+    },
+    {
+      "id": "star-jemison",
+      "type": "mystery_star",
+      "name": "Mae Jemison",
+      "clues": [
+        "I am a doctor, and I worked in the Peace Corps in West Africa.",
+        "I flew on the Space Shuttle Endeavour in 1992.",
+        "I was the first African American woman to travel to space."
+      ],
+      "reveal": "She studied chemical engineering before she became a doctor.",
+      "portrait": {
+        "cutout": "../media/space-mae-jemison-cutout-ab9c87657c0bebb9.webp",
+        "credit": "Photo: NASA, public domain, via Wikimedia Commons"
+      },
+      "credits": [
+        "Trivia sample question text, CC0 1.0.",
+        "Mae Jemison photograph. NASA. Public domain in the United States.",
+        "Source: https://commons.wikimedia.org/wiki/File:Mae_Carol_Jemison.jpg",
+        "Cut-out. Repackaged for the Trivia sample."
+      ]
+    },
+    {
+      "id": "star-ride",
+      "type": "mystery_star",
+      "name": "Sally Ride",
+      "clues": [
+        "I studied physics at Stanford University.",
+        "I flew on the Space Shuttle Challenger in 1983.",
+        "I was the first American woman in space."
+      ],
+      "reveal": "She flew to space twice, in 1983 and 1984.",
+      "portrait": {
+        "original": "../media/sally-ride-original-8f0d088fe727c3be.webp",
+        "focus": {
+          "x": 0.51,
+          "y": 0.35
+        },
+        "credit": "Photo: NASA, retouched by Coffeeandcrumbs, public domain, via Wikimedia Commons"
+      },
+      "credits": [
+        "Trivia sample question text, CC0 1.0.",
+        "Sally Ride photograph. NASA, retouched by Coffeeandcrumbs. Public domain in the United States.",
+        "Source: https://commons.wikimedia.org/wiki/File:Sally_Ride_(1984).jpg",
+        "Cropped photograph. Repackaged for the Trivia sample."
+      ]
+    },
+    {
+      "id": "star-glenn",
+      "type": "mystery_star",
+      "name": "John Glenn",
+      "clues": [
+        "I served as a United States senator for 24 years.",
+        "In 1998, at the age of 77, I flew on the Space Shuttle Discovery.",
+        "In 1962 I became the first American to orbit the Earth."
+      ],
+      "reveal": "His capsule was called Friendship 7.",
+      "credits": [
+        "Trivia sample question text, CC0 1.0."
+      ]
+    },
+    {
+      "id": "walle-cubes",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In WALL-E, what does the little robot squash into neat cubes?",
+      "options": [
+        "Rocks",
+        "Trash",
+        "Snow",
+        "Toys"
+      ],
+      "answer": 1,
+      "funFact": "WALL-E stands for Waste Allocation Load Lifter: Earth-Class.",
+      "movie": "WALL-E",
+      "credits": [
+        "Trivia sample question text, CC0 1.0."
+      ]
+    },
+    {
+      "id": "stitch-experiment",
+      "type": "true_false",
+      "statement": "In Lilo & Stitch, Stitch is an alien experiment with the number 626.",
+      "answer": true,
+      "funFact": "Lilo finds Stitch at an animal shelter and thinks he is a dog.",
+      "movie": "Lilo & Stitch",
+      "credits": [
+        "Trivia sample question text, CC0 1.0."
+      ]
+    },
+    {
+      "id": "star-orbit",
+      "type": "mystery_star",
+      "name": "Orbit",
+      "clues": [
+        "I show movies aboard a spaceship.",
+        "Two film reels spin above my head.",
+        "My name is the path a planet takes around a star."
+      ],
+      "reveal": "Orbit is the movie projector on the space pack's imaginary spaceship.",
+      "portrait": {
+        "silhouette": "../media/space-orbit-silhouette-ad39b97f1b127b7f.png",
+        "cutout": "../media/space-orbit-cutout-26e4ebfe695fc8ef.webp",
+        "credit": "Illustration: Trivia sample, CC0 1.0"
+      },
+      "credits": [
+        "Trivia sample question text, CC0 1.0.",
+        "Trivia sample artwork, CC0 1.0."
+      ]
+    }
+  ]
+}

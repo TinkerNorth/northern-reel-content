@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Movie night trivia · TinkerNorth</title>
+<style>@font-face { font-family: Inter; font-style: normal; font-weight: 400; font-display: swap; src: url('v1/media/inter-regular-e9dd07a99f356eb3.ttf') format('truetype'); }
+@font-face { font-family: Inter; font-style: normal; font-weight: 700; font-display: swap; src: url('v1/media/inter-bold-f7e89ce044f667e5.ttf') format('truetype'); }
+
+:root { color-scheme: light dark; --paper: #eceff4; --ink: #2e3440; --link: #35566b; --rule: #a4adba; --panel: #e5e9f0; }
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #2e3440; --ink: #eceff4; --link: #88c0d0; --rule: #667387; --panel: #3b4252; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.65 Inter, system-ui, sans-serif; }
+header, main { max-width: 55rem; margin: auto; padding-inline: clamp(1rem, 5vw, 3rem); }
+header { padding-block: 1.1rem; border-bottom: 1px solid var(--rule); }
+main { padding-block: 2rem 4rem; }
+h1, h2, h3 { line-height: 1.22; text-wrap: balance; }
+h1 { font-size: clamp(2rem, 6vw, 3.25rem); margin: 0 0 1.5rem; letter-spacing: -.035em; }
+h2 { font-size: 1.55rem; margin-top: 2.5rem; }
+h3 { font-size: 1.2rem; margin-top: 2rem; }
+p, ul { margin: 0 0 1.25rem; }
+ul { padding-inline-start: 1.5rem; }
+li + li { margin-top: .6rem; }
+a { color: var(--link); text-underline-offset: .18em; }
+a:focus-visible, .table-scroll:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+p, li, td, th { overflow-wrap: anywhere; }
+code { font: .91em ui-monospace, monospace; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 2rem 0; }
+.table-scroll { overflow-x: auto; margin: 1.25rem 0; }
+table { width: 100%; border-collapse: collapse; font-size: .925rem; }
+th, td { border: 1px solid var(--rule); padding: .65rem; text-align: start; vertical-align: top; }
+th { background: var(--panel); }
+th:first-child { width: 29%; }
+@media (max-width: 36rem) { table { min-width: 35rem; } }
+nav ul { margin: 0; list-style: none; padding: 0; }
+nav li + li { margin-top: .65rem; }
+</style></head><body>
+<header><a href="./">TinkerNorth</a></header>
+<main><h1>Movie night trivia</h1>
+<p>Trivia packs for the TinkerNorth Android app. Choose a pack on your TV or phone to play.</p>
+<nav aria-label="Trivia resources"><ul>
+<li><a href="v1/catalog.json">Pack catalog (JSON)</a></li>
+<li><a href="privacy/">Privacy policy</a></li>
+<li><a href="CREDITS.md">Content credits</a></li>
+<li><a href="https://github.com/TinkerNorth/trivia-android">Android app on GitHub</a></li>
+</ul></nav></main></body></html>

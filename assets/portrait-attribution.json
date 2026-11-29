@@ -1,0 +1,242 @@
+{
+  "Dwayne Johnson": {
+    "credit_name": "Eva Rinaldi Celebrity and Live Music Photographer",
+    "source_title": "Dwayne Johnson 2014 (3x4 crop).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dwayne_Johnson_2014_(3x4_crop).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "input_sha256": {
+      "dwayne-johnson-photo.png": "4e67bb45f741e79ebe21e7130c892e875c761d6c95dde8370c368736d158170e",
+      "dwayne-johnson-cutout.png": "5d2e86b32af5b6d3beda9bd5f017d8275c8633d20a92a06215b154eb2b1980a4",
+      "dwayne-johnson-silhouette.png": "19ab07c8c1ec341ffb77cd08b9d11691a9edd268efcc815689d2451e325d2137"
+    }
+  },
+  "Tom Hanks": {
+    "credit_name": "Dick Thomas Johnson",
+    "source_title": "Tom Hanks 2016.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tom_Hanks_2016.jpg",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "input_sha256": {
+      "tom-hanks-photo.png": "4ed74b59d1aa68bbf25f9f37ad375a44ea92c2a85de5582ec91ce4af3f9e8ef1",
+      "tom-hanks-cutout.png": "2384164ec649dda836f942a0acb21220d6fd143df6c811f34b234df165aad2a1",
+      "tom-hanks-silhouette.png": "265b0b727afa17b18f2feb055a04565020199033d88f0a87fe66cc62cb67a8eb"
+    }
+  },
+  "Jack Black": {
+    "credit_name": "Eva Rinaldi",
+    "source_title": "Jack Black 2011 2.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jack_Black_2011_2.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "input_sha256": {
+      "jack-black-photo.png": "3a5ad1223734143dd423fd6ff2b6c77c19841e6b1170e15ff942d4d268f93809",
+      "jack-black-cutout.png": "403af8d36fd7c31c964a94089acfa4d728c56cd7b923236c69dd7faabb8b117e",
+      "jack-black-silhouette.png": "470d3688e1bbadec06c98ac792f915b64898289a541d81e1451b083aa6561b62"
+    }
+  },
+  "Zendaya": {
+    "credit_name": "© Glenn Francis, www.PacificProDigital.com",
+    "source_title": "Zendaya - 2019 by Glenn Francis.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Zendaya_-_2019_by_Glenn_Francis.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "input_sha256": {
+      "zendaya-photo.png": "d969e41bf2655e2f79eb143949125a845f0c707a009feb981dfbda835e5e3098",
+      "zendaya-cutout.png": "5b43704154776aec75130264aa499e4eaf079f132d6f052e0a186270d75741f5",
+      "zendaya-silhouette.png": "7948c82eed2d1d16f6aadef0f63d5879ff46bb84bd33c397886f388c2e755505"
+    }
+  },
+  "Emma Watson": {
+    "credit_name": "David Shankbone",
+    "source_title": "Emma Watson 2012 Shankbone 2.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Emma_Watson_2012_Shankbone_2.JPG",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "input_sha256": {
+      "emma-watson-photo.png": "1d4ffe0325e7972cf7eb73c85be96271f32d3ae9745e7a48f37444f75bf04050",
+      "emma-watson-cutout.png": "35af6497e1cb85ff5154244670f9131da4805c00d107e2b606f65ebe88aeb3ac",
+      "emma-watson-silhouette.png": "4ae4806af4a558730dd20b719f76c35349a47f5a6747f26b2ff0e44d6b11a857"
+    }
+  },
+  "Chris Pratt": {
+    "credit_name": "Dick Thomas Johnson from Tokyo, Japan",
+    "source_title": "Chris Pratt Jurassic World Fallen Kingdom Japan Premiere Red Carpet (3x4 cropped).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chris_Pratt_Jurassic_World_Fallen_Kingdom_Japan_Premiere_Red_Carpet_(3x4_cropped).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "input_sha256": {
+      "chris-pratt-photo.png": "47124f35c58cbba935ca37ee3473ae4592c7ce1deb60af7a5909e52754b47e39",
+      "chris-pratt-cutout.png": "7c6df6fc3e4e2082977be6045cbaf593c90715988ef734c1839ce8f3e72ff317",
+      "chris-pratt-silhouette.png": "9ffcd86b0cca9ab63c8b141cb46ac74f0da19eaa4b811d16a6cb7a1aba09d36e"
+    }
+  },
+  "Jim Carrey": {
+    "credit_name": "SHOWTIME",
+    "source_title": "Jim Carrey 2020 cropped.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jim_Carrey_2020_cropped.jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "input_sha256": {
+      "jim-carrey-photo.png": "f224fa0257f808fa83acabb05667a2f841c23d0f66aec9b2c9589c58a7fd5fc5",
+      "jim-carrey-cutout.png": "8372284c112b8200ba22b9e1b42712c8273999ceda3ebf244f88d1625e72e6a0",
+      "jim-carrey-silhouette.png": "794c0344321602b5038e1a5375ff8dc301af5a83a0c5e20c1e5635a138883c7c"
+    }
+  },
+  "Will Smith": {
+    "credit_name": "Dick Thomas Johnson from Tokyo, Japan",
+    "source_title": "Bright Japan Premiere Red Carpet- Will Smith (38627386855).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bright_Japan_Premiere_Red_Carpet-_Will_Smith_(38627386855).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "input_sha256": {
+      "will-smith-photo.png": "6efdf13fd2842508c0c98a7cf2452cda11d2ebfa9ce979467cbe4605c213eac7",
+      "will-smith-cutout.png": "026f6982a51a6b25023fba1abe46ee65622842ae2ae47717ca272aac005436cb",
+      "will-smith-silhouette.png": "a413873eb132e6a0c173c52798233eb9bec951e4a72ffe00c32fe9cb106b0168"
+    }
+  },
+  "Steve Carell": {
+    "credit_name": "Kevin Paul",
+    "source_title": "Steve Carell - The 40-Year-Old-Virgin.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Steve_Carell_-_The_40-Year-Old-Virgin.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "input_sha256": {
+      "steve-carell-photo.png": "71773935054fb6df5db5e18a211998ee99afb7d3eab32eca8e49a6a0bd933ff1",
+      "steve-carell-cutout.png": "57bdac46a78b0141faef2abb0858fb2a771a3e10435d862fd29c6b16c1972bae",
+      "steve-carell-silhouette.png": "17cc752df9fbda2a49217be086bbb406bedefe8d05cb2e7680eaf3dfad704207"
+    }
+  },
+  "Awkwafina": {
+    "credit_name": "JaceMerlyn",
+    "source_title": "Awkwafina at BAFTAs 2026 04.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Awkwafina_at_BAFTAs_2026_04.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "input_sha256": {
+      "awkwafina-photo.png": "d77988ba52de76d64c6d0fd1bb3bfcd1400e8ef417c3c3a5673fa45e4f4c8eeb",
+      "awkwafina-cutout.png": "caf096d8f4052238e83a41da668b3a33599b5bf6c1e3aff7476e729dc05b042e",
+      "awkwafina-silhouette.png": "cef82b95d5cefeaeb58163d260b1c43e4e4e4a7ecc241805caf0a110a362938d"
+    }
+  },
+  "Adam Sandler": {
+    "credit_name": "Elena Ternovaja",
+    "source_title": "Adam Sandler at Berlinale 2024.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Adam_Sandler_at_Berlinale_2024.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "input_sha256": {
+      "adam-sandler-photo.png": "d5153fc21626b3ab56e59f9ce32f7dbc3d5c0198f3dd488d61bd932fdd6e8d75",
+      "adam-sandler-cutout.png": "c88b2c6cf947faa5756912cb7c389c2550b3559a9cf801446cd6ecc04b3b1698",
+      "adam-sandler-silhouette.png": "754d3a78c44ae419684253b1a7b388d93ac00b57b49c01adc49b74a8cc06eaa7"
+    }
+  },
+  "Selena Gomez": {
+    "credit_name": "Frank Sun / WikiPortraits",
+    "source_title": "Selena Gomez at the 2024 Toronto International Film Festival 3 (Cropped).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_3_(Cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "input_sha256": {
+      "selena-gomez-photo.png": "7bc1aaafa8298a60c8e37372e073a77adeecb4a83014f314b31d0b61f10bea12",
+      "selena-gomez-cutout.png": "9192d387cc98a062a83f8abf4579ffe95c1a2082c64c6cea8d5d611afcdb9ace",
+      "selena-gomez-silhouette.png": "07fb195da80253214fecc04ffe33a1d9fa7561eb3022266956cae7ff1c543598"
+    }
+  },
+  "Jenna Ortega": {
+    "credit_name": "Harald Krichel",
+    "source_title": "Jenna Ortega-63792 (cropped).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jenna_Ortega-63792_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "input_sha256": {
+      "jenna-ortega-photo.png": "f09f809b2f7dfd6730aaa84b466199470d9633683953827987c9153d4a83ae8b",
+      "jenna-ortega-cutout.png": "4e55cb36870efb6f6e9531428a7270cfefaa01133c5cbfc3f46636e722b38392",
+      "jenna-ortega-silhouette.png": "beba81e524bf9ca2d36dcf874d1743fd1d0eb9ebe10e47ff9e0a364f88eb0e95"
+    }
+  },
+  "Owen Wilson": {
+    "credit_name": "aphrodite-in-nyc from new york city",
+    "source_title": "P1080145 (15297064969).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:P1080145_(15297064969).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "input_sha256": {
+      "owen-wilson-photo.png": "2d2340119496a7961a12e96b81d3aa0394a00496627af1d2324e4aee99ce1607",
+      "owen-wilson-cutout.png": "7691a955c6cfe3142130d7736acb617b74b564dd2c0890d4a5f286c36fed3575",
+      "owen-wilson-silhouette.png": "8d2309e6a995e032121bde7f511f686b95e9912486b49e76c27f18ae6019d635"
+    }
+  },
+  "Catherine O'Hara": {
+    "credit_name": "John Sears / WikiPortraits",
+    "source_title": "Catherine O'Hara at the 2024 Toronto International Film Festival (cropped).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "input_sha256": {
+      "catherine-ohara-photo.png": "ab3ff2dae78a0117ccb7a31867dc67c2ebe7ed3c280f5dcba4007c68a410da1d",
+      "catherine-ohara-cutout.png": "18accb9601572de21f10b79f9a8192b6ab01d9522fd539da1b7a832f743f5024",
+      "catherine-ohara-silhouette.png": "836ea2d4b63a652d558e847fd045449c69f70a0a76a29cd16af82f8c12a92bf3"
+    }
+  },
+  "Jamie Lee Curtis": {
+    "credit_name": "Gabriel Hutchinson / WikiPortraits",
+    "source_title": "2025 Jamie Lee Curtis (cropped).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2025_Jamie_Lee_Curtis_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "input_sha256": {
+      "jamie-lee-curtis-photo.png": "ac20170468c4b0f68a16e55442778e11f64fefb85a2b98a40add919996434167",
+      "jamie-lee-curtis-cutout.png": "7f91b37d2d822410d70f42ca648f4724055a3fd666a340e56b8c567dc8da0dd6",
+      "jamie-lee-curtis-silhouette.png": "f6ea17f986e25dd62c23ec501825bce42ff9424a9bbd7fabc3ac138d455df614"
+    }
+  },
+  "Paul Rudd": {
+    "credit_name": "Bryan Berlin",
+    "source_title": "Paul Rudd at the 2026 New York Film Festival-003.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Rudd_at_the_2026_New_York_Film_Festival-003.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "input_sha256": {
+      "paul-rudd-photo.png": "b22f32400244f324ea199d44357c138dbb5c7d5e1bd4a467992e0c755d099b48",
+      "paul-rudd-cutout.png": "312f6e9813b1dc1975f9c46812173b84c820adea1d5e2d5966de1283dc9a10c5",
+      "paul-rudd-silhouette.png": "201ca737b4d1ccc1adbf58bafce8499c1e2f03d81a4c70616539c8b7ba32af59"
+    }
+  },
+  "Anne Hathaway": {
+    "credit_name": "Harald Krichel",
+    "source_title": "Anne Hathaway-68408 (cropped).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anne_Hathaway-68408_(cropped).jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "input_sha256": {
+      "anne-hathaway-photo.png": "fa08256590c86ce873d42c65d8a111d26fcd956b34b3b75bff1898832bb19cd2",
+      "anne-hathaway-cutout.png": "8d33d0a3ba72ffaa3fd58ad01ef2b079533a880fe784edb135c0b3c8a799da2c",
+      "anne-hathaway-silhouette.png": "27496c95daa778ea2bc145b30c90022c9a16ccdc652215c955a202a0eb3eeccd"
+    }
+  },
+  "Michael Keaton": {
+    "credit_name": "Harald Krichel",
+    "source_title": "Michael Keaton-63916 (cropped).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Keaton-63916_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "input_sha256": {
+      "michael-keaton-photo.png": "f1c62c9857543aace31e83e04b5701fa1cabc5a1bd0b8c1a533a353c0244967b",
+      "michael-keaton-cutout.png": "2f7504667d88317d5c89e987d7edbc42736103aa880ed3b9027c9c481bb03af4",
+      "michael-keaton-silhouette.png": "412f976cf14c6d80799867fed2925ff8edfa2a4316389a1f10777ddb4df92504"
+    }
+  },
+  "Bette Midler": {
+    "credit_name": "Shawn Miller / Library of Congress (Library of Congress Life)",
+    "source_title": "Bette Midler 2021 Kennedy Center Honors (cropped).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bette_Midler_2021_Kennedy_Center_Honors_(cropped).jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "input_sha256": {
+      "bette-midler-photo.png": "3c851b000184e2cdee88ecf376ed280ac88c60ea82461d2fb81d21a021c61f98",
+      "bette-midler-cutout.png": "e9af12178ec86c380f658842ab9931611a1d5a9d72f029252ae42adb6f6d2169",
+      "bette-midler-silhouette.png": "1146ca84f79a75e05cdd46d56d6a12df5f0c3db86bd6f3c2d8c60b074c3421f2"
+    }
+  }
+}

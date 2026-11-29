@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "defaults": {
+    "theme": "tinkernorth",
+    "audio": "sneaky-snitch"
+  },
+  "packs": [
+    {
+      "id": "back-to-the-future-night",
+      "title": "Back to the Future night",
+      "description": "A family movie quiz to play before Back to the Future. Guess the films, fill in the lines and name the mystery stars.",
+      "url": "packs/back-to-the-future-night.json",
+      "questionCount": 60,
+      "language": "en",
+      "audience": "Ages 6 to 12",
+      "cover": "media/back-to-the-future-night-cover-70ef61d752fe5aeb.webp"
+    },
+    {
+      "id": "halloween-night",
+      "title": "Halloween movie night",
+      "description": "Match the monsters, untangle movie titles and name the stars in a family Halloween quiz.",
+      "url": "packs/halloween-night.json",
+      "questionCount": 60,
+      "language": "en",
+      "audience": "Ages 6 to 12",
+      "cover": "media/halloween-night-cover-88ffa4ee8d23dea0.webp"
+    },
+    {
+      "id": "sample-movie-night",
+      "title": "Sample: movie night",
+      "description": "One question of every kind about well-known family films, to try the app with.",
+      "url": "packs/sample-movie-night.json",
+      "questionCount": 11,
+      "language": "en",
+      "audience": "Ages 6 and up",
+      "cover": "media/movie-night-cover-5fa936340a19eb28.png",
+      "updated": "2026-10-17"
+    },
+    {
+      "id": "sample-space-explorers",
+      "title": "Sample: space explorers",
+      "description": "Meet Orbit the projector, guess the space pioneers and play two movie rounds.",
+      "url": "packs/sample-space-explorers.json",
+      "questionCount": 7,
+      "language": "en",
+      "audience": "Ages 8 and up",
+      "cover": "media/space-cover-e18a4da817ce5a7f.png",
+      "theme": "sample-space",
+      "audio": "sample-chime",
+      "updated": "2026-11-29"
+    }
+  ],
+  "themes": [
+    {
+      "id": "sample-space",
+      "name": "Sample space",
+      "colors": {
+        "background": "#0B1026",
+        "backgroundGradientEnd": "#1B1F4A",
+        "surface": "#1C2350",
+        "surfaceStroke": "#2E3A78",
+        "onBackground": "#F5F3FF",
+        "onSurface": "#F5F3FF",
+        "muted": "#A9B1D6",
+        "accent": "#FFB547",
+        "onAccent": "#0B1026",
+        "correct": "#5EE6A8",
+        "onCorrect": "#0B1026",
+        "incorrect": "#FF6B81",
+        "onIncorrect": "#0B1026",
+        "options": [
+          "#FF8C61",
+          "#6C8CFF",
+          "#4FD1C5",
+          "#FFD166"
+        ],
+        "timerQuestion": "#FFD166",
+        "timerAnswer": "#5EE6A8",
+        "timerTrack": "#1C2350",
+        "silhouette": "#0B1026",
+        "silhouetteBackdrop": "#FFD166",
+        "rounds": {
+          "standard": "#6C8CFF",
+          "odd_one_out": "#C792EA",
+          "where_in_the_world": "#4FD1C5",
+          "who_said_it": "#89A4FF",
+          "true_false": "#FF8C61",
+          "finish_the_line": "#E0E4FF",
+          "mixed_up_title": "#7F6CFF",
+          "emoji": "#FFD166",
+          "mystery_star": "#FF6B81"
+        }
+      },
+      "glowAlpha": 0.3,
+      "fonts": {
+        "display": "media/fonts-space-display-81bee912c20f7ebd.ttf"
+      },
+      "backgrounds": {
+        "default": "media/sample-space-starfield-6af66a6717029a57.png"
+      },
+      "decorations": [
+        "media/sample-space-star-97cef9d79983f88b.png"
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "id": "sample-chime",
+      "title": "Sample chime",
+      "artist": "The Trivia sample",
+      "url": "media/audio-sample-chime-9ebe923d87bbb5d7.ogg",
+      "license": "CC0 1.0",
+      "attribution": "Sample chime, synthesised for the Trivia sample server. Public domain (CC0 1.0).",
+      "gainDb": -3
+    }
+  ]
+}

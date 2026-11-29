@@ -1,0 +1,1110 @@
+{
+  "schemaVersion": 1,
+  "id": "back-to-the-future-night",
+  "title": "Back to the Future night",
+  "credits": [
+    "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/",
+    "Cover: Twemoji on a coloured background, CC BY 4.0.",
+    "Portraits have been resized, cropped, cut out and converted to WebP. Each derivative keeps its source licence.",
+    "Dwayne Johnson. Photo: Eva Rinaldi Celebrity and Live Music Photographer, CC BY-SA 2.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Dwayne_Johnson_2014_(3x4_crop).jpg",
+    "https://creativecommons.org/licenses/by-sa/2.0/",
+    "Tom Hanks. Photo: Dick Thomas Johnson, CC BY-SA 2.5, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Tom_Hanks_2016.jpg",
+    "https://creativecommons.org/licenses/by-sa/2.5/",
+    "Jack Black. Photo: Eva Rinaldi, CC BY-SA 2.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Jack_Black_2011_2.jpg",
+    "https://creativecommons.org/licenses/by-sa/2.0/",
+    "Zendaya. Photo: © Glenn Francis, www.PacificProDigital.com, CC BY-SA 4.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Zendaya_-_2019_by_Glenn_Francis.jpg",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "Emma Watson. Photo: David Shankbone, CC BY 3.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Emma_Watson_2012_Shankbone_2.JPG",
+    "https://creativecommons.org/licenses/by/3.0/",
+    "Chris Pratt. Photo: Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Chris_Pratt_Jurassic_World_Fallen_Kingdom_Japan_Premiere_Red_Carpet_(3x4_cropped).jpg",
+    "https://creativecommons.org/licenses/by/2.0/",
+    "Jim Carrey. Photo: SHOWTIME, CC BY 3.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Jim_Carrey_2020_cropped.jpg",
+    "https://creativecommons.org/licenses/by/3.0/",
+    "Will Smith. Photo: Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Bright_Japan_Premiere_Red_Carpet-_Will_Smith_(38627386855).jpg",
+    "https://creativecommons.org/licenses/by/2.0/",
+    "Steve Carell. Photo: Kevin Paul, CC BY 4.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Steve_Carell_-_The_40-Year-Old-Virgin.jpg",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "Awkwafina. Photo: JaceMerlyn, CC BY-SA 4.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Awkwafina_at_BAFTAs_2026_04.jpg",
+    "https://creativecommons.org/licenses/by-sa/4.0/"
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In E.T., what candy does Elliott use to lure E.T. into his house?",
+      "options": [
+        "Popcorn",
+        "Jelly beans",
+        "Reese's Pieces",
+        "Chocolate chips"
+      ],
+      "answer": 2,
+      "movie": "E.T. the Extra-Terrestrial",
+      "funFact": "M&M's said no to the movie, so Reese's Pieces got the part instead.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "mystery_star",
+      "name": "Dwayne Johnson",
+      "clues": [
+        "He voices Krypto, a dog with superpowers.",
+        "He's a hero inside the Jumanji video game.",
+        "He voices Maui the demigod in Moana."
+      ],
+      "reveal": "He voices Maui in Moana and Moana 2.",
+      "portrait": {
+        "silhouette": "../media/dwayne-johnson-silhouette-5465266319bae57e.webp",
+        "cutout": "../media/dwayne-johnson-cutout-ada6fa1f800c8f92.webp",
+        "original": "../media/dwayne-johnson-photo-f49ec5933a0bdd9a.webp",
+        "credit": "Photo: Eva Rinaldi Celebrity and Live Music Photographer, CC BY-SA 2.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Eva Rinaldi Celebrity and Live Music Photographer, CC BY-SA 2.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Dwayne_Johnson_2014_(3x4_crop).jpg",
+        "CC BY-SA 2.0: https://creativecommons.org/licenses/by-sa/2.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Moana",
+      "funFact": "As Maui he sings 'You're Welcome' and 'Can I Get a Chee Hoo?' in Moana 2."
+    },
+    {
+      "id": "q03",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Inside Out 2, what sport is Riley trying out for at camp?",
+      "options": [
+        "Soccer",
+        "Hockey",
+        "Gymnastics",
+        "Basketball"
+      ],
+      "answer": 1,
+      "movie": "Inside Out 2",
+      "funFact": "Inside Out 2 added four new emotions: Anxiety, Envy, Embarrassment and Ennui.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "emoji",
+      "emoji": "🏠🎄🍕😱",
+      "images": [
+        "../media/twemoji-1f3e0-5c52cd64a7a9f2dd.png",
+        "../media/twemoji-1f384-2e66faff664c0dc7.png",
+        "../media/twemoji-1f355-566c241cd28b325c.png",
+        "../media/twemoji-1f631-b0e0beed1fb80e74.png"
+      ],
+      "answer": "Home Alone",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "Home Alone",
+      "funFact": "Kevin orders 'a lovely cheese pizza, just for me' and eats it all."
+    },
+    {
+      "id": "q05",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Paddington 2, what gift does Paddington save up to buy for Aunt Lucy?",
+      "options": [
+        "A red rain hat",
+        "A jar of marmalade",
+        "A pop-up book",
+        "A train ticket"
+      ],
+      "answer": 2,
+      "movie": "Paddington 2",
+      "funFact": "In prison, Paddington wins over grumpy cook Knuckles McGinty with marmalade sandwiches.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q06",
+      "type": "true_false",
+      "statement": "In Sonic the Hedgehog 3, Shadow the Hedgehog is voiced by Keanu Reeves.",
+      "answer": true,
+      "movie": "Sonic the Hedgehog 3",
+      "funFact": "Shadow first appeared in the 2001 game Sonic Adventure 2, 23 years before the film.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In The Goonies, what are the kids hunting for under their town?",
+      "options": [
+        "A time machine",
+        "Pirate treasure",
+        "A dinosaur bone",
+        "A lost puppy"
+      ],
+      "answer": 1,
+      "movie": "The Goonies",
+      "funFact": "The treasure belonged to a pirate with a great name: One-Eyed Willy.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "mystery_star",
+      "name": "Tom Hanks",
+      "clues": [
+        "He played Geppetto in Disney's Pinocchio.",
+        "He's the Conductor on the Polar Express.",
+        "He's the voice of Woody the cowboy."
+      ],
+      "reveal": "He voices Woody in the Toy Story movies.",
+      "portrait": {
+        "silhouette": "../media/tom-hanks-silhouette-3804048ee3368d95.webp",
+        "cutout": "../media/tom-hanks-cutout-09f9003a42457b4a.webp",
+        "original": "../media/tom-hanks-photo-5651fd633c09ba25.webp",
+        "credit": "Photo: Dick Thomas Johnson, CC BY-SA 2.5, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Dick Thomas Johnson, CC BY-SA 2.5, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Tom_Hanks_2016.jpg",
+        "CC BY-SA 2.5: https://creativecommons.org/licenses/by-sa/2.5/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Toy Story",
+      "funFact": "He first voiced Woody in Toy Story in 1995."
+    },
+    {
+      "id": "q09",
+      "type": "multiple_choice",
+      "round": "odd_one_out",
+      "prompt": "Which of these is not one of Snow White's seven dwarfs?",
+      "options": [
+        "Sneezy",
+        "Bashful",
+        "Grumpy",
+        "Lazy"
+      ],
+      "answer": 3,
+      "movie": "Snow White and the Seven Dwarfs",
+      "funFact": "The seven are Doc, Grumpy, Happy, Sleepy, Bashful, Sneezy and Dopey.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "finish_the_line",
+      "line": "Ogres are like ____.",
+      "answer": "onions",
+      "fullLine": "Ogres are like onions.",
+      "speaker": "Shrek",
+      "movie": "Shrek",
+      "funFact": "Shrek means ogres have layers. Donkey wishes he'd said cakes: 'Everybody loves cakes!'",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Harry Potter, what is the name of Harry's pet owl?",
+      "options": [
+        "Errol",
+        "Crookshanks",
+        "Fawkes",
+        "Hedwig"
+      ],
+      "answer": 3,
+      "movie": "Harry Potter and the Sorcerer's Stone",
+      "funFact": "Hedwig is a snowy owl, and several real owls shared the role.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "emoji",
+      "emoji": "🎈🎈🏠🐶🦜",
+      "images": [
+        "../media/twemoji-1f388-576df5bf869d677c.png",
+        "../media/twemoji-1f388-576df5bf869d677c.png",
+        "../media/twemoji-1f3e0-5c52cd64a7a9f2dd.png",
+        "../media/twemoji-1f436-2b1e1f93e2c1ba6f.png",
+        "../media/twemoji-1f99c-84b8a0576c7937c8.png"
+      ],
+      "answer": "Up",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "Up",
+      "funFact": "Kevin the giant colorful bird is actually a girl: a mom protecting her chicks."
+    },
+    {
+      "id": "q13",
+      "type": "multiple_choice",
+      "round": "where_in_the_world",
+      "prompt": "Where in the world does Lilo & Stitch take place?",
+      "options": [
+        "Florida",
+        "Hawaii",
+        "Jamaica",
+        "Fiji"
+      ],
+      "answer": 1,
+      "movie": "Lilo & Stitch",
+      "funFact": "Lilo lives on the island of Kauai, and the 2025 live-action movie was filmed there too.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "mystery_star",
+      "name": "Jack Black",
+      "clues": [
+        "He plays Steve in A Minecraft Movie.",
+        "He voices Bowser and sings 'Peaches'.",
+        "He's the voice of Po, the Kung Fu Panda."
+      ],
+      "reveal": "He voices Po in Kung Fu Panda.",
+      "portrait": {
+        "silhouette": "../media/jack-black-silhouette-481f2d4138efbc79.webp",
+        "cutout": "../media/jack-black-cutout-e294e2ee561dd9a8.webp",
+        "original": "../media/jack-black-photo-0dd4ee140f5aa43f.webp",
+        "credit": "Photo: Eva Rinaldi, CC BY-SA 2.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Eva Rinaldi, CC BY-SA 2.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Jack_Black_2011_2.jpg",
+        "CC BY-SA 2.0: https://creativecommons.org/licenses/by-sa/2.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Kung Fu Panda",
+      "funFact": "'Steve's Lava Chicken' is 34 seconds long: the shortest song ever to chart."
+    },
+    {
+      "id": "q15",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "How does Mary Poppins arrive at the Banks family's house?",
+      "options": [
+        "By flying umbrella",
+        "On a broomstick",
+        "In a hot air balloon",
+        "Through the chimney"
+      ],
+      "answer": 0,
+      "movie": "Mary Poppins",
+      "funFact": "Julie Andrews won the Best Actress Oscar for her very first movie role.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q16",
+      "type": "true_false",
+      "statement": "In Spider-Man: Into the Spider-Verse, one of the Spider-heroes is a cartoon pig.",
+      "answer": true,
+      "movie": "Spider-Man: Into the Spider-Verse",
+      "funFact": "Spider-Ham, aka Peter Porker, was a spider who got bitten by a radioactive pig.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "multiple_choice",
+      "round": "who_said_it",
+      "prompt": "Just keep swimming, just keep swimming!",
+      "options": [
+        "Dory",
+        "Nemo",
+        "Marlin",
+        "Crush"
+      ],
+      "answer": 0,
+      "movie": "Finding Nemo",
+      "funFact": "Dory sings it while towing Marlin along. Ellen DeGeneres is her voice.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q18",
+      "type": "emoji",
+      "emoji": "🍄🔧🏰🐢",
+      "images": [
+        "../media/twemoji-1f344-8a5eca70235e0687.png",
+        "../media/twemoji-1f527-bdfb73d76f34bd32.png",
+        "../media/twemoji-1f3f0-1b6820dd88828813.png",
+        "../media/twemoji-1f422-6dd88c0a0355c0a0.png"
+      ],
+      "answer": "The Super Mario Bros. Movie",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "The Super Mario Bros. Movie",
+      "funFact": "In the movie, Mario and Luigi run a brand-new plumbing business in Brooklyn."
+    },
+    {
+      "id": "q19",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In How to Train Your Dragon, what kind of dragon is Toothless?",
+      "options": [
+        "Night Fury",
+        "Deadly Nadder",
+        "Gronckle",
+        "Monstrous Nightmare"
+      ],
+      "answer": 0,
+      "movie": "How to Train Your Dragon",
+      "funFact": "A live-action How to Train Your Dragon flew into theaters in 2025.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q20",
+      "type": "mystery_star",
+      "name": "Zendaya",
+      "clues": [
+        "She's Lola Bunny in the new Space Jam.",
+        "She starred in Disney's Shake It Up.",
+        "She plays MJ in the Spider-Man movies."
+      ],
+      "reveal": "She plays MJ in the Spider-Man movies.",
+      "portrait": {
+        "silhouette": "../media/zendaya-silhouette-10809c5dc0d1b191.webp",
+        "cutout": "../media/zendaya-cutout-738b8a45cd26ea16.webp",
+        "original": "../media/zendaya-photo-8d957a7f1fc3cd59.webp",
+        "credit": "Photo: © Glenn Francis, www.PacificProDigital.com, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: © Glenn Francis, www.PacificProDigital.com, CC BY-SA 4.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Zendaya_-_2019_by_Glenn_Francis.jpg",
+        "CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Spider-Man: Homecoming",
+      "funFact": "She was only 14 when Shake It Up made her a Disney Channel star."
+    },
+    {
+      "id": "q21",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Night at the Museum, what makes the exhibits come alive every night?",
+      "options": [
+        "A magic golden tablet",
+        "A full moon",
+        "A wizard's spell",
+        "A secret potion"
+      ],
+      "answer": 0,
+      "movie": "Night at the Museum",
+      "funFact": "Larry's tiny cowboy pal Jedediah is voiced and played by Owen Wilson.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q22",
+      "type": "mixed_up_title",
+      "title": "WRECK IT RALPH",
+      "hint": "A video-game bad guy who wants to be a hero",
+      "movie": "WRECK IT RALPH",
+      "funFact": "Sugar Rush, the candy racing game Vanellope lives in, was invented just for the movie.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q23",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Ghostbusters, what do the team wear on their backs to catch ghosts?",
+      "options": [
+        "Jetpacks",
+        "Vacuum bags",
+        "Butterfly nets",
+        "Proton packs"
+      ],
+      "answer": 3,
+      "movie": "Ghostbusters",
+      "funFact": "The Ghostbusters' firehouse headquarters is a real fire station in New York.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q24",
+      "type": "finish_the_line",
+      "line": "Do you want to build a ____?",
+      "answer": "snowman",
+      "fullLine": "Do you want to build a snowman?",
+      "speaker": "Anna",
+      "movie": "Frozen",
+      "funFact": "Anna sings it to Elsa's closed door as the years go by, but gets no answer.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q25",
+      "type": "multiple_choice",
+      "round": "odd_one_out",
+      "prompt": "Which of these is not a member of the Furious Five in Kung Fu Panda?",
+      "options": [
+        "Tigress",
+        "Mantis",
+        "Shifu",
+        "Viper"
+      ],
+      "answer": 2,
+      "movie": "Kung Fu Panda",
+      "funFact": "Master Shifu is their teacher. The Five are Tigress, Monkey, Mantis, Viper and Crane.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q26",
+      "type": "mystery_star",
+      "name": "Emma Watson",
+      "clues": [
+        "She voiced Princess Pea in Despereaux.",
+        "She played Belle in Beauty and the Beast.",
+        "She's the witch who says 'It's leviOsa!'"
+      ],
+      "reveal": "She plays Hermione Granger in the Harry Potter films.",
+      "portrait": {
+        "silhouette": "../media/emma-watson-silhouette-2e1691903e6d64e5.webp",
+        "cutout": "../media/emma-watson-cutout-0a5675c77e2a903a.webp",
+        "original": "../media/emma-watson-photo-9746c5933e574c61.webp",
+        "credit": "Photo: David Shankbone, CC BY 3.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: David Shankbone, CC BY 3.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Emma_Watson_2012_Shankbone_2.JPG",
+        "CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Harry Potter and the Sorcerer's Stone",
+      "funFact": "She was just nine years old when she was cast as Hermione."
+    },
+    {
+      "id": "q27",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Wicked, what color is Elphaba's skin?",
+      "options": [
+        "Purple",
+        "Green",
+        "Silver",
+        "Bright blue"
+      ],
+      "answer": 1,
+      "movie": "Wicked",
+      "funFact": "Wicked is a prequel to The Wizard of Oz, set before Dorothy ever lands there.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q28",
+      "type": "emoji",
+      "emoji": "🍫🎫🎩🏭",
+      "images": [
+        "../media/twemoji-1f36b-33eaee073d457051.png",
+        "../media/twemoji-1f3ab-615afba4edbfb58a.png",
+        "../media/twemoji-1f3a9-c57949d324b40fdd.png",
+        "../media/twemoji-1f3ed-aa8bf7acd9346248.png"
+      ],
+      "answer": "Willy Wonka & the Chocolate Factory",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "Willy Wonka & the Chocolate Factory",
+      "funFact": "Only five Golden Tickets are hidden in Wonka bars in the entire world."
+    },
+    {
+      "id": "q29",
+      "type": "multiple_choice",
+      "round": "where_in_the_world",
+      "prompt": "In Finding Nemo, which city is Nemo taken to after he is caught?",
+      "options": [
+        "Tokyo",
+        "Rio de Janeiro",
+        "Sydney",
+        "Los Angeles"
+      ],
+      "answer": 2,
+      "movie": "Finding Nemo",
+      "funFact": "The address on the diver's mask reads 'P. Sherman, 42 Wallaby Way, Sydney.'",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q30",
+      "type": "true_false",
+      "statement": "In The Lion King, Timon is a warthog and Pumbaa is a meerkat.",
+      "answer": false,
+      "movie": "The Lion King",
+      "funFact": "Sneaky swap! Timon is the meerkat and Pumbaa is the big, gassy warthog.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q31",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In The Wizard of Oz, what color are Dorothy's magic slippers?",
+      "options": [
+        "Ruby red",
+        "Silver",
+        "Emerald green",
+        "Sparkly gold"
+      ],
+      "answer": 0,
+      "movie": "The Wizard of Oz",
+      "funFact": "In the original book they were silver. Red popped more in color film.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q32",
+      "type": "mystery_star",
+      "name": "Chris Pratt",
+      "clues": [
+        "He voices Garfield, the lasagna-loving cat.",
+        "He's Emmet in The Lego Movie.",
+        "He's the voice of Mario in the Mario movie."
+      ],
+      "reveal": "He voices Mario and Garfield.",
+      "portrait": {
+        "silhouette": "../media/chris-pratt-silhouette-5d45bd0884fb834d.webp",
+        "cutout": "../media/chris-pratt-cutout-836b086e670c9701.webp",
+        "original": "../media/chris-pratt-photo-4ee787236b1e8494.webp",
+        "credit": "Photo: Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Chris_Pratt_Jurassic_World_Fallen_Kingdom_Japan_Premiere_Red_Carpet_(3x4_cropped).jpg",
+        "CC BY 2.0: https://creativecommons.org/licenses/by/2.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "The Super Mario Bros. Movie",
+      "funFact": "Before acting, he waited tables at a shrimp restaurant in Hawaii."
+    },
+    {
+      "id": "q33",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In The Wild Robot, what baby animal does the robot Roz raise as her own?",
+      "options": [
+        "A fox kit",
+        "A bear cub",
+        "An otter pup",
+        "A gosling"
+      ],
+      "answer": 3,
+      "movie": "The Wild Robot",
+      "funFact": "Roz names the gosling Brightbill and must teach him to fly south before winter.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q34",
+      "type": "finish_the_line",
+      "line": "E.T. phone ____.",
+      "answer": "home",
+      "fullLine": "E.T. phone home.",
+      "speaker": "E.T.",
+      "movie": "E.T. the Extra-Terrestrial",
+      "funFact": "Drew Barrymore, who played little Gertie, was just six years old when E.T. was filmed.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q35",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Moana 2, what is the name of Moana's little sister?",
+      "options": [
+        "Tala",
+        "Sina",
+        "Simea",
+        "Matangi"
+      ],
+      "answer": 2,
+      "movie": "Moana 2",
+      "funFact": "Moana 2 started out as a Disney+ TV series before becoming a big movie.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q36",
+      "type": "emoji",
+      "emoji": "🐰🦊🚓🦥",
+      "images": [
+        "../media/twemoji-1f430-07d4ebe2dd42de43.png",
+        "../media/twemoji-1f98a-43b57668d9b9b348.png",
+        "../media/twemoji-1f693-86fced9c0a9d2ba1.png",
+        "../media/twemoji-1f9a5-51a07f97f12c7f51.png"
+      ],
+      "answer": "Zootopia",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "Zootopia",
+      "funFact": "Flash the super-slow sloth from the DMV turns out to be a speed-loving street racer."
+    },
+    {
+      "id": "q37",
+      "type": "multiple_choice",
+      "round": "who_said_it",
+      "prompt": "Do. Or do not. There is no try.",
+      "options": [
+        "Darth Vader",
+        "Chewbacca",
+        "Yoda",
+        "R2-D2"
+      ],
+      "answer": 2,
+      "movie": "Star Wars",
+      "funFact": "Yoda says it while training Luke in the swamps of Dagobah in The Empire Strikes Back.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q38",
+      "type": "mystery_star",
+      "name": "Jim Carrey",
+      "clues": [
+        "He's the voice of Horton the elephant.",
+        "He's the green grump who stole Christmas.",
+        "He's Dr. Robotnik in the Sonic movies."
+      ],
+      "reveal": "He plays the Grinch and Sonic's Dr. Robotnik.",
+      "portrait": {
+        "silhouette": "../media/jim-carrey-silhouette-12f690d7aafe39ae.webp",
+        "cutout": "../media/jim-carrey-cutout-f42ad56ed9212e5e.webp",
+        "original": "../media/jim-carrey-photo-3672855f6faef320.webp",
+        "credit": "Photo: SHOWTIME, CC BY 3.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: SHOWTIME, CC BY 3.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Jim_Carrey_2020_cropped.jpg",
+        "CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Sonic the Hedgehog",
+      "funFact": "His Grinch suit was made of itchy yak hair dyed green, and the makeup took hours a day."
+    },
+    {
+      "id": "q39",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In The Karate Kid, what chore does Mr. Miyagi make Daniel repeat?",
+      "options": [
+        "Mow the lawn",
+        "Walk the dog",
+        "Wash the windows",
+        "Wax the car"
+      ],
+      "answer": 3,
+      "movie": "The Karate Kid",
+      "funFact": "Pat Morita earned an Oscar nomination for playing Mr. Miyagi.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q40",
+      "type": "true_false",
+      "statement": "Shrek lives in a grand castle at the top of a hill.",
+      "answer": false,
+      "movie": "Shrek",
+      "funFact": "Shrek loves his muddy swamp, until fairy-tale creatures move in and ruin it.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q41",
+      "type": "multiple_choice",
+      "round": "odd_one_out",
+      "prompt": "Which of these is not a member of the Madrigal family in Encanto?",
+      "options": [
+        "Miguel",
+        "Luisa",
+        "Isabela",
+        "Antonio"
+      ],
+      "answer": 0,
+      "movie": "Encanto",
+      "funFact": "Miguel is the guitar-playing hero of a different movie: Pixar's Coco.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q42",
+      "type": "mixed_up_title",
+      "title": "THE INCREDIBLES",
+      "hint": "A super-powered family in matching red suits",
+      "movie": "THE INCREDIBLES",
+      "funFact": "In Incredibles 2, Elastigirl takes the hero job while Bob stays home with baby Jack-Jack.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q43",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Honey, I Shrunk the Kids, what shrinks the kids by accident?",
+      "options": [
+        "Dad's shrink ray",
+        "A magic potion",
+        "A lightning bolt",
+        "A vacuum cleaner"
+      ],
+      "answer": 0,
+      "movie": "Honey, I Shrunk the Kids",
+      "funFact": "The tiny kids ride across the yard on a friendly ant they name Antie.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q44",
+      "type": "mystery_star",
+      "name": "Will Smith",
+      "clues": [
+        "He voiced a spy turned into a pigeon.",
+        "He's Oscar the fish in Shark Tale.",
+        "He's the blue Genie in the 2019 Aladdin."
+      ],
+      "reveal": "He plays the Genie in the 2019 live-action Aladdin.",
+      "portrait": {
+        "silhouette": "../media/will-smith-silhouette-6ca2fca51aed1fd7.webp",
+        "cutout": "../media/will-smith-cutout-fe0a64b7fd8bdbc0.webp",
+        "original": "../media/will-smith-photo-09a09d9059955b3c.webp",
+        "credit": "Photo: Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Bright_Japan_Premiere_Red_Carpet-_Will_Smith_(38627386855).jpg",
+        "CC BY 2.0: https://creativecommons.org/licenses/by/2.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Aladdin",
+      "funFact": "As the Genie he raps 'Friend Like Me', and he sang the Men in Black theme song too."
+    },
+    {
+      "id": "q45",
+      "type": "multiple_choice",
+      "round": "where_in_the_world",
+      "prompt": "In Madagascar, which city's zoo do the animals live in before their adventure?",
+      "options": [
+        "London",
+        "Paris",
+        "Sydney",
+        "New York City"
+      ],
+      "answer": 3,
+      "movie": "Madagascar",
+      "funFact": "Their home is the real Central Park Zoo, right in the middle of Manhattan.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q46",
+      "type": "emoji",
+      "emoji": "⛏️🧱🟩🐷",
+      "images": [
+        "../media/twemoji-26cf-071cb24d9585bbe1.png",
+        "../media/twemoji-1f9f1-ba73d83ddd678296.png",
+        "../media/twemoji-1f7e9-48a5608aa75136cd.png",
+        "../media/twemoji-1f437-67afe3a7ea8c35ed.png"
+      ],
+      "answer": "A Minecraft Movie",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "A Minecraft Movie",
+      "funFact": "A Minecraft Movie was filmed far away in New Zealand."
+    },
+    {
+      "id": "q47",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Star Wars, what is the name of Han Solo's fast, beat-up spaceship?",
+      "options": [
+        "X-wing fighter",
+        "Millennium Falcon",
+        "Star Destroyer",
+        "Speeder bike"
+      ],
+      "answer": 1,
+      "movie": "Star Wars",
+      "funFact": "Han brags that his ship made the Kessel Run in less than 12 parsecs.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q48",
+      "type": "true_false",
+      "statement": "In Cars, Lightning McQueen's best friend Mater is a fire truck.",
+      "answer": false,
+      "movie": "Cars",
+      "funFact": "Mater is a rusty tow truck. Red is the shy fire truck who cries a lot.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q49",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Elf, what does Buddy pour all over his spaghetti?",
+      "options": [
+        "Ketchup",
+        "Maple syrup",
+        "Hot sauce",
+        "Gravy"
+      ],
+      "answer": 1,
+      "movie": "Elf",
+      "funFact": "Buddy says elves have four food groups: candy, candy canes, candy corns and syrup.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q50",
+      "type": "mystery_star",
+      "name": "Steve Carell",
+      "clues": [
+        "He voiced the Mayor of Whoville.",
+        "He's Hammy the squirrel in Over the Hedge.",
+        "He's the voice of Gru in Despicable Me."
+      ],
+      "reveal": "He voices Gru in Despicable Me.",
+      "portrait": {
+        "silhouette": "../media/steve-carell-silhouette-f212e56d43dc2469.webp",
+        "cutout": "../media/steve-carell-cutout-d2cceff951cccf14.webp",
+        "original": "../media/steve-carell-photo-1335051ddab385a1.webp",
+        "credit": "Photo: Kevin Paul, CC BY 4.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Kevin Paul, CC BY 4.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Steve_Carell_-_The_40-Year-Old-Virgin.jpg",
+        "CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Despicable Me",
+      "funFact": "He's voiced Gru in all four Despicable Me movies plus Minions: The Rise of Gru."
+    },
+    {
+      "id": "q51",
+      "type": "multiple_choice",
+      "round": "who_said_it",
+      "prompt": "Ohana means family. Family means nobody gets left behind.",
+      "options": [
+        "Nani",
+        "Lilo",
+        "Jumba",
+        "Pleakley"
+      ],
+      "answer": 1,
+      "movie": "Lilo & Stitch",
+      "funFact": "'Ohana' really is the Hawaiian word for family. Stitch repeats the line later on.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q52",
+      "type": "finish_the_line",
+      "line": "Hakuna ____!",
+      "answer": "Matata",
+      "fullLine": "Hakuna Matata!",
+      "speaker": "Timon & Pumbaa",
+      "movie": "The Lion King",
+      "funFact": "'Hakuna matata' is real Swahili, and it really does mean 'no worries.'",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q53",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In The Princess Bride, what does Westley mean by 'As you wish'?",
+      "options": [
+        "Goodbye, farewell",
+        "Watch out!",
+        "I love you",
+        "Follow me"
+      ],
+      "answer": 2,
+      "movie": "The Princess Bride",
+      "funFact": "The whole story is a book a grandfather reads aloud to his grandson.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q54",
+      "type": "emoji",
+      "emoji": "🏎️⚡🛞🌵",
+      "images": [
+        "../media/twemoji-1f3ce-1dd9680e89a77279.png",
+        "../media/twemoji-26a1-bbf27a61679f8940.png",
+        "../media/twemoji-1f6de-4306c2b9c9b6a315.png",
+        "../media/twemoji-1f335-c539a309b3ffe438.png"
+      ],
+      "answer": "Cars",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "Cars",
+      "funFact": "Lightning McQueen's catchphrase is 'Ka-chow!' and Mater's is 'Dad-gum!'"
+    },
+    {
+      "id": "q55",
+      "type": "mixed_up_title",
+      "title": "MONSTERS INC",
+      "hint": "Two furry pals sneak a little girl called Boo home",
+      "movie": "MONSTERS INC",
+      "funFact": "Sulley's full name is James P. Sullivan, and his best pal Mike Wazowski has just one eye.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q56",
+      "type": "mystery_star",
+      "name": "Awkwafina",
+      "clues": [
+        "She's Ms. Tarantula in The Bad Guys.",
+        "She's Scuttle in the new Little Mermaid.",
+        "She's Sisu, the goofy dragon in Raya."
+      ],
+      "reveal": "She voices Sisu the dragon and Zhen the fox.",
+      "portrait": {
+        "silhouette": "../media/awkwafina-silhouette-da56cb4c303dedd4.webp",
+        "cutout": "../media/awkwafina-cutout-43da7ca466af730c.webp",
+        "original": "../media/awkwafina-photo-98429172a919b4ea.webp",
+        "credit": "Photo: JaceMerlyn, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: JaceMerlyn, CC BY-SA 4.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Awkwafina_at_BAFTAs_2026_04.jpg",
+        "CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Raya and the Last Dragon",
+      "funFact": "Her real name is Nora Lum. She made up the name 'Awkwafina' when she was 16."
+    },
+    {
+      "id": "q57",
+      "type": "true_false",
+      "statement": "In Zootopia 2, Judy and Nick team up with a snake named Gary.",
+      "answer": true,
+      "movie": "Zootopia 2",
+      "funFact": "Gary De'Snake is a blue pit viper, voiced by Oscar winner Ke Huy Quan.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q58",
+      "type": "finish_the_line",
+      "line": "A whole new ____!",
+      "answer": "world",
+      "fullLine": "A whole new world!",
+      "speaker": "Aladdin & Jasmine",
+      "movie": "Aladdin",
+      "funFact": "'A Whole New World' won the Oscar for Best Song and a Grammy for Song of the Year.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q59",
+      "type": "emoji",
+      "emoji": "❄️👑⛄🏔️",
+      "images": [
+        "../media/twemoji-2744-87171db919318c91.png",
+        "../media/twemoji-1f451-7b3ce5bf2240a1e6.png",
+        "../media/twemoji-26c4-293c6f7146b34246.png",
+        "../media/twemoji-1f3d4-e2d9cbc4d3c8f6d0.png"
+      ],
+      "answer": "Frozen",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "Frozen",
+      "funFact": "Frozen is loosely based on The Snow Queen, a fairy tale by Hans Christian Andersen."
+    },
+    {
+      "id": "q60",
+      "type": "finish_the_line",
+      "line": "To infinity and ____!",
+      "answer": "beyond",
+      "fullLine": "To infinity and beyond!",
+      "speaker": "Buzz Lightyear",
+      "movie": "Toy Story",
+      "funFact": "Buzz Lightyear is named after Buzz Aldrin, the second astronaut to walk on the Moon.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    }
+  ]
+}

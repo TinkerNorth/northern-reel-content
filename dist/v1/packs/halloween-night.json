@@ -1,0 +1,1110 @@
+{
+  "schemaVersion": 1,
+  "id": "halloween-night",
+  "title": "Halloween movie night",
+  "credits": [
+    "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/",
+    "Cover: Twemoji on a coloured background, CC BY 4.0.",
+    "Portraits have been resized, cropped, cut out and converted to WebP. Each derivative keeps its source licence.",
+    "Adam Sandler. Photo: Elena Ternovaja, CC BY-SA 3.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Adam_Sandler_at_Berlinale_2024.jpg",
+    "https://creativecommons.org/licenses/by-sa/3.0/",
+    "Selena Gomez. Photo: Frank Sun / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_3_(Cropped).jpg",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "Jenna Ortega. Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Jenna_Ortega-63792_(cropped).jpg",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "Owen Wilson. Photo: aphrodite-in-nyc from new york city, CC BY 2.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:P1080145_(15297064969).jpg",
+    "https://creativecommons.org/licenses/by/2.0/",
+    "Catherine O'Hara. Photo: John Sears / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "Jamie Lee Curtis. Photo: Gabriel Hutchinson / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:2025_Jamie_Lee_Curtis_(cropped).jpg",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "Paul Rudd. Photo: Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Paul_Rudd_at_the_2026_New_York_Film_Festival-003.jpg",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "Anne Hathaway. Photo: Harald Krichel, CC BY-SA 3.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Anne_Hathaway-68408_(cropped).jpg",
+    "https://creativecommons.org/licenses/by-sa/3.0/",
+    "Michael Keaton. Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Michael_Keaton-63916_(cropped).jpg",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "Bette Midler. Photo: Shawn Miller / Library of Congress (Library of Congress Life), CC0 1.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Bette_Midler_2021_Kennedy_Center_Honors_(cropped).jpg",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Coraline, what does the Other Mother have where her eyes should be?",
+      "options": [
+        "Buttons",
+        "Marbles",
+        "Gold coins",
+        "Pearls"
+      ],
+      "answer": 0,
+      "movie": "Coraline",
+      "funFact": "Coraline was the very first movie from Laika, the stop-motion studio behind ParaNorman.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "mystery_star",
+      "name": "Adam Sandler",
+      "clues": [
+        "He voices Leo, a 74-year-old pet lizard.",
+        "He's a dad running a hotel for monsters.",
+        "He voices Drac in Hotel Transylvania."
+      ],
+      "reveal": "He voices Dracula in Hotel Transylvania.",
+      "portrait": {
+        "silhouette": "../media/adam-sandler-silhouette-03f5f5286480e1a3.webp",
+        "cutout": "../media/adam-sandler-cutout-51fd1d200c687cb2.webp",
+        "original": "../media/adam-sandler-photo-c17441bcd98834a9.webp",
+        "credit": "Photo: Elena Ternovaja, CC BY-SA 3.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Elena Ternovaja, CC BY-SA 3.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Adam_Sandler_at_Berlinale_2024.jpg",
+        "CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Hotel Transylvania",
+      "funFact": "He skipped Hotel Transylvania 4, so impressionist Brian Hull voiced Drac instead."
+    },
+    {
+      "id": "q03",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Casper, what are Casper's three troublemaking ghost uncles called?",
+      "options": [
+        "The Boo Brothers",
+        "The Ghostly Trio",
+        "The Spook Squad",
+        "The Howling Three"
+      ],
+      "answer": 1,
+      "movie": "Casper",
+      "funFact": "They're Stretch, Stinkie and Fatso. Casper was the first film with a fully CGI lead.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "emoji",
+      "emoji": "🪲🧃⚰️👻",
+      "images": [
+        "../media/twemoji-1fab2-27c1ec03dd179352.png",
+        "../media/twemoji-1f9c3-15176486d11aa3be.png",
+        "../media/twemoji-26b0-671ff790f9574e97.png",
+        "../media/twemoji-1f47b-adae0465b4d887c4.png"
+      ],
+      "answer": "Beetlejuice",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "Beetlejuice",
+      "funFact": "His name is spelled Betelgeuse, like the giant red star in the constellation Orion."
+    },
+    {
+      "id": "q05",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Frankenweenie, what is the name of Victor's beloved dog?",
+      "options": [
+        "Zero",
+        "Bolt",
+        "Sparky",
+        "Rex"
+      ],
+      "answer": 2,
+      "movie": "Frankenweenie",
+      "funFact": "Sparky is a bull terrier. The whole movie is in black and white, like old monster films.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q06",
+      "type": "true_false",
+      "statement": "In Spirited Away, Chihiro's parents turn into pigs after gobbling food meant for spirits.",
+      "answer": true,
+      "movie": "Spirited Away",
+      "funFact": "Spirited Away won the Oscar for Best Animated Feature in 2003.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "What exactly is Thing in The Addams Family?",
+      "options": [
+        "A pet bat",
+        "A talking skull",
+        "A black cat",
+        "A living hand"
+      ],
+      "answer": 3,
+      "movie": "The Addams Family",
+      "funFact": "In the 1991 movie, Thing was played by a real hand: magician Christopher Hart's!",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "mystery_star",
+      "name": "Selena Gomez",
+      "clues": [
+        "Her first TV role was on Barney & Friends.",
+        "Alex Russo on Wizards of Waverly Place.",
+        "She voices Mavis in Hotel Transylvania."
+      ],
+      "reveal": "She voices Mavis in Hotel Transylvania.",
+      "portrait": {
+        "silhouette": "../media/selena-gomez-silhouette-ab4e257c030ddc98.webp",
+        "cutout": "../media/selena-gomez-cutout-5488f9fa3be4cb32.webp",
+        "original": "../media/selena-gomez-photo-d4c8d92735f4fc6e.webp",
+        "credit": "Photo: Frank Sun / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Frank Sun / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_3_(Cropped).jpg",
+        "CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Hotel Transylvania 2",
+      "funFact": "She came back as Alex Russo in the sequel series Wizards Beyond Waverly Place."
+    },
+    {
+      "id": "q09",
+      "type": "multiple_choice",
+      "round": "odd_one_out",
+      "prompt": "Which is not one of the three rules for looking after a Mogwai in Gremlins?",
+      "options": [
+        "Keep it out of light",
+        "Don't get it wet",
+        "No food after midnight",
+        "Never let it watch TV"
+      ],
+      "answer": 3,
+      "movie": "Gremlins",
+      "funFact": "Gremlins is actually set at Christmas: the Mogwai is a present for Billy from his dad.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "finish_the_line",
+      "line": "They're creepy and they're ____.",
+      "answer": "kooky",
+      "fullLine": "They're creepy and they're kooky.",
+      "speaker": "The Addams Family theme song",
+      "movie": "The Addams Family",
+      "funFact": "The snap-snap theme comes from the 1964 TV show. The 2019 cartoon movie snaps along too.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Goosebumps (2015), where do the monsters escape from?",
+      "options": [
+        "R.L. Stine's books",
+        "A haunted TV set",
+        "An old video game",
+        "A cursed carnival"
+      ],
+      "answer": 0,
+      "movie": "Goosebumps",
+      "funFact": "Jack Black plays author R.L. Stine, and he also voices Slappy and the Invisible Boy.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "emoji",
+      "emoji": "🎃💀🎄🐕",
+      "images": [
+        "../media/twemoji-1f383-bbd335aa90d91e60.png",
+        "../media/twemoji-1f480-98ce969ff82b8825.png",
+        "../media/twemoji-1f384-2e66faff664c0dc7.png",
+        "../media/twemoji-1f415-aaccd13248172517.png"
+      ],
+      "answer": "The Nightmare Before Christmas",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "The Nightmare Before Christmas",
+      "funFact": "Jack's ghost dog Zero floats along with a glowing jack-o'-lantern for a nose."
+    },
+    {
+      "id": "q13",
+      "type": "multiple_choice",
+      "round": "where_in_the_world",
+      "prompt": "In Hocus Pocus 2, the Sanderson sisters return to which real town?",
+      "options": [
+        "Sleepy Hollow, NY",
+        "Salem, Massachusetts",
+        "Savannah, Georgia",
+        "Boston, Massachusetts"
+      ],
+      "answer": 1,
+      "movie": "Hocus Pocus 2",
+      "funFact": "The real Salem throws a month-long Halloween festival every October.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "mystery_star",
+      "name": "Jenna Ortega",
+      "clues": [
+        "She voices Isabel in Elena of Avalor.",
+        "She's Harley Diaz in Stuck in the Middle.",
+        "She plays Wednesday Addams on Netflix."
+      ],
+      "reveal": "She plays Wednesday Addams and Astrid Deetz.",
+      "portrait": {
+        "silhouette": "../media/jenna-ortega-silhouette-fcd0a93f9c354392.webp",
+        "cutout": "../media/jenna-ortega-cutout-c81c49858683f870.webp",
+        "original": "../media/jenna-ortega-photo-2e33e20d8a7a41b7.webp",
+        "credit": "Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Jenna_Ortega-63792_(cropped).jpg",
+        "CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Beetlejuice Beetlejuice",
+      "funFact": "She made up Wednesday's famous dance herself, inspired by goths dancing in the 1980s."
+    },
+    {
+      "id": "q15",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Monsters University, what big competition do Mike and Sulley enter?",
+      "options": [
+        "The Fright Cup",
+        "The Roar Olympics",
+        "The Scare Games",
+        "The Boo Bowl"
+      ],
+      "answer": 2,
+      "movie": "Monsters University",
+      "funFact": "Monsters University is a prequel: it shows how Mike and Sulley met as college students.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q16",
+      "type": "true_false",
+      "statement": "In Haunted Mansion (2023), the mansion is home to exactly 13 ghosts.",
+      "answer": false,
+      "movie": "Haunted Mansion",
+      "funFact": "The mansion holds 999 happy haunts, and there's always room for one more.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "multiple_choice",
+      "round": "who_said_it",
+      "prompt": "I got a rock.",
+      "options": [
+        "Charlie Brown",
+        "Linus",
+        "Lucy",
+        "Snoopy"
+      ],
+      "answer": 0,
+      "movie": "It's the Great Pumpkin, Charlie Brown",
+      "funFact": "Poor Charlie Brown gets a rock at every single house. The special first aired in 1966.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q18",
+      "type": "emoji",
+      "emoji": "🐷🐉🛁🚂",
+      "images": [
+        "../media/twemoji-1f437-67afe3a7ea8c35ed.png",
+        "../media/twemoji-1f409-d5d0c8349a69f202.png",
+        "../media/twemoji-1f6c1-e5ae8e51e0c91800.png",
+        "../media/twemoji-1f682-4fb489b2ac038693.png"
+      ],
+      "answer": "Spirited Away",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "Spirited Away",
+      "funFact": "Haku can turn into a white dragon, and the bathhouse is run by the witch Yubaba."
+    },
+    {
+      "id": "q19",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Kiki's Delivery Service, what is the name of Kiki's talking black cat?",
+      "options": [
+        "Toto",
+        "Salem",
+        "Momo",
+        "Jiji"
+      ],
+      "answer": 3,
+      "movie": "Kiki's Delivery Service",
+      "funFact": "In the English version, Jiji is voiced by Phil Hartman, who was also a Simpsons voice.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q20",
+      "type": "mystery_star",
+      "name": "Owen Wilson",
+      "clues": [
+        "He's Father Kent in Haunted Mansion.",
+        "He voices Marmaduke, a giant Great Dane.",
+        "The voice of Lightning McQueen. Ka-chow!"
+      ],
+      "reveal": "He voices Lightning McQueen in the Cars movies.",
+      "portrait": {
+        "silhouette": "../media/owen-wilson-silhouette-5bc6a4687de4d498.webp",
+        "cutout": "../media/owen-wilson-cutout-e24e7ad9989389c1.webp",
+        "original": "../media/owen-wilson-photo-3a5b8b74c8a3cdcf.webp",
+        "credit": "Photo: aphrodite-in-nyc from new york city, CC BY 2.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: aphrodite-in-nyc from new york city, CC BY 2.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:P1080145_(15297064969).jpg",
+        "CC BY 2.0: https://creativecommons.org/licenses/by/2.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Cars",
+      "funFact": "He has voiced Lightning McQueen in all three Cars movies and the series Cars on the Road."
+    },
+    {
+      "id": "q21",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Gremlins, what is the name of the cute, furry Mogwai?",
+      "options": [
+        "Stripe",
+        "Gizmo",
+        "Mojo",
+        "Furby"
+      ],
+      "answer": 1,
+      "movie": "Gremlins",
+      "funFact": "Gizmo loves to sing, and his voice is Howie Mandel, the host of Deal or No Deal.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q22",
+      "type": "mixed_up_title",
+      "title": "SCOOBY DOO",
+      "hint": "A hungry Great Dane who solves spooky mysteries",
+      "movie": "SCOOBY DOO",
+      "funFact": "His full name is Scoobert Doo, and the gang's van is called the Mystery Machine.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q23",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Monster House, who is the grumpy old man living in the scary house?",
+      "options": [
+        "Mr. Grimsby",
+        "Mr. Crumblebottom",
+        "Mr. Nebbercracker",
+        "Mr. Hollowell"
+      ],
+      "answer": 2,
+      "movie": "Monster House",
+      "funFact": "Monster House was nominated for the Best Animated Feature Oscar, but lost to Happy Feet.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q24",
+      "type": "finish_the_line",
+      "line": "Who you gonna ____?",
+      "answer": "call",
+      "fullLine": "Who you gonna call?",
+      "speaker": "Ray Parker Jr.'s Ghostbusters theme",
+      "movie": "Ghostbusters",
+      "funFact": "The Ghostbusters theme song hit No. 1 in 1984 and got an Oscar nomination for Best Song.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q25",
+      "type": "multiple_choice",
+      "round": "odd_one_out",
+      "prompt": "Which of these is not one of the Sanderson sisters in Hocus Pocus?",
+      "options": [
+        "Winifred",
+        "Sarah",
+        "Mary",
+        "Hilda"
+      ],
+      "answer": 3,
+      "movie": "Hocus Pocus",
+      "funFact": "Winifred is the bossy one, Mary can sniff out children, and Sarah sings them to her.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q26",
+      "type": "mystery_star",
+      "name": "Catherine O'Hara",
+      "clues": [
+        "She voices three roles in Frankenweenie.",
+        "She's Sally, the rag doll who loves Jack.",
+        "She's Kevin's mom in Home Alone."
+      ],
+      "reveal": "She plays Delia Deetz and Kevin's mum, and voices Sally.",
+      "portrait": {
+        "silhouette": "../media/catherine-ohara-silhouette-2f4236676a6957c1.webp",
+        "cutout": "../media/catherine-ohara-cutout-1215b311b1a3e21e.webp",
+        "original": "../media/catherine-ohara-photo-12c5fcef0bcdea3a.webp",
+        "credit": "Photo: John Sears / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: John Sears / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg",
+        "CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Home Alone",
+      "funFact": "In Nightmare Before Christmas she also voices Shock, one of Oogie Boogie's helpers."
+    },
+    {
+      "id": "q27",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Toy Story of Terror!, where are Bonnie's toys stranded overnight?",
+      "options": [
+        "A roadside motel",
+        "A haunted mansion",
+        "A spooky campsite",
+        "An old lighthouse"
+      ],
+      "answer": 0,
+      "movie": "Toy Story of Terror!",
+      "funFact": "Combat Carl, the toy soldier who joins the gang, is voiced by Rocky's Carl Weathers.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q28",
+      "type": "emoji",
+      "emoji": "🪡🚪🐈‍⬛🔑",
+      "images": [
+        "../media/twemoji-1faa1-091d5e68cd739850.png",
+        "../media/twemoji-1f6aa-60fc1707bc29308a.png",
+        "../media/twemoji-1f408-200d-2b1b-f2c872f7ddc8f112.png",
+        "../media/twemoji-1f511-6cfc774aa51b7898.png"
+      ],
+      "answer": "Coraline",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "Coraline",
+      "funFact": "The Other Mother's garden is planted in the shape of Coraline's face, seen from above."
+    },
+    {
+      "id": "q29",
+      "type": "multiple_choice",
+      "round": "where_in_the_world",
+      "prompt": "In Ghostbusters: Afterlife, the family moves to an old farm in which US state?",
+      "options": [
+        "Kansas",
+        "Oklahoma",
+        "Texas",
+        "Ohio"
+      ],
+      "answer": 1,
+      "movie": "Ghostbusters: Afterlife",
+      "funFact": "The town of Summerville is made up, and the movie was really filmed in Alberta, Canada.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q30",
+      "type": "true_false",
+      "statement": "In The Witches, the Grand High Witch plans to turn every child into a mouse.",
+      "answer": true,
+      "movie": "The Witches",
+      "funFact": "In Roald Dahl's story the witches have square feet with no toes.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q31",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Over the Garden Wall, what animal does little Greg carry around with him?",
+      "options": [
+        "A turtle",
+        "A hedgehog",
+        "A frog",
+        "A kitten"
+      ],
+      "answer": 2,
+      "movie": "Over the Garden Wall",
+      "funFact": "Greg keeps renaming his frog, while a grumpy bluebird named Beatrice tags along.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q32",
+      "type": "mystery_star",
+      "name": "Jamie Lee Curtis",
+      "clues": [
+        "She's Aunt Viv in Beverly Hills Chihuahua.",
+        "Madame Leota, a head in a crystal ball.",
+        "The body-swapping mom in Freaky Friday."
+      ],
+      "reveal": "She plays Madame Leota and the mum in Freaky Friday.",
+      "portrait": {
+        "silhouette": "../media/jamie-lee-curtis-silhouette-f87c5e4e7d158bbd.webp",
+        "cutout": "../media/jamie-lee-curtis-cutout-5524ccc7c3b8a4c1.webp",
+        "original": "../media/jamie-lee-curtis-photo-ccb079acf1da4882.webp",
+        "credit": "Photo: Gabriel Hutchinson / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Gabriel Hutchinson / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:2025_Jamie_Lee_Curtis_(cropped).jpg",
+        "CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Haunted Mansion",
+      "funFact": "Freakier Friday (2025) reunited her with Lindsay Lohan 22 years after the first movie."
+    },
+    {
+      "id": "q33",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In ParaNorman, what special ability does Norman have?",
+      "options": [
+        "He talks to ghosts",
+        "He can fly",
+        "He turns invisible",
+        "He reads minds"
+      ],
+      "answer": 0,
+      "movie": "ParaNorman",
+      "funFact": "Norman chats every day with his grandma's ghost, who still sits on the family couch.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q34",
+      "type": "finish_the_line",
+      "line": "Casper the friendly ____.",
+      "answer": "ghost",
+      "fullLine": "Casper the friendly ghost.",
+      "speaker": "Casper's theme song",
+      "movie": "Casper",
+      "funFact": "Casper first appeared in a 1945 cartoon. In the 1995 movie he haunts Whipstaff Manor.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q35",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Corpse Bride, what is Victor doing when he accidentally marries Emily?",
+      "options": [
+        "Chasing a butterfly",
+        "Picking flowers",
+        "Burying treasure",
+        "Practicing his vows"
+      ],
+      "answer": 3,
+      "movie": "Corpse Bride",
+      "funFact": "He slips the ring onto what looks like a twig, but it's really Emily's finger.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q36",
+      "type": "emoji",
+      "emoji": "🧹🐈📦🥖",
+      "images": [
+        "../media/twemoji-1f9f9-e95222828c33964f.png",
+        "../media/twemoji-1f408-920868868a16823c.png",
+        "../media/twemoji-1f4e6-2ee806c9e77640d1.png",
+        "../media/twemoji-1f956-e0b97adf57055f9f.png"
+      ],
+      "answer": "Kiki's Delivery Service",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "Kiki's Delivery Service",
+      "funFact": "Kiki is 13, and she sets up her delivery business in a bakery run by kind Osono."
+    },
+    {
+      "id": "q37",
+      "type": "multiple_choice",
+      "round": "who_said_it",
+      "prompt": "Troll! In the dungeon! Thought you ought to know.",
+      "options": [
+        "Hagrid",
+        "Professor Quirrell",
+        "Neville Longbottom",
+        "Professor Snape"
+      ],
+      "answer": 1,
+      "movie": "Harry Potter and the Sorcerer's Stone",
+      "funFact": "He faints right after saying it, during the Halloween feast in Harry's first year.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q38",
+      "type": "mystery_star",
+      "name": "Paul Rudd",
+      "clues": [
+        "He voices Derek in Monsters vs. Aliens.",
+        "He's ghost-loving teacher Mr. Grooberson.",
+        "He shrinks down to become Ant-Man."
+      ],
+      "reveal": "He plays Ant-Man and Mr. Grooberson in Ghostbusters.",
+      "portrait": {
+        "silhouette": "../media/paul-rudd-silhouette-8cfe55f4714991dc.webp",
+        "cutout": "../media/paul-rudd-cutout-6ad12286f1fcb494.webp",
+        "original": "../media/paul-rudd-photo-da2bd3959726c12a.webp",
+        "credit": "Photo: Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Paul_Rudd_at_the_2026_New_York_Film_Festival-003.jpg",
+        "CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Ghostbusters: Frozen Empire",
+      "funFact": "In Frozen Empire his character joins the Spenglers as a full-time Ghostbuster in New York."
+    },
+    {
+      "id": "q39",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Halloweentown, how do Marnie and her siblings travel to Halloweentown?",
+      "options": [
+        "A flying broom",
+        "A haunted train",
+        "A magic bus",
+        "A pumpkin carriage"
+      ],
+      "answer": 2,
+      "movie": "Halloweentown",
+      "funFact": "It was filmed in St. Helens, Oregon, which now holds a Halloweentown festival every fall.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q40",
+      "type": "true_false",
+      "statement": "In Wallace & Gromit, Gromit the dog chats away in a posh British accent.",
+      "answer": false,
+      "movie": "Wallace & Gromit: The Curse of the Were-Rabbit",
+      "funFact": "Gromit never says a word, yet Curse of the Were-Rabbit won the animation Oscar.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q41",
+      "type": "multiple_choice",
+      "round": "odd_one_out",
+      "prompt": "In Room on the Broom, which animal does not get a ride on the witch's broom?",
+      "options": [
+        "An owl",
+        "A cat",
+        "A dog",
+        "A frog"
+      ],
+      "answer": 0,
+      "movie": "Room on the Broom",
+      "funFact": "The riders are a cat, a dog, a green bird and a frog, from the book by Julia Donaldson.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q42",
+      "type": "mixed_up_title",
+      "title": "MONSTER HOUSE",
+      "hint": "A hungry home across the street that eats toys",
+      "movie": "MONSTER HOUSE",
+      "funFact": "Steven Spielberg and Robert Zemeckis produced it. The actors wore motion-capture suits.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q43",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Beetlejuice Beetlejuice, Lydia Deetz hosts a TV show about what?",
+      "options": [
+        "Cooking",
+        "Ghosts",
+        "Dog grooming",
+        "Antiques"
+      ],
+      "answer": 1,
+      "movie": "Beetlejuice Beetlejuice",
+      "funFact": "Her show is called Ghost House. Winona Ryder first played Lydia back in 1988.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q44",
+      "type": "mystery_star",
+      "name": "Anne Hathaway",
+      "clues": [
+        "She's the Grand High Witch in The Witches.",
+        "She voices Jewel, a blue macaw, in Rio.",
+        "She's Mia in The Princess Diaries."
+      ],
+      "reveal": "She plays Princess Mia and the Grand High Witch, and voices Jewel in Rio.",
+      "portrait": {
+        "silhouette": "../media/anne-hathaway-silhouette-b42e2331ae1e052f.webp",
+        "cutout": "../media/anne-hathaway-cutout-a2fc732250cb93f4.webp",
+        "original": "../media/anne-hathaway-photo-ce73f955d86f90d4.webp",
+        "credit": "Photo: Harald Krichel, CC BY-SA 3.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Harald Krichel, CC BY-SA 3.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Anne_Hathaway-68408_(cropped).jpg",
+        "CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "The Witches",
+      "funFact": "She also played the White Queen in Tim Burton's Alice in Wonderland."
+    },
+    {
+      "id": "q45",
+      "type": "multiple_choice",
+      "round": "where_in_the_world",
+      "prompt": "Hotel Transylvania is hidden in Transylvania, a real region of which country?",
+      "options": [
+        "Greece",
+        "Germany",
+        "Russia",
+        "Romania"
+      ],
+      "answer": 3,
+      "movie": "Hotel Transylvania",
+      "funFact": "Transylvania is home to Bran Castle, which tourists love to call Dracula's Castle.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q46",
+      "type": "emoji",
+      "emoji": "🧀🐶🐰🌕",
+      "images": [
+        "../media/twemoji-1f9c0-1d5cc5d381811dba.png",
+        "../media/twemoji-1f436-2b1e1f93e2c1ba6f.png",
+        "../media/twemoji-1f430-07d4ebe2dd42de43.png",
+        "../media/twemoji-1f315-9ce0513109099fc4.png"
+      ],
+      "answer": "Wallace & Gromit: The Curse of the Were-Rabbit",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "Wallace & Gromit: The Curse of the Were-Rabbit",
+      "funFact": "Wallace's favorite cheese is Wensleydale, and real Wensleydale sales soared thanks to him."
+    },
+    {
+      "id": "q47",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Monsters University, what is the name of Mike and Sulley's misfit fraternity?",
+      "options": [
+        "Roar Omega Roar",
+        "Eta Hiss Hiss",
+        "Oozma Kappa",
+        "Jaws Theta Chi"
+      ],
+      "answer": 2,
+      "movie": "Monsters University",
+      "funFact": "Oozma Kappa's letters are OK, and the team's motto is 'We're OK!'",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q48",
+      "type": "true_false",
+      "statement": "In Hotel Transylvania 2, Mavis and Johnny's little boy is named Dennis.",
+      "answer": true,
+      "movie": "Hotel Transylvania 2",
+      "funFact": "Drac calls him Dennisovich and keeps hoping his grandson will grow fangs.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q49",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Harry Potter, who is the ghost of Gryffindor house?",
+      "options": [
+        "Nearly Headless Nick",
+        "The Bloody Baron",
+        "The Fat Friar",
+        "Moaning Myrtle"
+      ],
+      "answer": 0,
+      "movie": "Harry Potter and the Sorcerer's Stone",
+      "funFact": "His full name is Sir Nicholas de Mimsy-Porpington, and he's played by John Cleese.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q50",
+      "type": "mystery_star",
+      "name": "Michael Keaton",
+      "clues": [
+        "He's Chick Hicks, the green racer in Cars.",
+        "He's the voice of Ken in Toy Story 3.",
+        "He was Batman back in 1989."
+      ],
+      "reveal": "He plays Batman and Beetlejuice, and voices Ken in Toy Story 3.",
+      "portrait": {
+        "silhouette": "../media/michael-keaton-silhouette-6b4f2a6163121845.webp",
+        "cutout": "../media/michael-keaton-cutout-d4b8fa12d1408e9f.webp",
+        "original": "../media/michael-keaton-photo-a6826fa06ebba280.webp",
+        "credit": "Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Michael_Keaton-63916_(cropped).jpg",
+        "CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Beetlejuice",
+      "funFact": "He returned as Beetlejuice in 2024's sequel, 36 years after the original movie."
+    },
+    {
+      "id": "q51",
+      "type": "multiple_choice",
+      "round": "who_said_it",
+      "prompt": "Zoinks!",
+      "options": [
+        "Fred",
+        "Shaggy",
+        "Velma",
+        "Daphne"
+      ],
+      "answer": 1,
+      "movie": "Scooby-Doo",
+      "funFact": "Velma's catchphrase is 'Jinkies!' and Daphne's is 'Jeepers!'",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q52",
+      "type": "finish_the_line",
+      "line": "Being normal is vastly ____.",
+      "answer": "overrated",
+      "fullLine": "Being normal is vastly overrated.",
+      "speaker": "Grandma Aggie",
+      "movie": "Halloweentown",
+      "funFact": "Aggie is played by Debbie Reynolds, a famous movie star who was also Princess Leia's mom.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q53",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Goosebumps (2015), what is the name of the mischievous ventriloquist dummy?",
+      "options": [
+        "Woody",
+        "Pinocchio",
+        "Slappy",
+        "Nobby"
+      ],
+      "answer": 2,
+      "movie": "Goosebumps",
+      "funFact": "Slappy first appeared in the 1993 book Night of the Living Dummy.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q54",
+      "type": "emoji",
+      "emoji": "👻🚫🚗🗽",
+      "images": [
+        "../media/twemoji-1f47b-adae0465b4d887c4.png",
+        "../media/twemoji-1f6ab-49611651d019bd1d.png",
+        "../media/twemoji-1f697-920b9815d8b0c138.png",
+        "../media/twemoji-1f5fd-47a484c9c8df52ae.png"
+      ],
+      "answer": "Ghostbusters",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "Ghostbusters",
+      "funFact": "The Ghostbusters' car is a 1959 Cadillac ambulance nicknamed Ecto-1."
+    },
+    {
+      "id": "q55",
+      "type": "mixed_up_title",
+      "title": "CORPSE BRIDE",
+      "hint": "Tim Burton's nervous groom and his undead wife",
+      "movie": "CORPSE BRIDE",
+      "funFact": "Emily is voiced by Helena Bonham Carter. The whole film is stop-motion with puppets.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q56",
+      "type": "mystery_star",
+      "name": "Bette Midler",
+      "clues": [
+        "She voices Kitty Galore in Cats & Dogs 2.",
+        "She voices Georgette in Oliver & Company.",
+        "She's Winifred, the bossy Sanderson sister."
+      ],
+      "reveal": "She plays Winifred Sanderson in Hocus Pocus.",
+      "portrait": {
+        "silhouette": "../media/bette-midler-silhouette-0f7f8c5a00468aaa.webp",
+        "cutout": "../media/bette-midler-cutout-6499dec347876e31.webp",
+        "original": "../media/bette-midler-photo-723a553e00e69e0d.webp",
+        "credit": "Photo: Shawn Miller / Library of Congress (Library of Congress Life), CC0 1.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Shawn Miller / Library of Congress (Library of Congress Life), CC0 1.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Bette_Midler_2021_Kennedy_Center_Honors_(cropped).jpg",
+        "CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Hocus Pocus",
+      "funFact": "She sings 'I Put a Spell on You' in Hocus Pocus and 'One Way or Another' in the sequel."
+    },
+    {
+      "id": "q57",
+      "type": "true_false",
+      "statement": "In It's the Great Pumpkin, Charlie Brown, Linus waits all night in a cornfield.",
+      "answer": false,
+      "movie": "It's the Great Pumpkin, Charlie Brown",
+      "funFact": "He waits in a pumpkin patch. And pumpkins are technically fruits, not vegetables!",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q58",
+      "type": "finish_the_line",
+      "line": "I'll get you, my pretty, and your little ____ too!",
+      "answer": "dog",
+      "fullLine": "I'll get you, my pretty, and your little dog too!",
+      "speaker": "The Wicked Witch",
+      "movie": "The Wizard of Oz",
+      "funFact": "Toto was played by a Cairn terrier named Terry, who got paid more than some human actors.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q59",
+      "type": "emoji",
+      "emoji": "🧹🐱🐶🐸🐉",
+      "images": [
+        "../media/twemoji-1f9f9-e95222828c33964f.png",
+        "../media/twemoji-1f431-b002e1b3dea91f98.png",
+        "../media/twemoji-1f436-2b1e1f93e2c1ba6f.png",
+        "../media/twemoji-1f438-fcc57f4de67eb5ff.png",
+        "../media/twemoji-1f409-d5d0c8349a69f202.png"
+      ],
+      "answer": "Room on the Broom",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "Room on the Broom",
+      "funFact": "The witch is voiced by Gillian Anderson, and the film was nominated for an Oscar in 2014."
+    },
+    {
+      "id": "q60",
+      "type": "finish_the_line",
+      "line": "This is Halloween, this is ____!",
+      "answer": "Halloween",
+      "fullLine": "This is Halloween, this is Halloween!",
+      "speaker": "Halloween Town",
+      "movie": "The Nightmare Before Christmas",
+      "funFact": "Jack's singing voice is composer Danny Elfman. Chris Sarandon does his speaking lines.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    }
+  ]
+}
