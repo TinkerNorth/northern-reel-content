@@ -16,6 +16,8 @@ from build_pages import write_pages
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ".trivia-bundle.json"
+PACK_UPDATED = "2026-12-19"
+PACK_MIN_APP_VERSION = "1.0.0"
 
 # Source decks: (source_name, asset_folder, id_prefix, section_title)
 SOURCE_DECKS = (
@@ -24,7 +26,10 @@ SOURCE_DECKS = (
     ("christmas60", "stars_christmas", "c", "Christmas movie night"),
 )
 
-# Hosted packs in catalog order.
+# Hosted themed packs in catalog order. Each showcases the full Trivia Content API v1 surface:
+# custom 16:9 artwork cover, full theme palette + glow + custom OFL display/body fonts +
+# round-aware 16:9 backgrounds + 4 corner decorations, custom CC BY 4.0 looping audio track,
+# pack & per-question slide durations, question pictograms, authored anagrams, and portrait focus.
 THEMED_PACKS = (
     {
         "id": "halloween-night",
@@ -32,9 +37,13 @@ THEMED_PACKS = (
         "source": "halloween60",
         "assets": "stars_halloween",
         "description": "Match the monsters, untangle movie titles, and name the stars in a family Halloween quiz.",
-        "cover_emoji": "1f383",
-        "cover_colors": ("#1D1529", "#5E3C4E"),
+        "cover_artwork": "halloween-cover.webp",
         "theme": "halloween",
+        "audio": "mischief-maker",
+        "question_seconds": 30,
+        "answer_seconds": 25,
+        "showcase": True,
+        "default_pictogram": "1f383",
     },
     {
         "id": "christmas-night",
@@ -42,10 +51,13 @@ THEMED_PACKS = (
         "source": "christmas60",
         "assets": "stars_christmas",
         "description": "Festive family movie trivia with winter classics, holiday quotes, and mystery stars.",
-        "cover_emoji": "1f384",
-        "cover_colors": ("#0E1F1B", "#275145"),
+        "cover_artwork": "christmas-cover.webp",
         "theme": "christmas",
         "audio": "sugar-plum-fairy",
+        "question_seconds": 30,
+        "answer_seconds": 25,
+        "showcase": True,
+        "default_pictogram": "1f384",
     },
 )
 
@@ -53,17 +65,115 @@ FULL_PACK = {
     "id": "all-movie-trivia",
     "title": "All movie trivia",
     "description": "Every family movie question in one big mix: general classics, Halloween favourites, and holiday hits.",
-    "cover_emoji": "1f3ab",
-    "cover_colors": ("#0B1228", "#203659"),
+    "cover_artwork": "all-movie-trivia-cover.webp",
     "offsets": (0, 2, 4),
 }
 
 ROUNDS = {"standard": "standard", "odd": "odd_one_out", "where": "where_in_the_world", "who": "who_said_it"}
 TWEMOJI = "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+HALLOWEEN_AUDIO_ATTRIBUTION = (
+    '"Mischief Maker" Kevin MacLeod (incompetech.com). '
+    "Licensed under Creative Commons: By Attribution 4.0 License."
+)
 HOLIDAY_AUDIO_ATTRIBUTION = (
     '"Dance of the Sugar Plum Fairy" Kevin MacLeod (incompetech.com). '
     "Licensed under Creative Commons: By Attribution 4.0 License."
 )
+
+# Validated authored scrambles for mixed_up_title questions (exact same letters & case per word).
+AUTHORED_SCRAMBLES = {
+    "SCOOBY DOO": "BOOCSY ODO",
+    "MONSTER HOUSE": "TORNSEM SHEUO",
+    "CORPSE BRIDE": "SPORCE DRIBE",
+    "KLAUS": "SUALK",
+    "ARTHUR CHRISTMAS": "RUTHAR SHAMTRICS",
+    "NOELLE": "LENOLE",
+}
+
+# Keyword-to-Twemoji mapping for question slide pictograms (multiple_choice, true_false, finish_the_line).
+KEYWORD_TO_EMOJI = {
+    "pumpkin": "1f383",
+    "ghost": "1f47b",
+    "moon": "1f315",
+    "cat": "1f408-200d-2b1b",
+    "witch": "1f9d9-200d-2640",
+    "broom": "1f9f9",
+    "cauldron": "1f9d9-200d-2640",
+    "potion": "2728",
+    "wand": "1fa84",
+    "magic": "1fa84",
+    "castle": "1f3f0",
+    "mansion": "1f3f0",
+    "house": "1f3e0",
+    "door": "1f6aa",
+    "button": "1f6aa",
+    "key": "1f511",
+    "dog": "1f436",
+    "paw": "1f436",
+    "lightning": "26a1",
+    "tombstone": "26b0",
+    "pig": "1f437",
+    "dragon": "1f409",
+    "mouse": "1f42d",
+    "frog": "1f438",
+    "cheese": "1f9c0",
+    "car": "1f697",
+    "van": "1f697",
+    "bus": "1f697",
+    "monster": "1f47b",
+    "zombie": "1f480",
+    "bat": "1f315",
+    "hat": "1f3a9",
+    "mask": "1f47b",
+    "candle": "2728",
+    "lantern": "1f383",
+    "book": "2728",
+    "ring": "2728",
+    "bell": "1f514",
+    "snowman": "26c4",
+    "snow": "2744",
+    "train": "1f682",
+    "tree": "1f384",
+    "gift": "1f4e6",
+    "mail": "1f4e6",
+    "candy": "1f36b",
+    "music": "1f3b6",
+    "trophy": "2b50",
+    "hero": "2b50",
+    "island": "1f3d4",
+    "heart": "2728",
+    "cake": "1f36b",
+    "motel": "1f3e0",
+    "clock": "1f315",
+}
+
+# Movie-specific pictogram overrides for finish_the_line and signature themed questions.
+MOVIE_TO_EMOJI = {
+    "The Addams Family": "1f3f0",
+    "Ghostbusters": "1f47b",
+    "Casper": "1f47b",
+    "Halloweentown": "1f383",
+    "The Wizard of Oz": "1f9f9",
+    "The Nightmare Before Christmas": "1f383",
+    "Elf": "1f384",
+    "It's a Wonderful Life": "1f514",
+    "A Christmas Story": "2744",
+    "How the Grinch Stole Christmas": "1f3d4",
+    "A Christmas Carol": "1f47b",
+    "The Santa Clause": "1f385",
+    "The Santa Clause 2": "1f385",
+    "The Polar Express": "1f682",
+    "Frosty the Snowman": "26c4",
+    "A Charlie Brown Christmas": "1f384",
+    "The Christmas Chronicles": "1f3b6",
+    "Klaus": "1f4e6",
+    "Miracle on 34th Street": "1f385",
+    "Rise of the Guardians": "2744",
+    "Rudolph the Red-Nosed Reindeer": "2b50",
+    "Arthur Christmas": "1f385",
+    "Olaf's Frozen Adventure": "26c4",
+    "Jingle Jangle: A Christmas Journey": "2728",
+}
 
 STAR_REVEALS = {
     "Dwayne Johnson": ("Moana", "He voices Maui in Moana and Moana 2."),
@@ -127,6 +237,50 @@ def webp(im, *, lossless=False):
     return out.getvalue()
 
 
+def compute_portrait_focus(im):
+    """Estimate the face center (x, y in 0..1) from the upper portion of a cutout's alpha mask."""
+    alpha = im.getchannel("A")
+    bbox = alpha.getbbox()
+    if not bbox:
+        return {"x": 0.5, "y": 0.38}
+    left, top, right, bottom = bbox
+    width, height = im.size
+    upper_bottom = top + max(1, int((bottom - top) * 0.42))
+    upper = alpha.crop((left, top, right, upper_bottom))
+    upper_bbox = upper.getbbox()
+    if upper_bbox:
+        u_left, u_top, u_right, u_bottom = upper_bbox
+        cx = (left + (u_left + u_right) / 2.0) / width
+        cy = (top + u_top + (u_bottom - u_top) * 0.55) / height
+    else:
+        cx = ((left + right) / 2.0) / width
+        cy = (top + (bottom - top) * 0.32) / height
+    cx = round(min(0.72, max(0.28, cx)), 2)
+    cy = round(min(0.45, max(0.22, cy)), 2)
+    return {"x": cx, "y": cy}
+
+
+def validate_scramble(title, scrambled):
+    """Verify authored scramble follows docs/api.md mixed_up_title rules."""
+    t_words = title.split(" ")
+    s_words = scrambled.split(" ")
+    if len(t_words) != len(s_words) or title == scrambled:
+        raise ValueError(f"Invalid authored scramble {scrambled!r} for {title!r}")
+    for tw, sw in zip(t_words, s_words):
+        if len(tw) != len(sw):
+            raise ValueError(f"Word length mismatch in scramble {scrambled!r} for {title!r}")
+        for tc, sc in zip(tw, sw):
+            if tc.isalpha() != sc.isalpha():
+                raise ValueError(f"Non-letter moved in scramble {scrambled!r} for {title!r}")
+            if not tc.isalpha() and tc != sc:
+                raise ValueError(f"Punctuation changed in scramble {scrambled!r} for {title!r}")
+        t_letters = sorted(c for c in tw if c.isalpha())
+        s_letters = sorted(c for c in sw if c.isalpha())
+        if t_letters != s_letters:
+            raise ValueError(f"Letters differ in scramble {scrambled!r} for {title!r}")
+    return scrambled
+
+
 class Media:
     def __init__(self, dist, builder):
         self.directory = dist / "v1" / "media"
@@ -134,6 +288,7 @@ class Media:
         self.builder = builder
         self.emoji_urls = {}
         self.portrait_cache = {}
+        self.asset_cache = {}
         self.emoji_files = {f.stem: f for f in (builder / "assets/emoji").glob("*.png")}
         self.emoji_files.update({f.stem: f for f in (ROOT / "assets/emoji").glob("*.png")})
 
@@ -144,6 +299,24 @@ class Media:
         if not target.exists():
             target.write_bytes(data)
         return "media/" + target.name
+
+    def static_asset(self, folder, filename):
+        key = (folder, filename)
+        if key not in self.asset_cache:
+            path = ROOT / "assets" / folder / filename
+            if not path.is_file():
+                raise ValueError(f"Missing static asset: {path}")
+            self.asset_cache[key] = self.store(filename, path.read_bytes())
+        return self.asset_cache[key]
+
+    def artwork(self, filename):
+        return self.static_asset("artwork", filename)
+
+    def font(self, filename):
+        return self.static_asset("fonts", filename)
+
+    def audio_asset(self, filename):
+        return self.static_asset("audio", filename)
 
     def emoji_asset(self, code):
         if code not in self.emoji_urls:
@@ -166,22 +339,13 @@ class Media:
             raise ValueError(f"Emoji clue has {len(codes)} glyphs")
         return ["../" + self.emoji_asset(code) for code in codes]
 
-    def cover(self, pack, code, base, light):
-        size = (960, 540)
-        canvas = Image.linear_gradient("L").resize(size)
-        canvas = ImageOps.colorize(canvas, base, light).convert("RGBA")
-        icon = Image.open(self.emoji_files[code]).convert("RGBA")
-        icon.thumbnail((354, 354), Image.Resampling.LANCZOS)
-        xy = ((size[0] - icon.width) // 2, (size[1] - icon.height) // 2)
-        canvas.alpha_composite(icon, xy)
-        return self.store(pack + "-cover.webp", webp(canvas.convert("RGB")))
-
-    def portrait(self, folder, credit):
-        cache_key = (folder, credit["name"])
+    def portrait(self, folder, credit, *, include_focus=True):
+        cache_key = (folder, credit["name"], include_focus)
         if cache_key in self.portrait_cache:
             return dict(self.portrait_cache[cache_key])
         result = {}
         pair_size = None
+        computed_focus = None
         for role in ("silhouette", "cutout", "original"):
             key = "file_photo" if role == "original" else "file_" + role
             source = folder / credit[key]
@@ -201,9 +365,13 @@ class Media:
                     if not .05 <= opacity <= .95 or (pair_size and im.size != pair_size):
                         raise ValueError(f"Invalid portrait dimensions or transparency in {source}")
                     pair_size = im.size
+                    if role == "cutout" and include_focus:
+                        computed_focus = compute_portrait_focus(im)
                 im.thumbnail((1120, 1120), Image.Resampling.LANCZOS)
                 result[role] = "../" + self.store(source.stem + ".webp", webp(im, lossless=role == "silhouette"))
         result["credit"] = credit["creditLine"]
+        if computed_focus is not None:
+            result["focus"] = computed_focus
         self.portrait_cache[cache_key] = result
         return dict(result)
 
@@ -214,7 +382,21 @@ def photo_lines(c):
             "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."]
 
 
-def make_question(src, media, folder, stars, id_prefix="q"):
+def choose_pictogram_code(src, media, default_code):
+    """Select the best matching Twemoji code for a question's medallion pictogram."""
+    for kw in src.get("iconKeywords") or ():
+        code = KEYWORD_TO_EMOJI.get(kw.lower())
+        if code and code in media.emoji_files:
+            return code
+    movie = src.get("movie")
+    if movie and movie in MOVIE_TO_EMOJI:
+        code = MOVIE_TO_EMOJI[movie]
+        if code in media.emoji_files:
+            return code
+    return default_code
+
+
+def make_question(src, media, folder, stars, id_prefix="q", *, showcase=False, default_pictogram=None):
     number = src["n"]
     q = {"id": f"{id_prefix}{number:02d}"}
     kind = src["type"]
@@ -226,11 +408,20 @@ def make_question(src, media, folder, stars, id_prefix="q"):
                  options=text(src["options"]), answer=src["answerIndex"])
     elif kind == "tf":
         q.update(type="true_false", statement=text(src["statement"]), answer=src["answer"])
+        if showcase:
+            q["questionSeconds"] = 20
+            q["answerSeconds"] = 20
     elif kind == "line":
         q.update(type="finish_the_line", line=text(src["line"]), answer=text(src["answer"]),
                  fullLine=text(src["fullLine"]), speaker=text(src["character"]))
     elif kind == "anagram":
-        q.update(type="mixed_up_title", title=src["movie"], hint=text(src["hint"]))
+        title = src["movie"]
+        q.update(type="mixed_up_title", title=title, hint=text(src["hint"]))
+        if showcase:
+            if title in AUTHORED_SCRAMBLES:
+                q["scrambled"] = validate_scramble(title, AUTHORED_SCRAMBLES[title])
+            q["questionSeconds"] = 35
+            q["answerSeconds"] = 25
     elif kind == "emoji":
         q.update(type="emoji", emoji=src["emoji"], images=media.emoji(src["emoji"]),
                  answer=src["movie"], credits=[TWEMOJI])
@@ -238,11 +429,21 @@ def make_question(src, media, folder, stars, id_prefix="q"):
         c = stars[src["name"]]
         movie, reveal = STAR_REVEALS.get(src["name"], (src.get("movie"), None))
         q.update(type="mystery_star", name=src["name"], clues=text(src["clues"]),
-                 reveal=reveal or text(src["revealLine"]), portrait=media.portrait(folder, c), credits=photo_lines(c))
+                 reveal=reveal or text(src["revealLine"]),
+                 portrait=media.portrait(folder, c, include_focus=True),
+                 credits=photo_lines(c))
         if movie:
             q["movie"] = movie
+        if showcase:
+            q["questionSeconds"] = 35
+            q["answerSeconds"] = 25
     else:
         raise ValueError(f"Unknown deck question type {kind}")
+
+    if showcase and kind in ("mc", "tf", "line") and default_pictogram:
+        code = choose_pictogram_code(src, media, default_pictogram)
+        q["image"] = "../" + media.emoji_asset(code)
+
     if "movie" in src:
         q["movie"] = src["movie"]
     if "funFact" in src:
@@ -272,12 +473,21 @@ def read_stars(folder):
     return result
 
 
-def pack_credits(questions, stars_by_name):
+def pack_credits(questions, stars_by_name, *, theme=None, audio=None):
     credits = [
         TWEMOJI,
-        "Cover: Twemoji on a coloured background, CC BY 4.0.",
+        "Covers and slide backgrounds: TinkerNorth original artwork, CC0 1.0.",
         "Portraits have been resized, cropped, cut out and converted to WebP. Each derivative keeps its source licence.",
     ]
+    if theme == "halloween":
+        credits.append("Slide fonts: Cinzel & Plus Jakarta Sans (SIL Open Font License 1.1).")
+    elif theme == "christmas":
+        credits.append("Slide fonts: Playfair Display & Nunito (SIL Open Font License 1.1).")
+    if audio == "mischief-maker":
+        credits.append(HALLOWEEN_AUDIO_ATTRIBUTION)
+    elif audio == "sugar-plum-fairy":
+        credits.append(HOLIDAY_AUDIO_ATTRIBUTION)
+
     star_questions = [q for q in questions if q["type"] == "mystery_star"]
     if len(credits) + len(star_questions) * 3 <= 50:
         for q in star_questions:
@@ -291,25 +501,50 @@ def pack_credits(questions, stars_by_name):
     return credits
 
 
-def load_source_deck(source_name, asset_folder, builder, media, id_prefix="q"):
+def load_source_deck(source_name, asset_folder, builder, media, id_prefix="q", *, showcase=False, default_pictogram=None):
     folder = builder / "assets" / asset_folder
     spec_dir = builder / "specs" if (builder / "specs").is_dir() else builder / "spec"
     deck = document(spec_dir / (source_name + ".json"))
     stars = read_stars(folder)
-    questions = [make_question(q, media, folder, stars, id_prefix=id_prefix) for q in deck["questions"]]
+    questions = [
+        make_question(q, media, folder, stars, id_prefix=id_prefix, showcase=showcase, default_pictogram=default_pictogram)
+        for q in deck["questions"]
+    ]
     if len({q["id"] for q in questions}) != len(questions) or len(questions) != deck["meta"]["count"]:
         raise ValueError(f"Question count or duplicate ID in {source_name}")
     return questions, stars
 
 
-def write_pack(pack_id, title, description, questions, stars_by_name, cover, dist, *, theme=None, audio=None):
+def write_pack(
+    pack_id,
+    title,
+    description,
+    questions,
+    stars_by_name,
+    cover,
+    dist,
+    *,
+    theme=None,
+    audio=None,
+    question_seconds=None,
+    answer_seconds=None,
+):
     pack = {
         "schemaVersion": 1,
         "id": pack_id,
         "title": title,
-        "credits": pack_credits(questions, stars_by_name),
-        "questions": questions,
     }
+    if question_seconds is not None:
+        pack["questionSeconds"] = question_seconds
+    if answer_seconds is not None:
+        pack["answerSeconds"] = answer_seconds
+    if theme:
+        pack["theme"] = theme
+    if audio:
+        pack["audio"] = audio
+    pack["credits"] = pack_credits(questions, stars_by_name, theme=theme, audio=audio)
+    pack["questions"] = questions
+
     url = "packs/" + pack_id + ".json"
     write_json(dist / "v1" / url, pack)
     entry = {
@@ -321,6 +556,8 @@ def write_pack(pack_id, title, description, questions, stars_by_name, cover, dis
         "language": "en",
         "audience": "Ages 6 to 12",
         "cover": cover,
+        "updated": PACK_UPDATED,
+        "minAppVersion": PACK_MIN_APP_VERSION,
     }
     if theme:
         entry["theme"] = theme
@@ -329,9 +566,37 @@ def write_pack(pack_id, title, description, questions, stars_by_name, cover, dis
     return entry
 
 
+def round_backgrounds(default_bg, stage_bg, spotlight_bg, answer_bg):
+    return {
+        "default": default_bg,
+        "question": stage_bg,
+        "answer": answer_bg,
+        "standard": default_bg,
+        "odd_one_out": default_bg,
+        "where_in_the_world": default_bg,
+        "who_said_it": stage_bg,
+        "true_false": default_bg,
+        "finish_the_line": stage_bg,
+        "mixed_up_title": spotlight_bg,
+        "emoji": spotlight_bg,
+        "mystery_star": spotlight_bg,
+    }
+
+
 def build_themes(media):
-    pumpkin_dec = media.emoji_asset("1f383")
-    snowflake_dec = media.emoji_asset("2744")
+    halloween_decs = [media.emoji_asset(code) for code in ("1f383", "1f47b", "1f315", "1f408-200d-2b1b")]
+    christmas_decs = [media.emoji_asset(code) for code in ("1f384", "2744", "26c4", "2b50")]
+
+    h_default = media.artwork("halloween-bg-default.webp")
+    h_stage = media.artwork("halloween-bg-stage.webp")
+    h_spotlight = media.artwork("halloween-bg-spotlight.webp")
+    h_answer = media.artwork("halloween-bg-answer.webp")
+
+    c_default = media.artwork("christmas-bg-default.webp")
+    c_stage = media.artwork("christmas-bg-stage.webp")
+    c_spotlight = media.artwork("christmas-bg-spotlight.webp")
+    c_answer = media.artwork("christmas-bg-answer.webp")
+
     return [
         {
             "id": "halloween",
@@ -368,8 +633,13 @@ def build_themes(media):
                     "mystery_star": "#D4747D",
                 },
             },
-            "glowAlpha": 0.18,
-            "decorations": [pumpkin_dec],
+            "glowAlpha": 0.24,
+            "fonts": {
+                "display": media.font("Cinzel-Bold.ttf"),
+                "body": media.font("PlusJakartaSans-SemiBold.ttf"),
+            },
+            "backgrounds": round_backgrounds(h_default, h_stage, h_spotlight, h_answer),
+            "decorations": halloween_decs,
         },
         {
             "id": "christmas",
@@ -406,21 +676,33 @@ def build_themes(media):
                     "mystery_star": "#DF6E75",
                 },
             },
-            "glowAlpha": 0.18,
-            "decorations": [snowflake_dec],
+            "glowAlpha": 0.22,
+            "fonts": {
+                "display": media.font("PlayfairDisplay-Bold.ttf"),
+                "body": media.font("Nunito-SemiBold.ttf"),
+            },
+            "backgrounds": round_backgrounds(c_default, c_stage, c_spotlight, c_answer),
+            "decorations": christmas_decs,
         },
     ]
 
 
 def build_audio(media):
-    holiday_track = ROOT / "assets/audio/sugar-plum-fairy-loop.ogg"
-    url = media.store(holiday_track.name, holiday_track.read_bytes())
     return [
+        {
+            "id": "mischief-maker",
+            "title": "Mischief Maker",
+            "artist": "Kevin MacLeod",
+            "url": media.audio_asset("mischief-maker-loop.ogg"),
+            "license": "CC BY 4.0",
+            "attribution": HALLOWEEN_AUDIO_ATTRIBUTION,
+            "gainDb": -3.0,
+        },
         {
             "id": "sugar-plum-fairy",
             "title": "Dance of the Sugar Plum Fairy",
             "artist": "Kevin MacLeod",
-            "url": url,
+            "url": media.audio_asset("sugar-plum-fairy-loop.ogg"),
             "license": "CC BY 4.0",
             "attribution": HOLIDAY_AUDIO_ATTRIBUTION,
             "gainDb": -3.0,
@@ -456,19 +738,22 @@ def make_credits(source_sections, media):
             ]
         lines.append("")
     lines += [
-        "## Emoji, covers and theme decorations",
+        "## Pack covers and slide backgrounds",
+        "",
+        "Pack covers and themed slide backgrounds are original TinkerNorth cinema illustrations, "
+        "dedicated under CC0 1.0.",
+        "",
+        "## Emoji clues, pictograms and theme decorations",
         "",
         "Twemoji artwork by Twitter, Inc. and other contributors is used under "
-        "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The artwork was rendered as PNGs. "
-        "The movie ticket, jack-o’-lantern, Christmas tree and snowflake also appear on pack covers and "
-        "slide theme decorations under CC BY 4.0.",
+        "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The artwork was rendered as PNGs "
+        "and used for emoji clues, question slide pictograms and corner theme decorations under CC BY 4.0.",
         "",
-        "The following source files supply the image clues, covers and decorations, including repeated glyphs. "
+        "The following source files supply the Twemoji artwork used across the catalog. "
         "[Twemoji artwork and notices](https://github.com/jdecked/twemoji/tree/v15.1.0).",
         "",
     ]
-    cover_codes = {FULL_PACK["cover_emoji"], *(p["cover_emoji"] for p in THEMED_PACKS)}
-    for code in sorted(media.emoji_urls.keys() | cover_codes):
+    for code in sorted(media.emoji_urls.keys()):
         glyph = "".join(chr(int(cp, 16)) for cp in code.split("-"))
         lines.append(f"- {glyph} [{code}](https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/{code}.svg)")
     lines += [
@@ -479,11 +764,16 @@ def make_credits(source_sections, media):
         "([incompetech.com](https://incompetech.com/music/royalty-free/)) is licensed under "
         "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The bundled track is trimmed, normalised and looped.",
         "",
+        "Halloween movie night plays “Mischief Maker” by Kevin MacLeod "
+        "([incompetech.com](https://incompetech.com/music/royalty-free/)), licensed under "
+        "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), trimmed, loudness-normalised and encoded to Ogg Vorbis.",
+        "",
         "Christmas movie night plays “Dance of the Sugar Plum Fairy” by Kevin MacLeod "
         "([incompetech.com](https://incompetech.com/music/royalty-free/)), licensed under "
         "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), trimmed, loudness-normalised and encoded to Ogg Vorbis.",
         "",
-        "The website uses Inter Regular and Bold by The Inter Project Authors "
+        "Slide theme fonts use Cinzel, Plus Jakarta Sans, Playfair Display and Nunito "
+        "(all SIL Open Font License 1.1). The website uses Inter Regular and Bold by The Inter Project Authors "
         "(SIL Open Font License 1.1) and the Nord palette by Sven Greb (MIT). "
         "The served site includes the original notices in its licenses directory.",
         "",
@@ -517,7 +807,7 @@ def build(android, builder, dist):
         credit_sections.append((section_title, stars, qs))
 
     full_questions = interleave_full_pack(full_source_lists, FULL_PACK["offsets"])
-    full_cover = media.cover(FULL_PACK["id"], FULL_PACK["cover_emoji"], *FULL_PACK["cover_colors"])
+    full_cover = media.artwork(FULL_PACK["cover_artwork"])
     full_entry = write_pack(
         FULL_PACK["id"],
         FULL_PACK["title"],
@@ -530,8 +820,16 @@ def build(android, builder, dist):
 
     pack_entries = [full_entry]
     for spec in THEMED_PACKS:
-        qs, stars = load_source_deck(spec["source"], spec["assets"], builder, media, id_prefix="q")
-        cover = media.cover(spec["id"], spec["cover_emoji"], *spec["cover_colors"])
+        qs, stars = load_source_deck(
+            spec["source"],
+            spec["assets"],
+            builder,
+            media,
+            id_prefix="q",
+            showcase=spec.get("showcase", False),
+            default_pictogram=spec.get("default_pictogram"),
+        )
+        cover = media.artwork(spec["cover_artwork"])
         entry = write_pack(
             spec["id"],
             spec["title"],
@@ -542,6 +840,8 @@ def build(android, builder, dist):
             dist,
             theme=spec.get("theme"),
             audio=spec.get("audio"),
+            question_seconds=spec.get("question_seconds"),
+            answer_seconds=spec.get("answer_seconds"),
         )
         pack_entries.append(entry)
 

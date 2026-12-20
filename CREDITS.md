@@ -45,11 +45,15 @@ Each source link identifies the photographer, source file and applicable licence
 - **J.K. Simmons** (c50). Jay Dixit. [JK Simmons at the 2024 Toronto International Film Festival.jpg](<https://commons.wikimedia.org/wiki/File:JK_Simmons_at_the_2024_Toronto_International_Film_Festival.jpg>). [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>).
 - **Anna Kendrick** (c56). David Shankbone. [Anna Kendrick 2011 Shankbone.JPG](<https://commons.wikimedia.org/wiki/File:Anna_Kendrick_2011_Shankbone.JPG>). [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0/>).
 
-## Emoji, covers and theme decorations
+## Pack covers and slide backgrounds
 
-Twemoji artwork by Twitter, Inc. and other contributors is used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The artwork was rendered as PNGs. The movie ticket, jack-o’-lantern, Christmas tree and snowflake also appear on pack covers and slide theme decorations under CC BY 4.0.
+Pack covers and themed slide backgrounds are original TinkerNorth cinema illustrations, dedicated under CC0 1.0.
 
-The following source files supply the image clues, covers and decorations, including repeated glyphs. [Twemoji artwork and notices](https://github.com/jdecked/twemoji/tree/v15.1.0).
+## Emoji clues, pictograms and theme decorations
+
+Twemoji artwork by Twitter, Inc. and other contributors is used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The artwork was rendered as PNGs and used for emoji clues, question slide pictograms and corner theme decorations under CC BY 4.0.
+
+The following source files supply the Twemoji artwork used across the catalog. [Twemoji artwork and notices](https://github.com/jdecked/twemoji/tree/v15.1.0).
 
 - 🌕 [1f315](https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f315.svg)
 - 🌵 [1f335](https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f335.svg)
@@ -131,6 +135,8 @@ The following source files supply the image clues, covers and decorations, inclu
 
 The default track is built into the Android app. “Sneaky Snitch” by Kevin MacLeod ([incompetech.com](https://incompetech.com/music/royalty-free/)) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The bundled track is trimmed, normalised and looped.
 
+Halloween movie night plays “Mischief Maker” by Kevin MacLeod ([incompetech.com](https://incompetech.com/music/royalty-free/)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), trimmed, loudness-normalised and encoded to Ogg Vorbis.
+
 Christmas movie night plays “Dance of the Sugar Plum Fairy” by Kevin MacLeod ([incompetech.com](https://incompetech.com/music/royalty-free/)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), trimmed, loudness-normalised and encoded to Ogg Vorbis.
 
-The website uses Inter Regular and Bold by The Inter Project Authors (SIL Open Font License 1.1) and the Nord palette by Sven Greb (MIT). The served site includes the original notices in its licenses directory.
+Slide theme fonts use Cinzel, Plus Jakarta Sans, Playfair Display and Nunito (all SIL Open Font License 1.1). The website uses Inter Regular and Bold by The Inter Project Authors (SIL Open Font License 1.1) and the Nord palette by Sven Greb (MIT). The served site includes the original notices in its licenses directory.
