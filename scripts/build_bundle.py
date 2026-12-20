@@ -569,13 +569,9 @@ def write_pack(
 def round_backgrounds(default_bg, stage_bg, spotlight_bg, answer_bg):
     return {
         "default": default_bg,
-        "question": stage_bg,
+        "question": default_bg,
         "answer": answer_bg,
-        "standard": default_bg,
-        "odd_one_out": default_bg,
-        "where_in_the_world": default_bg,
         "who_said_it": stage_bg,
-        "true_false": default_bg,
         "finish_the_line": stage_bg,
         "mixed_up_title": spotlight_bg,
         "emoji": spotlight_bg,
