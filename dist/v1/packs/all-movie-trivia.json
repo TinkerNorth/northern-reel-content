@@ -4,7 +4,7 @@
   "title": "All movie trivia",
   "credits": [
     "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/",
-    "Cover: Twemoji on a coloured background, CC BY 4.0.",
+    "Covers and slide backgrounds: TinkerNorth original artwork, CC0 1.0.",
     "Portraits have been resized, cropped, cut out and converted to WebP. Each derivative keeps its source licence.",
     "Full source and licence URLs for all portraits: https://trivia.tinkernorth.com/CREDITS.md",
     "Dwayne Johnson. Photo: Eva Rinaldi Celebrity and Live Music Photographer, CC BY-SA 2.0, via Wikimedia Commons",
@@ -107,7 +107,11 @@
         "silhouette": "../media/dwayne-johnson-silhouette-5465266319bae57e.webp",
         "cutout": "../media/dwayne-johnson-cutout-ada6fa1f800c8f92.webp",
         "original": "../media/dwayne-johnson-photo-f49ec5933a0bdd9a.webp",
-        "credit": "Photo: Eva Rinaldi Celebrity and Live Music Photographer, CC BY-SA 2.0, via Wikimedia Commons"
+        "credit": "Photo: Eva Rinaldi Celebrity and Live Music Photographer, CC BY-SA 2.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.5,
+          "y": 0.29
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -245,7 +249,11 @@
         "silhouette": "../media/tim-allen-silhouette-f363ce52169ec728.webp",
         "cutout": "../media/tim-allen-cutout-a529b7ed89efc314.webp",
         "original": "../media/tim-allen-photo-9d0dbbe0d465b79d.webp",
-        "credit": "Photo: MingleMediaTVNetwork, CC BY-SA 2.0, via Wikimedia Commons"
+        "credit": "Photo: MingleMediaTVNetwork, CC BY-SA 2.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.5,
+          "y": 0.27
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -336,7 +344,11 @@
         "silhouette": "../media/selena-gomez-silhouette-ab4e257c030ddc98.webp",
         "cutout": "../media/selena-gomez-cutout-5488f9fa3be4cb32.webp",
         "original": "../media/selena-gomez-photo-d4c8d92735f4fc6e.webp",
-        "credit": "Photo: Frank Sun / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons"
+        "credit": "Photo: Frank Sun / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.56,
+          "y": 0.25
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -429,7 +441,11 @@
         "silhouette": "../media/tom-hanks-silhouette-3804048ee3368d95.webp",
         "cutout": "../media/tom-hanks-cutout-09f9003a42457b4a.webp",
         "original": "../media/tom-hanks-photo-5651fd633c09ba25.webp",
-        "credit": "Photo: Dick Thomas Johnson, CC BY-SA 2.5, via Wikimedia Commons"
+        "credit": "Photo: Dick Thomas Johnson, CC BY-SA 2.5, via Wikimedia Commons",
+        "focus": {
+          "x": 0.47,
+          "y": 0.24
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -571,7 +587,11 @@
         "silhouette": "../media/zooey-deschanel-silhouette-71bf406556dadf87.webp",
         "cutout": "../media/zooey-deschanel-cutout-91df831a043c00c6.webp",
         "original": "../media/zooey-deschanel-photo-9209fdfa843df732.webp",
-        "credit": "Photo: Genevieve, CC BY 2.0, via Wikimedia Commons"
+        "credit": "Photo: Genevieve, CC BY 2.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.56,
+          "y": 0.26
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -670,7 +690,11 @@
         "silhouette": "../media/jenna-ortega-silhouette-fcd0a93f9c354392.webp",
         "cutout": "../media/jenna-ortega-cutout-c81c49858683f870.webp",
         "original": "../media/jenna-ortega-photo-2e33e20d8a7a41b7.webp",
-        "credit": "Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons"
+        "credit": "Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.51,
+          "y": 0.25
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -761,7 +785,11 @@
         "silhouette": "../media/jack-black-silhouette-481f2d4138efbc79.webp",
         "cutout": "../media/jack-black-cutout-e294e2ee561dd9a8.webp",
         "original": "../media/jack-black-photo-0dd4ee140f5aa43f.webp",
-        "credit": "Photo: Eva Rinaldi, CC BY-SA 2.0, via Wikimedia Commons"
+        "credit": "Photo: Eva Rinaldi, CC BY-SA 2.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.37,
+          "y": 0.24
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -899,7 +927,11 @@
         "silhouette": "../media/kurt-russell-silhouette-502f2d90ad7f732b.webp",
         "cutout": "../media/kurt-russell-cutout-2c6dc95a1ba18a3a.webp",
         "original": "../media/kurt-russell-photo-e4c8ccd103edb553.webp",
-        "credit": "Photo: Gage Skidmore, CC BY-SA 3.0, via Wikimedia Commons"
+        "credit": "Photo: Gage Skidmore, CC BY-SA 3.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.5,
+          "y": 0.27
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -997,7 +1029,11 @@
         "silhouette": "../media/owen-wilson-silhouette-5bc6a4687de4d498.webp",
         "cutout": "../media/owen-wilson-cutout-e24e7ad9989389c1.webp",
         "original": "../media/owen-wilson-photo-3a5b8b74c8a3cdcf.webp",
-        "credit": "Photo: aphrodite-in-nyc from new york city, CC BY 2.0, via Wikimedia Commons"
+        "credit": "Photo: aphrodite-in-nyc from new york city, CC BY 2.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.49,
+          "y": 0.25
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -1088,7 +1124,11 @@
         "silhouette": "../media/zendaya-silhouette-10809c5dc0d1b191.webp",
         "cutout": "../media/zendaya-cutout-738b8a45cd26ea16.webp",
         "original": "../media/zendaya-photo-8d957a7f1fc3cd59.webp",
-        "credit": "Photo: © Glenn Francis, www.PacificProDigital.com, CC BY-SA 4.0, via Wikimedia Commons"
+        "credit": "Photo: © Glenn Francis, www.PacificProDigital.com, CC BY-SA 4.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.56,
+          "y": 0.27
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -1216,7 +1256,11 @@
         "silhouette": "../media/benedict-cumberbatch-silhouette-3679133134ea73f0.webp",
         "cutout": "../media/benedict-cumberbatch-cutout-4aeb3bfbc9483673.webp",
         "original": "../media/benedict-cumberbatch-photo-0809d11c1b40ceca.webp",
-        "credit": "Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons"
+        "credit": "Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.47,
+          "y": 0.27
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -1309,7 +1353,11 @@
         "silhouette": "../media/catherine-ohara-silhouette-2f4236676a6957c1.webp",
         "cutout": "../media/catherine-ohara-cutout-1215b311b1a3e21e.webp",
         "original": "../media/catherine-ohara-photo-12c5fcef0bcdea3a.webp",
-        "credit": "Photo: John Sears / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons"
+        "credit": "Photo: John Sears / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.5,
+          "y": 0.25
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -1408,7 +1456,11 @@
         "silhouette": "../media/emma-watson-silhouette-2e1691903e6d64e5.webp",
         "cutout": "../media/emma-watson-cutout-0a5675c77e2a903a.webp",
         "original": "../media/emma-watson-photo-9746c5933e574c61.webp",
-        "credit": "Photo: David Shankbone, CC BY 3.0, via Wikimedia Commons"
+        "credit": "Photo: David Shankbone, CC BY 3.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.53,
+          "y": 0.29
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -1546,7 +1598,11 @@
         "silhouette": "../media/hugh-jackman-silhouette-866e2c1a4ae44daa.webp",
         "cutout": "../media/hugh-jackman-cutout-d924443c2cb41ea3.webp",
         "original": "../media/hugh-jackman-photo-ed8bc8ab5c51bbef.webp",
-        "credit": "Photo: Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons"
+        "credit": "Photo: Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.51,
+          "y": 0.27
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -1637,7 +1693,11 @@
         "silhouette": "../media/jamie-lee-curtis-silhouette-f87c5e4e7d158bbd.webp",
         "cutout": "../media/jamie-lee-curtis-cutout-5524ccc7c3b8a4c1.webp",
         "original": "../media/jamie-lee-curtis-photo-ccb079acf1da4882.webp",
-        "credit": "Photo: Gabriel Hutchinson / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons"
+        "credit": "Photo: Gabriel Hutchinson / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.51,
+          "y": 0.24
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -1730,7 +1790,11 @@
         "silhouette": "../media/chris-pratt-silhouette-5d45bd0884fb834d.webp",
         "cutout": "../media/chris-pratt-cutout-836b086e670c9701.webp",
         "original": "../media/chris-pratt-photo-4ee787236b1e8494.webp",
-        "credit": "Photo: Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
+        "credit": "Photo: Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.48,
+          "y": 0.29
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -1872,7 +1936,11 @@
         "silhouette": "../media/arnold-schwarzenegger-silhouette-78edea3a2e4a84ce.webp",
         "cutout": "../media/arnold-schwarzenegger-cutout-ea5ecf35e78144a8.webp",
         "original": "../media/arnold-schwarzenegger-photo-1ce338dddabc491a.webp",
-        "credit": "Photo: State of California, Public domain, via Wikimedia Commons"
+        "credit": "Photo: State of California, Public domain, via Wikimedia Commons",
+        "focus": {
+          "x": 0.52,
+          "y": 0.27
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -1970,7 +2038,11 @@
         "silhouette": "../media/paul-rudd-silhouette-8cfe55f4714991dc.webp",
         "cutout": "../media/paul-rudd-cutout-6ad12286f1fcb494.webp",
         "original": "../media/paul-rudd-photo-da2bd3959726c12a.webp",
-        "credit": "Photo: Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons"
+        "credit": "Photo: Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.5,
+          "y": 0.25
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -2061,7 +2133,11 @@
         "silhouette": "../media/jim-carrey-silhouette-12f690d7aafe39ae.webp",
         "cutout": "../media/jim-carrey-cutout-f42ad56ed9212e5e.webp",
         "original": "../media/jim-carrey-photo-3672855f6faef320.webp",
-        "credit": "Photo: SHOWTIME, CC BY 3.0, via Wikimedia Commons"
+        "credit": "Photo: SHOWTIME, CC BY 3.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.53,
+          "y": 0.24
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -2185,7 +2261,11 @@
         "silhouette": "../media/michael-caine-silhouette-a5c028ed179be46d.webp",
         "cutout": "../media/michael-caine-cutout-5efcf5468883fce4.webp",
         "original": "../media/michael-caine-photo-6f255d38f6a03579.webp",
-        "credit": "Photo: Manfred Werner / Tsui, CC BY-SA 3.0, via Wikimedia Commons"
+        "credit": "Photo: Manfred Werner / Tsui, CC BY-SA 3.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.46,
+          "y": 0.26
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -2276,7 +2356,11 @@
         "silhouette": "../media/anne-hathaway-silhouette-b42e2331ae1e052f.webp",
         "cutout": "../media/anne-hathaway-cutout-a2fc732250cb93f4.webp",
         "original": "../media/anne-hathaway-photo-ce73f955d86f90d4.webp",
-        "credit": "Photo: Harald Krichel, CC BY-SA 3.0, via Wikimedia Commons"
+        "credit": "Photo: Harald Krichel, CC BY-SA 3.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.5,
+          "y": 0.24
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -2374,7 +2458,11 @@
         "silhouette": "../media/will-smith-silhouette-6ca2fca51aed1fd7.webp",
         "cutout": "../media/will-smith-cutout-fe0a64b7fd8bdbc0.webp",
         "original": "../media/will-smith-photo-09a09d9059955b3c.webp",
-        "credit": "Photo: Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons"
+        "credit": "Photo: Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.55,
+          "y": 0.26
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -2512,7 +2600,11 @@
         "silhouette": "../media/j-k-simmons-silhouette-fc0654ce0b1af05d.webp",
         "cutout": "../media/j-k-simmons-cutout-1e2d1f5376d334ca.webp",
         "original": "../media/j-k-simmons-photo-7bd5fc827e392ad3.webp",
-        "credit": "Photo: Jay Dixit, CC BY-SA 4.0, via Wikimedia Commons"
+        "credit": "Photo: Jay Dixit, CC BY-SA 4.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.43,
+          "y": 0.27
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -2603,7 +2695,11 @@
         "silhouette": "../media/michael-keaton-silhouette-6b4f2a6163121845.webp",
         "cutout": "../media/michael-keaton-cutout-d4b8fa12d1408e9f.webp",
         "original": "../media/michael-keaton-photo-a6826fa06ebba280.webp",
-        "credit": "Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons"
+        "credit": "Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.54,
+          "y": 0.25
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -2696,7 +2792,11 @@
         "silhouette": "../media/steve-carell-silhouette-f212e56d43dc2469.webp",
         "cutout": "../media/steve-carell-cutout-d2cceff951cccf14.webp",
         "original": "../media/steve-carell-photo-1335051ddab385a1.webp",
-        "credit": "Photo: Kevin Paul, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Photo: Kevin Paul, CC BY 4.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.55,
+          "y": 0.26
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -2831,7 +2931,11 @@
         "silhouette": "../media/anna-kendrick-silhouette-b9e2efc414419c76.webp",
         "cutout": "../media/anna-kendrick-cutout-69c234457afd5c1e.webp",
         "original": "../media/anna-kendrick-photo-3efe0b05cc754f20.webp",
-        "credit": "Photo: David Shankbone, CC BY 3.0, via Wikimedia Commons"
+        "credit": "Photo: David Shankbone, CC BY 3.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.51,
+          "y": 0.27
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -2915,7 +3019,11 @@
         "silhouette": "../media/bette-midler-silhouette-0f7f8c5a00468aaa.webp",
         "cutout": "../media/bette-midler-cutout-6499dec347876e31.webp",
         "original": "../media/bette-midler-photo-723a553e00e69e0d.webp",
-        "credit": "Photo: Shawn Miller / Library of Congress (Library of Congress Life), CC0 1.0, via Wikimedia Commons"
+        "credit": "Photo: Shawn Miller / Library of Congress (Library of Congress Life), CC0 1.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.48,
+          "y": 0.25
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -2995,7 +3103,11 @@
         "silhouette": "../media/awkwafina-silhouette-da56cb4c303dedd4.webp",
         "cutout": "../media/awkwafina-cutout-43da7ca466af730c.webp",
         "original": "../media/awkwafina-photo-98429172a919b4ea.webp",
-        "credit": "Photo: JaceMerlyn, CC BY-SA 4.0, via Wikimedia Commons"
+        "credit": "Photo: JaceMerlyn, CC BY-SA 4.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.42,
+          "y": 0.26
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -3121,7 +3233,11 @@
         "silhouette": "../media/will-ferrell-silhouette-9d0cb3d42ca20236.webp",
         "cutout": "../media/will-ferrell-cutout-d2205421d66da8ca.webp",
         "original": "../media/will-ferrell-photo-63f5930a122da60a.webp",
-        "credit": "Photo: Adam Chitayat, CC BY-SA 4.0, via Wikimedia Commons"
+        "credit": "Photo: Adam Chitayat, CC BY-SA 4.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.52,
+          "y": 0.27
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
@@ -3214,7 +3330,11 @@
         "silhouette": "../media/adam-sandler-silhouette-03f5f5286480e1a3.webp",
         "cutout": "../media/adam-sandler-cutout-51fd1d200c687cb2.webp",
         "original": "../media/adam-sandler-photo-c17441bcd98834a9.webp",
-        "credit": "Photo: Elena Ternovaja, CC BY-SA 3.0, via Wikimedia Commons"
+        "credit": "Photo: Elena Ternovaja, CC BY-SA 3.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.49,
+          "y": 0.25
+        }
       },
       "credits": [
         "Question adapted from the family movie-night deck.",
