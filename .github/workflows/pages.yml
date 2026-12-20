@@ -1,4 +1,4 @@
-name: Deploy Trivia content
+name: Deploy Northern Reel content
 
 on:
   pull_request:
@@ -45,7 +45,7 @@ jobs:
           assert manifest["files"] == actual, "dist/ does not match dist/.trivia-bundle.json"
           for required in (".nojekyll", "CNAME", "index.html", "privacy/index.html", "v1/catalog.json"):
               assert (dist / required).is_file(), f"Missing dist/{required}"
-          assert (dist / "CNAME").read_text(encoding="utf-8").strip() == "trivia.tinkernorth.com"
+          assert (dist / "CNAME").read_text(encoding="utf-8").strip() == "northern-reel.tinkernorth.com"
           print(f"Verified {len(actual)} files in dist/.")
           PY
 

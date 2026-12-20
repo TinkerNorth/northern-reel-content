@@ -8,8 +8,8 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
 
-REPOSITORY = "https://github.com/TinkerNorth/trivia-android"
-CUSTOM_DOMAIN = "trivia.tinkernorth.com"
+REPOSITORY = "https://github.com/TinkerNorth/northern-reel-android"
+CUSTOM_DOMAIN = "northern-reel.tinkernorth.com"
 INLINE = re.compile(r"\[([^\]]+)\]\(([^)]+)\)|`([^`]+)`|\*\*([^*]+)\*\*|\*([^*]+)\*")
 
 

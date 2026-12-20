@@ -3,7 +3,7 @@ set -euo pipefail
 
 : "${AWS_PROFILE:?Set AWS_PROFILE to the publisher AWS profile}"
 : "${CLOUDFRONT_DISTRIBUTION_ID:?Set CLOUDFRONT_DISTRIBUTION_ID to the trivia distribution ID}"
-bucket="${S3_BUCKET:-trivia.tinkernorth.com}"
+bucket="${S3_BUCKET:-northern-reel.tinkernorth.com}"
 cd "$(dirname "$0")"
 dist=dist
 target="s3://$bucket"

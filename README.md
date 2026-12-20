@@ -21,7 +21,7 @@ for children ages 6 to 12.
 ## Build
 
 Install Python 3.10 or newer with Pillow. Place the original
-`trivia-builder` and [Android source](https://github.com/TinkerNorth/trivia-android)
+`trivia-builder` and [Android source](https://github.com/TinkerNorth/northern-reel-android)
 beside this checkout, or pass their locations explicitly.
 
 ```sh
@@ -74,10 +74,10 @@ Release builds use HTTPS servers.
 
 The static site in [dist](dist/) is deployed to **GitHub Pages** by
 [`.github/workflows/pages.yml`](.github/workflows/pages.yml) on every push to
-`main` and served at `https://trivia.tinkernorth.com` via a Route 53 CNAME
+`main` and served at `https://northern-reel.tinkernorth.com` via a Route 53 CNAME
 pointing to `tinkernorth.github.io`. See [hosting instructions](infra/README.md)
 for DNS setup and verification.
 
 The checked-in [privacy page](dist/privacy/index.html) is generated from
-the Northern Reel privacy policy (`trivia-android/PRIVACY.md`). Keep the privacy policy's
+the Northern Reel privacy policy (`northern-reel-android/PRIVACY.md`). Keep the privacy policy's
 hosting disclosure aligned with GitHub Pages.

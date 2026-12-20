@@ -74,7 +74,7 @@ FULL_PACK = {
 
 ROUNDS = {"standard": "standard", "odd": "odd_one_out", "where": "where_in_the_world", "who": "who_said_it"}
 TWEMOJI = "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
-LUCIDE_CREDIT = "Corner emblems: Lucide Icons (ISC licence). https://trivia.tinkernorth.com/licenses/Lucide-ISC.txt"
+LUCIDE_CREDIT = "Corner emblems: Lucide Icons (ISC licence). https://northern-reel.tinkernorth.com/licenses/Lucide-ISC.txt"
 
 AUDIO_TRACK_SPECS = (
     {
@@ -558,7 +558,7 @@ def pack_credits(questions, stars_by_name, *, theme=None, audio_ids=()):
     credits = [
         TWEMOJI,
         "Covers, backgrounds and question photos: Wikimedia Commons contributors (CC0 / Public domain / CC BY / CC BY-SA). "
-        "Full sources and licences: https://trivia.tinkernorth.com/CREDITS.md",
+        "Full sources and licences: https://northern-reel.tinkernorth.com/CREDITS.md",
         "Portraits have been resized, cropped, cut out and converted to WebP. Each derivative keeps its source licence.",
     ]
     if theme == "halloween":
@@ -578,7 +578,7 @@ def pack_credits(questions, stars_by_name, *, theme=None, audio_ids=()):
             c = stars_by_name[q["name"]]
             credits.extend([q["name"] + ". " + c["creditLine"], c["source_url"], c["license_url"]])
     else:
-        credits.append("Full source and licence URLs for all portraits: https://trivia.tinkernorth.com/CREDITS.md")
+        credits.append("Full source and licence URLs for all portraits: https://northern-reel.tinkernorth.com/CREDITS.md")
         for q in star_questions:
             c = stars_by_name[q["name"]]
             credits.append(q["name"] + ". " + c["creditLine"])
