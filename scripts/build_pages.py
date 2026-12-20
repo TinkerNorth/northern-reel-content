@@ -158,7 +158,7 @@ def write_pages(android_root: Path, dist: Path) -> None:
     body = policy_html((android_root / "PRIVACY.md").read_text(encoding="utf-8"))
     (privacy / "index.html").write_text(page("Trivia Android privacy policy", body, font_urls, "../"), encoding="utf-8")
     home = f"""<h1>Movie night trivia</h1>
-<p>Trivia packs for the TinkerNorth Android app. Choose a pack on your TV or phone to play.</p>
+<p>Trivia packs for the TinkerNorth Android TV app. Choose a pack on your Android TV or Google TV to play.</p>
 <nav aria-label="Trivia resources"><ul>
 <li><a href="v1/catalog.json">Pack catalog (JSON)</a></li>
 <li><a href="privacy/">Privacy policy</a></li>
