@@ -151,6 +151,10 @@ def write_pages(android_root: Path, dist: Path) -> None:
     content_fonts = Path(__file__).resolve().parents[1] / "assets/fonts"
     for notice in sorted(content_fonts.glob("*-OFL.txt")):
         shutil.copyfile(notice, licenses / notice.name)
+    content_licenses = Path(__file__).resolve().parents[1] / "assets/licenses"
+    if content_licenses.is_dir():
+        for notice in sorted(content_licenses.glob("*.txt")):
+            shutil.copyfile(notice, licenses / notice.name)
     body = policy_html((android_root / "PRIVACY.md").read_text(encoding="utf-8"))
     (privacy / "index.html").write_text(page("Trivia Android privacy policy", body, font_urls, "../"), encoding="utf-8")
     home = f"""<h1>Movie night trivia</h1>

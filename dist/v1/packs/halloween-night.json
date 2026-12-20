@@ -6,12 +6,20 @@
   "answerSeconds": 25,
   "theme": "halloween",
   "audio": "mischief-maker",
+  "audioPlaylist": [
+    "mischief-maker",
+    "hall-of-the-mountain-king",
+    "ghost-dance"
+  ],
   "credits": [
     "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/",
-    "Covers and slide backgrounds: TinkerNorth original artwork, CC0 1.0.",
+    "Covers, backgrounds and question photos: Wikimedia Commons contributors (CC0 / Public domain / CC BY / CC BY-SA). Full sources and licences: https://trivia.tinkernorth.com/CREDITS.md",
     "Portraits have been resized, cropped, cut out and converted to WebP. Each derivative keeps its source licence.",
+    "Corner emblems: Lucide Icons (ISC licence). https://trivia.tinkernorth.com/licenses/Lucide-ISC.txt",
     "Slide fonts: Cinzel & Plus Jakarta Sans (SIL Open Font License 1.1).",
     "\"Mischief Maker\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License.",
+    "\"Hall of the Mountain King\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License.",
+    "\"Ghost Dance\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License.",
     "Adam Sandler. Photo: Elena Ternovaja, CC BY-SA 3.0, via Wikimedia Commons",
     "https://commons.wikimedia.org/wiki/File:Adam_Sandler_at_Berlinale_2024.jpg",
     "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -56,12 +64,13 @@
         "Pearls"
       ],
       "answer": 0,
-      "image": "../media/twemoji-1f6aa-60fc1707bc29308a.png",
-      "movie": "Coraline",
-      "funFact": "Coraline was the very first movie from Laika, the stop-motion studio behind ParaNorman.",
+      "image": "../media/med-door-f25d0a21d530b876.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: David Adam Kess, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Coraline",
+      "funFact": "Coraline was the very first movie from Laika, the stop-motion studio behind ParaNorman."
     },
     {
       "id": "q02",
@@ -107,12 +116,13 @@
         "The Howling Three"
       ],
       "answer": 1,
-      "image": "../media/twemoji-1f47b-adae0465b4d887c4.png",
-      "movie": "Casper",
-      "funFact": "They're Stretch, Stinkie and Fatso. Casper was the first film with a fully CGI lead.",
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Casper",
+      "funFact": "They're Stretch, Stinkie and Fatso. Casper was the first film with a fully CGI lead."
     },
     {
       "id": "q04",
@@ -144,12 +154,13 @@
         "Rex"
       ],
       "answer": 2,
-      "image": "../media/twemoji-1f436-2b1e1f93e2c1ba6f.png",
-      "movie": "Frankenweenie",
-      "funFact": "Sparky is a bull terrier. The whole movie is in black and white, like old monster films.",
+      "image": "../media/med-dog-fb2d97935a5924d2.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: CONTRERAS Roberto, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Frankenweenie",
+      "funFact": "Sparky is a bull terrier. The whole movie is in black and white, like old monster films."
     },
     {
       "id": "q06",
@@ -158,12 +169,13 @@
       "answer": true,
       "questionSeconds": 20,
       "answerSeconds": 20,
-      "image": "../media/twemoji-1f437-67afe3a7ea8c35ed.png",
-      "movie": "Spirited Away",
-      "funFact": "Spirited Away won the Oscar for Best Animated Feature in 2003.",
+      "image": "../media/med-pig-7c2337adb7a64be1.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Modris Putns, CC BY-SA 3.0, via Wikimedia Commons"
+      ],
+      "movie": "Spirited Away",
+      "funFact": "Spirited Away won the Oscar for Best Animated Feature in 2003."
     },
     {
       "id": "q07",
@@ -177,12 +189,13 @@
         "A living hand"
       ],
       "answer": 3,
-      "image": "../media/twemoji-1f3f0-1b6820dd88828813.png",
-      "movie": "The Addams Family",
-      "funFact": "In the 1991 movie, Thing was played by a real hand: magician Christopher Hart's!",
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "The Addams Family",
+      "funFact": "In the 1991 movie, Thing was played by a real hand: magician Christopher Hart's!"
     },
     {
       "id": "q08",
@@ -228,12 +241,13 @@
         "Never let it watch TV"
       ],
       "answer": 3,
-      "image": "../media/twemoji-1f4e6-2ee806c9e77640d1.png",
-      "movie": "Gremlins",
-      "funFact": "Gremlins is actually set at Christmas: the Mogwai is a present for Billy from his dad.",
+      "image": "../media/med-gift-a2f95ad7dfa6a415.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Ross Dunn, CC BY-SA 2.0, via Wikimedia Commons"
+      ],
+      "movie": "Gremlins",
+      "funFact": "Gremlins is actually set at Christmas: the Mogwai is a present for Billy from his dad."
     },
     {
       "id": "q10",
@@ -242,12 +256,13 @@
       "answer": "kooky",
       "fullLine": "They're creepy and they're kooky.",
       "speaker": "The Addams Family theme song",
-      "image": "../media/twemoji-1f3f0-1b6820dd88828813.png",
-      "movie": "The Addams Family",
-      "funFact": "The snap-snap theme comes from the 1964 TV show. The 2019 cartoon movie snaps along too.",
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "The Addams Family",
+      "funFact": "The snap-snap theme comes from the 1964 TV show. The 2019 cartoon movie snaps along too."
     },
     {
       "id": "q11",
@@ -261,12 +276,13 @@
         "A cursed carnival"
       ],
       "answer": 0,
-      "image": "../media/twemoji-2728-53f8f63507a4490a.png",
-      "movie": "Goosebumps",
-      "funFact": "Jack Black plays author R.L. Stine, and he also voices Slappy and the Invisible Boy.",
+      "image": "../media/med-books-65ce8f7f11ded3f6.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Clem Onojeghuo clemono2, CC0 1.0, via Wikimedia Commons"
+      ],
+      "movie": "Goosebumps",
+      "funFact": "Jack Black plays author R.L. Stine, and he also voices Slappy and the Invisible Boy."
     },
     {
       "id": "q12",
@@ -298,12 +314,13 @@
         "Boston, Massachusetts"
       ],
       "answer": 1,
-      "image": "../media/twemoji-1f9d9-200d-2640-8f529bb78359d08a.png",
-      "movie": "Hocus Pocus 2",
-      "funFact": "The real Salem throws a month-long Halloween festival every October.",
+      "image": "../media/med-candle-9cbac9de221c7e46.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: W.carter, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Hocus Pocus 2",
+      "funFact": "The real Salem throws a month-long Halloween festival every October."
     },
     {
       "id": "q14",
@@ -349,12 +366,13 @@
         "The Boo Bowl"
       ],
       "answer": 2,
-      "image": "../media/twemoji-1f47b-adae0465b4d887c4.png",
-      "movie": "Monsters University",
-      "funFact": "Monsters University is a prequel: it shows how Mike and Sulley met as college students.",
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Monsters University",
+      "funFact": "Monsters University is a prequel: it shows how Mike and Sulley met as college students."
     },
     {
       "id": "q16",
@@ -363,12 +381,13 @@
       "answer": false,
       "questionSeconds": 20,
       "answerSeconds": 20,
-      "image": "../media/twemoji-1f3f0-1b6820dd88828813.png",
-      "movie": "Haunted Mansion",
-      "funFact": "The mansion holds 999 happy haunts, and there's always room for one more.",
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Haunted Mansion",
+      "funFact": "The mansion holds 999 happy haunts, and there's always room for one more."
     },
     {
       "id": "q17",
@@ -382,12 +401,13 @@
         "Snoopy"
       ],
       "answer": 0,
-      "image": "../media/twemoji-1f383-bbd335aa90d91e60.png",
-      "movie": "It's the Great Pumpkin, Charlie Brown",
-      "funFact": "Poor Charlie Brown gets a rock at every single house. The special first aired in 1966.",
+      "image": "../media/med-pumpkin-4f33084f82f7a2a2.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: NewFearOC, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "It's the Great Pumpkin, Charlie Brown",
+      "funFact": "Poor Charlie Brown gets a rock at every single house. The special first aired in 1966."
     },
     {
       "id": "q18",
@@ -419,12 +439,13 @@
         "Jiji"
       ],
       "answer": 3,
-      "image": "../media/twemoji-1f408-200d-2b1b-f2c872f7ddc8f112.png",
-      "movie": "Kiki's Delivery Service",
-      "funFact": "In the English version, Jiji is voiced by Phil Hartman, who was also a Simpsons voice.",
+      "image": "../media/med-black-cat-8dd290eafab63e36.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Candeadly, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Kiki's Delivery Service",
+      "funFact": "In the English version, Jiji is voiced by Phil Hartman, who was also a Simpsons voice."
     },
     {
       "id": "q20",
@@ -470,12 +491,13 @@
         "Furby"
       ],
       "answer": 1,
-      "image": "../media/twemoji-1f315-9ce0513109099fc4.png",
-      "movie": "Gremlins",
-      "funFact": "Gizmo loves to sing, and his voice is Howie Mandel, the host of Deal or No Deal.",
+      "image": "../media/med-moon-1b575a30739f6c81.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Gregory H. Revera, CC BY-SA 3.0, via Wikimedia Commons"
+      ],
+      "movie": "Gremlins",
+      "funFact": "Gizmo loves to sing, and his voice is Howie Mandel, the host of Deal or No Deal."
     },
     {
       "id": "q22",
@@ -503,12 +525,13 @@
         "Mr. Hollowell"
       ],
       "answer": 2,
-      "image": "../media/twemoji-1f3e0-5c52cd64a7a9f2dd.png",
-      "movie": "Monster House",
-      "funFact": "Monster House was nominated for the Best Animated Feature Oscar, but lost to Happy Feet.",
+      "image": "../media/med-door-f25d0a21d530b876.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: David Adam Kess, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Monster House",
+      "funFact": "Monster House was nominated for the Best Animated Feature Oscar, but lost to Happy Feet."
     },
     {
       "id": "q24",
@@ -517,12 +540,13 @@
       "answer": "call",
       "fullLine": "Who you gonna call?",
       "speaker": "Ray Parker Jr.'s Ghostbusters theme",
-      "image": "../media/twemoji-1f47b-adae0465b4d887c4.png",
-      "movie": "Ghostbusters",
-      "funFact": "The Ghostbusters theme song hit No. 1 in 1984 and got an Oscar nomination for Best Song.",
+      "image": "../media/med-vintage-car-b45d555252ed34c2.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: CZmarlin, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Ghostbusters",
+      "funFact": "The Ghostbusters theme song hit No. 1 in 1984 and got an Oscar nomination for Best Song."
     },
     {
       "id": "q25",
@@ -536,12 +560,13 @@
         "Hilda"
       ],
       "answer": 3,
-      "image": "../media/twemoji-1f9d9-200d-2640-8f529bb78359d08a.png",
-      "movie": "Hocus Pocus",
-      "funFact": "Winifred is the bossy one, Mary can sniff out children, and Sarah sings them to her.",
+      "image": "../media/med-candle-9cbac9de221c7e46.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: W.carter, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Hocus Pocus",
+      "funFact": "Winifred is the bossy one, Mary can sniff out children, and Sarah sings them to her."
     },
     {
       "id": "q26",
@@ -587,12 +612,13 @@
         "An old lighthouse"
       ],
       "answer": 0,
-      "image": "../media/twemoji-1f3e0-5c52cd64a7a9f2dd.png",
-      "movie": "Toy Story of Terror!",
-      "funFact": "Combat Carl, the toy soldier who joins the gang, is voiced by Rocky's Carl Weathers.",
+      "image": "../media/med-door-f25d0a21d530b876.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: David Adam Kess, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Toy Story of Terror!",
+      "funFact": "Combat Carl, the toy soldier who joins the gang, is voiced by Rocky's Carl Weathers."
     },
     {
       "id": "q28",
@@ -624,12 +650,13 @@
         "Ohio"
       ],
       "answer": 1,
-      "image": "../media/twemoji-1f697-920b9815d8b0c138.png",
-      "movie": "Ghostbusters: Afterlife",
-      "funFact": "The town of Summerville is made up, and the movie was really filmed in Alberta, Canada.",
+      "image": "../media/med-vintage-car-b45d555252ed34c2.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: CZmarlin, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Ghostbusters: Afterlife",
+      "funFact": "The town of Summerville is made up, and the movie was really filmed in Alberta, Canada."
     },
     {
       "id": "q30",
@@ -638,12 +665,13 @@
       "answer": true,
       "questionSeconds": 20,
       "answerSeconds": 20,
-      "image": "../media/twemoji-1f42d-947963f2fc780106.png",
-      "movie": "The Witches",
-      "funFact": "In Roald Dahl's story the witches have square feet with no toes.",
+      "image": "../media/med-mouse-b29444aca74d03a2.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Rasbak, CC BY-SA 3.0, via Wikimedia Commons"
+      ],
+      "movie": "The Witches",
+      "funFact": "In Roald Dahl's story the witches have square feet with no toes."
     },
     {
       "id": "q31",
@@ -657,12 +685,13 @@
         "A kitten"
       ],
       "answer": 2,
-      "image": "../media/twemoji-1f438-fcc57f4de67eb5ff.png",
-      "movie": "Over the Garden Wall",
-      "funFact": "Greg keeps renaming his frog, while a grumpy bluebird named Beatrice tags along.",
+      "image": "../media/med-frog-74ababe0cc6879a6.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: LiquidGhoul, Public domain, via Wikimedia Commons"
+      ],
+      "movie": "Over the Garden Wall",
+      "funFact": "Greg keeps renaming his frog, while a grumpy bluebird named Beatrice tags along."
     },
     {
       "id": "q32",
@@ -708,12 +737,13 @@
         "He reads minds"
       ],
       "answer": 0,
-      "image": "../media/twemoji-1f47b-adae0465b4d887c4.png",
-      "movie": "ParaNorman",
-      "funFact": "Norman chats every day with his grandma's ghost, who still sits on the family couch.",
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "ParaNorman",
+      "funFact": "Norman chats every day with his grandma's ghost, who still sits on the family couch."
     },
     {
       "id": "q34",
@@ -722,12 +752,13 @@
       "answer": "ghost",
       "fullLine": "Casper the friendly ghost.",
       "speaker": "Casper's theme song",
-      "image": "../media/twemoji-1f47b-adae0465b4d887c4.png",
-      "movie": "Casper",
-      "funFact": "Casper first appeared in a 1945 cartoon. In the 1995 movie he haunts Whipstaff Manor.",
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Casper",
+      "funFact": "Casper first appeared in a 1945 cartoon. In the 1995 movie he haunts Whipstaff Manor."
     },
     {
       "id": "q35",
@@ -741,12 +772,13 @@
         "Practicing his vows"
       ],
       "answer": 3,
-      "image": "../media/twemoji-2728-53f8f63507a4490a.png",
-      "movie": "Corpse Bride",
-      "funFact": "He slips the ring onto what looks like a twig, but it's really Emily's finger.",
+      "image": "../media/med-forest-tree-1710bfc8f7bffc23.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Kuhnmi, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Corpse Bride",
+      "funFact": "He slips the ring onto what looks like a twig, but it's really Emily's finger."
     },
     {
       "id": "q36",
@@ -778,12 +810,13 @@
         "Professor Snape"
       ],
       "answer": 1,
-      "image": "../media/twemoji-1f3f0-1b6820dd88828813.png",
-      "movie": "Harry Potter and the Sorcerer's Stone",
-      "funFact": "He faints right after saying it, during the Halloween feast in Harry's first year.",
+      "image": "../media/med-castle-c5dee3271709ce9a.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Ryanjoejohnmccleary, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Harry Potter and the Sorcerer's Stone",
+      "funFact": "He faints right after saying it, during the Halloween feast in Harry's first year."
     },
     {
       "id": "q38",
@@ -829,12 +862,13 @@
         "A pumpkin carriage"
       ],
       "answer": 2,
-      "image": "../media/twemoji-1f383-bbd335aa90d91e60.png",
-      "movie": "Halloweentown",
-      "funFact": "It was filmed in St. Helens, Oregon, which now holds a Halloweentown festival every fall.",
+      "image": "../media/med-pumpkin-4f33084f82f7a2a2.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: NewFearOC, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Halloweentown",
+      "funFact": "It was filmed in St. Helens, Oregon, which now holds a Halloweentown festival every fall."
     },
     {
       "id": "q40",
@@ -843,12 +877,13 @@
       "answer": false,
       "questionSeconds": 20,
       "answerSeconds": 20,
-      "image": "../media/twemoji-1f436-2b1e1f93e2c1ba6f.png",
-      "movie": "Wallace & Gromit: The Curse of the Were-Rabbit",
-      "funFact": "Gromit never says a word, yet Curse of the Were-Rabbit won the animation Oscar.",
+      "image": "../media/med-dog-fb2d97935a5924d2.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: CONTRERAS Roberto, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Wallace & Gromit: The Curse of the Were-Rabbit",
+      "funFact": "Gromit never says a word, yet Curse of the Were-Rabbit won the animation Oscar."
     },
     {
       "id": "q41",
@@ -862,12 +897,13 @@
         "A frog"
       ],
       "answer": 0,
-      "image": "../media/twemoji-1f9f9-e95222828c33964f.png",
-      "movie": "Room on the Broom",
-      "funFact": "The riders are a cat, a dog, a green bird and a frog, from the book by Julia Donaldson.",
+      "image": "../media/med-forest-tree-1710bfc8f7bffc23.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Kuhnmi, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Room on the Broom",
+      "funFact": "The riders are a cat, a dog, a green bird and a frog, from the book by Julia Donaldson."
     },
     {
       "id": "q42",
@@ -895,12 +931,13 @@
         "Antiques"
       ],
       "answer": 1,
-      "image": "../media/twemoji-1f47b-adae0465b4d887c4.png",
-      "movie": "Beetlejuice Beetlejuice",
-      "funFact": "Her show is called Ghost House. Winona Ryder first played Lydia back in 1988.",
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Beetlejuice Beetlejuice",
+      "funFact": "Her show is called Ghost House. Winona Ryder first played Lydia back in 1988."
     },
     {
       "id": "q44",
@@ -946,12 +983,13 @@
         "Romania"
       ],
       "answer": 3,
-      "image": "../media/twemoji-1f3f0-1b6820dd88828813.png",
-      "movie": "Hotel Transylvania",
-      "funFact": "Transylvania is home to Bran Castle, which tourists love to call Dracula's Castle.",
+      "image": "../media/med-castle-c5dee3271709ce9a.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Ryanjoejohnmccleary, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Hotel Transylvania",
+      "funFact": "Transylvania is home to Bran Castle, which tourists love to call Dracula's Castle."
     },
     {
       "id": "q46",
@@ -983,12 +1021,13 @@
         "Jaws Theta Chi"
       ],
       "answer": 2,
-      "image": "../media/twemoji-1f47b-adae0465b4d887c4.png",
-      "movie": "Monsters University",
-      "funFact": "Oozma Kappa's letters are OK, and the team's motto is 'We're OK!'",
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Monsters University",
+      "funFact": "Oozma Kappa's letters are OK, and the team's motto is 'We're OK!'"
     },
     {
       "id": "q48",
@@ -997,12 +1036,13 @@
       "answer": true,
       "questionSeconds": 20,
       "answerSeconds": 20,
-      "image": "../media/twemoji-1f3f0-1b6820dd88828813.png",
-      "movie": "Hotel Transylvania 2",
-      "funFact": "Drac calls him Dennisovich and keeps hoping his grandson will grow fangs.",
+      "image": "../media/med-castle-c5dee3271709ce9a.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Ryanjoejohnmccleary, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Hotel Transylvania 2",
+      "funFact": "Drac calls him Dennisovich and keeps hoping his grandson will grow fangs."
     },
     {
       "id": "q49",
@@ -1016,12 +1056,13 @@
         "Moaning Myrtle"
       ],
       "answer": 0,
-      "image": "../media/twemoji-1f3f0-1b6820dd88828813.png",
-      "movie": "Harry Potter and the Sorcerer's Stone",
-      "funFact": "His full name is Sir Nicholas de Mimsy-Porpington, and he's played by John Cleese.",
+      "image": "../media/med-castle-c5dee3271709ce9a.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Ryanjoejohnmccleary, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Harry Potter and the Sorcerer's Stone",
+      "funFact": "His full name is Sir Nicholas de Mimsy-Porpington, and he's played by John Cleese."
     },
     {
       "id": "q50",
@@ -1067,12 +1108,13 @@
         "Daphne"
       ],
       "answer": 1,
-      "image": "../media/twemoji-1f436-2b1e1f93e2c1ba6f.png",
-      "movie": "Scooby-Doo",
-      "funFact": "Velma's catchphrase is 'Jinkies!' and Daphne's is 'Jeepers!'",
+      "image": "../media/med-dog-fb2d97935a5924d2.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: CONTRERAS Roberto, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Scooby-Doo",
+      "funFact": "Velma's catchphrase is 'Jinkies!' and Daphne's is 'Jeepers!'"
     },
     {
       "id": "q52",
@@ -1081,12 +1123,13 @@
       "answer": "overrated",
       "fullLine": "Being normal is vastly overrated.",
       "speaker": "Grandma Aggie",
-      "image": "../media/twemoji-1f383-bbd335aa90d91e60.png",
-      "movie": "Halloweentown",
-      "funFact": "Aggie is played by Debbie Reynolds, a famous movie star who was also Princess Leia's mom.",
+      "image": "../media/med-pumpkin-4f33084f82f7a2a2.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: NewFearOC, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Halloweentown",
+      "funFact": "Aggie is played by Debbie Reynolds, a famous movie star who was also Princess Leia's mom."
     },
     {
       "id": "q53",
@@ -1100,12 +1143,13 @@
         "Nobby"
       ],
       "answer": 2,
-      "image": "../media/twemoji-1f47b-adae0465b4d887c4.png",
-      "movie": "Goosebumps",
-      "funFact": "Slappy first appeared in the 1993 book Night of the Living Dummy.",
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Goosebumps",
+      "funFact": "Slappy first appeared in the 1993 book Night of the Living Dummy."
     },
     {
       "id": "q54",
@@ -1178,12 +1222,13 @@
       "answer": false,
       "questionSeconds": 20,
       "answerSeconds": 20,
-      "image": "../media/twemoji-1f383-bbd335aa90d91e60.png",
-      "movie": "It's the Great Pumpkin, Charlie Brown",
-      "funFact": "He waits in a pumpkin patch. And pumpkins are technically fruits, not vegetables!",
+      "image": "../media/med-pumpkin-4f33084f82f7a2a2.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: NewFearOC, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "It's the Great Pumpkin, Charlie Brown",
+      "funFact": "He waits in a pumpkin patch. And pumpkins are technically fruits, not vegetables!"
     },
     {
       "id": "q58",
@@ -1192,12 +1237,13 @@
       "answer": "dog",
       "fullLine": "I'll get you, my pretty, and your little dog too!",
       "speaker": "The Wicked Witch",
-      "image": "../media/twemoji-1f9f9-e95222828c33964f.png",
-      "movie": "The Wizard of Oz",
-      "funFact": "Toto was played by a Cairn terrier named Terry, who got paid more than some human actors.",
+      "image": "../media/med-forest-tree-1710bfc8f7bffc23.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Kuhnmi, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "The Wizard of Oz",
+      "funFact": "Toto was played by a Cairn terrier named Terry, who got paid more than some human actors."
     },
     {
       "id": "q59",
@@ -1225,12 +1271,13 @@
       "answer": "Halloween",
       "fullLine": "This is Halloween, this is Halloween!",
       "speaker": "Halloween Town",
-      "image": "../media/twemoji-1f383-bbd335aa90d91e60.png",
-      "movie": "The Nightmare Before Christmas",
-      "funFact": "Jack's singing voice is composer Danny Elfman. Chris Sarandon does his speaking lines.",
+      "image": "../media/med-pumpkin-4f33084f82f7a2a2.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: NewFearOC, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "The Nightmare Before Christmas",
+      "funFact": "Jack's singing voice is composer Danny Elfman. Chris Sarandon does his speaking lines."
     }
   ]
 }

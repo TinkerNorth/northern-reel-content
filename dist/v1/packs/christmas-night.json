@@ -6,12 +6,20 @@
   "answerSeconds": 25,
   "theme": "christmas",
   "audio": "sugar-plum-fairy",
+  "audioPlaylist": [
+    "sugar-plum-fairy",
+    "deck-the-halls-b",
+    "jingle-bells-calm"
+  ],
   "credits": [
     "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/",
-    "Covers and slide backgrounds: TinkerNorth original artwork, CC0 1.0.",
+    "Covers, backgrounds and question photos: Wikimedia Commons contributors (CC0 / Public domain / CC BY / CC BY-SA). Full sources and licences: https://trivia.tinkernorth.com/CREDITS.md",
     "Portraits have been resized, cropped, cut out and converted to WebP. Each derivative keeps its source licence.",
+    "Corner emblems: Lucide Icons (ISC licence). https://trivia.tinkernorth.com/licenses/Lucide-ISC.txt",
     "Slide fonts: Playfair Display & Nunito (SIL Open Font License 1.1).",
     "\"Dance of the Sugar Plum Fairy\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License.",
+    "\"Deck the Halls B\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License.",
+    "\"Jingle Bells Calm\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License.",
     "Will Ferrell. Photo: Adam Chitayat, CC BY-SA 4.0, via Wikimedia Commons",
     "https://commons.wikimedia.org/wiki/File:Will_Ferrell_at_the_2024_Toronto_International_Film_Festival_5_(cropped).jpg",
     "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -56,12 +64,13 @@
         "Max"
       ],
       "answer": 3,
-      "image": "../media/twemoji-1f436-2b1e1f93e2c1ba6f.png",
-      "movie": "How the Grinch Stole Christmas",
-      "funFact": "In the 1966 cartoon, the Grinch ties a single antler to Max's head so he can play reindeer.",
+      "image": "../media/med-dog-fb2d97935a5924d2.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: CONTRERAS Roberto, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "How the Grinch Stole Christmas",
+      "funFact": "In the 1966 cartoon, the Grinch ties a single antler to Max's head so he can play reindeer."
     },
     {
       "id": "q02",
@@ -107,12 +116,13 @@
         "A red scarf"
       ],
       "answer": 2,
-      "image": "../media/twemoji-1f514-da4615bca0fab4ef.png",
-      "movie": "The Polar Express",
-      "funFact": "Only people who truly believe can hear the bell ring.",
+      "image": "../media/med-bell-ba95c6cdb3e4f160.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Wiki.cullin, CC0 1.0, via Wikimedia Commons"
+      ],
+      "movie": "The Polar Express",
+      "funFact": "Only people who truly believe can hear the bell ring."
     },
     {
       "id": "q04",
@@ -144,12 +154,13 @@
         "A singer"
       ],
       "answer": 0,
-      "image": "../media/twemoji-1f4e6-2ee806c9e77640d1.png",
-      "movie": "Rudolph the Red-Nosed Reindeer",
-      "funFact": "The stop-motion special first aired in 1964 and has been on TV every Christmas since.",
+      "image": "../media/med-gift-a2f95ad7dfa6a415.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Ross Dunn, CC BY-SA 2.0, via Wikimedia Commons"
+      ],
+      "movie": "Rudolph the Red-Nosed Reindeer",
+      "funFact": "The stop-motion special first aired in 1964 and has been on TV every Christmas since."
     },
     {
       "id": "q06",
@@ -158,12 +169,13 @@
       "answer": true,
       "questionSeconds": 20,
       "answerSeconds": 20,
-      "image": "../media/twemoji-1f436-2b1e1f93e2c1ba6f.png",
-      "movie": "A Charlie Brown Christmas",
-      "funFact": "Snoopy covers his doghouse in lights and wins the big lights and display contest.",
+      "image": "../media/med-dog-fb2d97935a5924d2.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: CONTRERAS Roberto, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "A Charlie Brown Christmas",
+      "funFact": "Snoopy covers his doghouse in lights and wins the big lights and display contest."
     },
     {
       "id": "q07",
@@ -177,12 +189,13 @@
         "A golden bowling ball"
       ],
       "answer": 0,
-      "image": "../media/twemoji-2b50-103e3a971d05da58.png",
-      "movie": "A Christmas Story",
-      "funFact": "The crate says FRAGILE, which he proudly reads as \"Fra-GEE-lay. It must be Italian!\"",
+      "image": "../media/med-holiday-ornament-c2bb9b7fe8c2f436.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Aaron Burden aaronburden, CC0 1.0, via Wikimedia Commons"
+      ],
+      "movie": "A Christmas Story",
+      "funFact": "The crate says FRAGILE, which he proudly reads as \"Fra-GEE-lay. It must be Italian!\""
     },
     {
       "id": "q08",
@@ -228,12 +241,13 @@
         "Ghost of Christmas Yet to Come"
       ],
       "answer": 2,
-      "image": "../media/twemoji-1f47b-adae0465b4d887c4.png",
-      "movie": "A Christmas Carol",
-      "funFact": "Charles Dickens wrote the story in 1843, and it has been turned into dozens of movies.",
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "A Christmas Carol",
+      "funFact": "Charles Dickens wrote the story in 1843, and it has been turned into dozens of movies."
     },
     {
       "id": "q10",
@@ -242,12 +256,13 @@
       "answer": "hear",
       "fullLine": "The best way to spread Christmas cheer is singing loud for all to hear.",
       "speaker": "Buddy",
-      "image": "../media/twemoji-1f384-2e66faff664c0dc7.png",
-      "movie": "Elf",
-      "funFact": "It's rule number three in the Code of the Elves.",
+      "image": "../media/med-christmas-tree-74b1ce9b78c45b49.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Alisa Anton alisaanton, CC0 1.0, via Wikimedia Commons"
+      ],
+      "movie": "Elf",
+      "funFact": "It's rule number three in the Code of the Elves."
     },
     {
       "id": "q11",
@@ -261,12 +276,13 @@
         "Macy's"
       ],
       "answer": 3,
-      "image": "../media/twemoji-1f4e6-2ee806c9e77640d1.png",
-      "movie": "Miracle on 34th Street",
-      "funFact": "The 1947 film shot its parade scenes at the real Macy's Thanksgiving Day Parade.",
+      "image": "../media/med-gift-a2f95ad7dfa6a415.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Ross Dunn, CC BY-SA 2.0, via Wikimedia Commons"
+      ],
+      "movie": "Miracle on 34th Street",
+      "funFact": "The 1947 film shot its parade scenes at the real Macy's Thanksgiving Day Parade."
     },
     {
       "id": "q12",
@@ -298,12 +314,13 @@
         "Mount Who"
       ],
       "answer": 1,
-      "image": "../media/twemoji-2744-87171db919318c91.png",
-      "movie": "How the Grinch Stole Christmas",
-      "funFact": "Dr. Seuss's book says Mount Crumpit is three thousand feet up.",
+      "image": "../media/med-snowflake-a6f0ed09fea07489.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Alexey Kljatov, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "How the Grinch Stole Christmas",
+      "funFact": "Dr. Seuss's book says Mount Crumpit is three thousand feet up."
     },
     {
       "id": "q14",
@@ -349,12 +366,13 @@
         "Yetis"
       ],
       "answer": 3,
-      "image": "../media/twemoji-1f4e6-2ee806c9e77640d1.png",
-      "movie": "Rise of the Guardians",
-      "funFact": "Santa, known as North, has \"Naughty\" and \"Nice\" tattooed on his arms.",
+      "image": "../media/med-gift-a2f95ad7dfa6a415.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Ross Dunn, CC BY-SA 2.0, via Wikimedia Commons"
+      ],
+      "movie": "Rise of the Guardians",
+      "funFact": "Santa, known as North, has \"Naughty\" and \"Nice\" tattooed on his arms."
     },
     {
       "id": "q16",
@@ -363,12 +381,13 @@
       "answer": false,
       "questionSeconds": 20,
       "answerSeconds": 20,
-      "image": "../media/twemoji-2744-87171db919318c91.png",
-      "movie": "A Christmas Story",
-      "funFact": "It's his friend Flick, after a \"triple dog dare\" from Schwartz.",
+      "image": "../media/med-snowflake-a6f0ed09fea07489.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Alexey Kljatov, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "A Christmas Story",
+      "funFact": "It's his friend Flick, after a \"triple dog dare\" from Schwartz."
     },
     {
       "id": "q17",
@@ -382,12 +401,13 @@
         "Olaf"
       ],
       "answer": 1,
-      "image": "../media/twemoji-26c4-293c6f7146b34246.png",
-      "movie": "Frosty the Snowman",
-      "funFact": "They're Frosty's first words every time the magic hat brings him to life.",
+      "image": "../media/med-snowman-5c7c874e669d3072.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Peachyeung316, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Frosty the Snowman",
+      "funFact": "They're Frosty's first words every time the magic hat brings him to life."
     },
     {
       "id": "q18",
@@ -419,12 +439,13 @@
         "A puppy"
       ],
       "answer": 3,
-      "image": "../media/twemoji-1f4e6-2ee806c9e77640d1.png",
-      "movie": "Toy Story",
-      "funFact": "The puppy grows up to be Buster, Andy's dachshund in Toy Story 2.",
+      "image": "../media/med-gift-a2f95ad7dfa6a415.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Ross Dunn, CC BY-SA 2.0, via Wikimedia Commons"
+      ],
+      "movie": "Toy Story",
+      "funFact": "The puppy grows up to be Buster, Andy's dachshund in Toy Story 2."
     },
     {
       "id": "q20",
@@ -470,12 +491,13 @@
         "The Red Baron"
       ],
       "answer": 0,
-      "image": "../media/twemoji-1f47b-adae0465b4d887c4.png",
-      "movie": "The Nightmare Before Christmas",
-      "funFact": "The stop-motion movie took about three years to make, one tiny puppet move at a time.",
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "The Nightmare Before Christmas",
+      "funFact": "The stop-motion movie took about three years to make, one tiny puppet move at a time."
     },
     {
       "id": "q22",
@@ -503,12 +525,13 @@
         "Power Pilot"
       ],
       "answer": 1,
-      "image": "../media/twemoji-2b50-103e3a971d05da58.png",
-      "movie": "Jingle All the Way",
-      "funFact": "Real Turbo-Man toys went on sale when the movie came out in 1996.",
+      "image": "../media/med-holiday-ornament-c2bb9b7fe8c2f436.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Aaron Burden aaronburden, CC0 1.0, via Wikimedia Commons"
+      ],
+      "movie": "Jingle All the Way",
+      "funFact": "Real Turbo-Man toys went on sale when the movie came out in 1996."
     },
     {
       "id": "q24",
@@ -517,12 +540,13 @@
       "answer": "wings",
       "fullLine": "Every time a bell rings, an angel gets his wings.",
       "speaker": "Zuzu Bailey",
-      "image": "../media/twemoji-1f514-da4615bca0fab4ef.png",
-      "movie": "It's a Wonderful Life",
-      "funFact": "The 1946 classic flopped at first, then became a Christmas tradition on TV.",
+      "image": "../media/med-bell-ba95c6cdb3e4f160.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Wiki.cullin, CC0 1.0, via Wikimedia Commons"
+      ],
+      "movie": "It's a Wonderful Life",
+      "funFact": "The 1946 classic flopped at first, then became a Christmas tradition on TV."
     },
     {
       "id": "q25",
@@ -536,12 +560,13 @@
         "Comet"
       ],
       "answer": 1,
-      "image": "../media/twemoji-2744-87171db919318c91.png",
-      "movie": "Rudolph the Red-Nosed Reindeer",
-      "funFact": "Bumble is the Abominable Snow Monster in Rudolph the Red-Nosed Reindeer.",
+      "image": "../media/med-snowflake-a6f0ed09fea07489.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Alexey Kljatov, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Rudolph the Red-Nosed Reindeer",
+      "funFact": "Bumble is the Abominable Snow Monster in Rudolph the Red-Nosed Reindeer."
     },
     {
       "id": "q26",
@@ -587,12 +612,13 @@
         "A magic map"
       ],
       "answer": 1,
-      "image": "../media/twemoji-1fa84-01b14f25878b2990.png",
-      "movie": "Harry Potter",
-      "funFact": "The cloak once belonged to his dad, James Potter.",
+      "image": "../media/med-candle-9cbac9de221c7e46.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: W.carter, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Harry Potter",
+      "funFact": "The cloak once belonged to his dad, James Potter."
     },
     {
       "id": "q28",
@@ -625,12 +651,13 @@
         "Halloween Town"
       ],
       "answer": 2,
-      "image": "../media/twemoji-2744-87171db919318c91.png",
-      "movie": "Klaus",
-      "funFact": "It's named after Smeerenburg, a real Arctic whaling station from the 1600s.",
+      "image": "../media/med-snowflake-a6f0ed09fea07489.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Alexey Kljatov, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Klaus",
+      "funFact": "It's named after Smeerenburg, a real Arctic whaling station from the 1600s."
     },
     {
       "id": "q30",
@@ -639,12 +666,13 @@
       "answer": true,
       "questionSeconds": 20,
       "answerSeconds": 20,
-      "image": "../media/twemoji-1f682-4fb489b2ac038693.png",
-      "movie": "The Polar Express",
-      "funFact": "Thanks to motion capture, he's the Conductor, the Hobo, Santa, the boy's dad and more.",
+      "image": "../media/med-train-cd7306a54c7c7b95.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Markus Trienke, CC BY-SA 2.0, via Wikimedia Commons"
+      ],
+      "movie": "The Polar Express",
+      "funFact": "Thanks to motion capture, he's the Conductor, the Hobo, Santa, the boy's dad and more."
     },
     {
       "id": "q31",
@@ -658,12 +686,13 @@
         "A palm tree"
       ],
       "answer": 2,
-      "image": "../media/twemoji-1f384-2e66faff664c0dc7.png",
-      "movie": "A Charlie Brown Christmas",
-      "funFact": "In 1965, real kids voiced the Peanuts gang, which was unusual for cartoons back then.",
+      "image": "../media/med-christmas-tree-74b1ce9b78c45b49.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Alisa Anton alisaanton, CC0 1.0, via Wikimedia Commons"
+      ],
+      "movie": "A Charlie Brown Christmas",
+      "funFact": "In 1965, real kids voiced the Peanuts gang, which was unusual for cartoons back then."
     },
     {
       "id": "q32",
@@ -709,12 +738,13 @@
         "Teacher"
       ],
       "answer": 0,
-      "image": "../media/twemoji-1f4e6-2ee806c9e77640d1.png",
-      "movie": "Klaus",
-      "funFact": "He has to deliver 6,000 letters in one year, or his dad will cut him off.",
+      "image": "../media/med-gift-a2f95ad7dfa6a415.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Ross Dunn, CC BY-SA 2.0, via Wikimedia Commons"
+      ],
+      "movie": "Klaus",
+      "funFact": "He has to deliver 6,000 letters in one year, or his dad will cut him off."
     },
     {
       "id": "q34",
@@ -723,12 +753,13 @@
       "answer": "eye",
       "fullLine": "You'll shoot your eye out!",
       "speaker": "Ralphie's mom",
-      "image": "../media/twemoji-2744-87171db919318c91.png",
-      "movie": "A Christmas Story",
-      "funFact": "It's what every grown-up says when Ralphie asks for a Red Ryder BB gun.",
+      "image": "../media/med-snowflake-a6f0ed09fea07489.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Alexey Kljatov, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "A Christmas Story",
+      "funFact": "It's what every grown-up says when Ralphie asks for a Red Ryder BB gun."
     },
     {
       "id": "q35",
@@ -742,12 +773,13 @@
         "Holiday traditions"
       ],
       "answer": 3,
-      "image": "../media/twemoji-26c4-293c6f7146b34246.png",
-      "movie": "Olaf's Frozen Adventure",
-      "funFact": "The 21-minute short first played in theaters before Pixar's Coco in 2017.",
+      "image": "../media/med-snowman-5c7c874e669d3072.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Peachyeung316, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Olaf's Frozen Adventure",
+      "funFact": "The 21-minute short first played in theaters before Pixar's Coco in 2017."
     },
     {
       "id": "q36",
@@ -779,12 +811,13 @@
         "Frosty the Snowman"
       ],
       "answer": 2,
-      "image": "../media/twemoji-1f36b-33eaee073d457051.png",
-      "movie": "Elf",
-      "funFact": "Buddy says it when he can't make toys as fast as the other elves.",
+      "image": "../media/med-candy-42f12b1593960304.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Texas Lane, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Elf",
+      "funFact": "Buddy says it when he can't make toys as fast as the other elves."
     },
     {
       "id": "q38",
@@ -830,12 +863,13 @@
         "He puts on Santa's suit"
       ],
       "answer": 3,
-      "image": "../media/twemoji-1f4e6-2ee806c9e77640d1.png",
-      "movie": "The Santa Clause",
-      "funFact": "The \"clause\" is a rule printed in tiny letters on a card in Santa's pocket.",
+      "image": "../media/med-gift-a2f95ad7dfa6a415.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Ross Dunn, CC BY-SA 2.0, via Wikimedia Commons"
+      ],
+      "movie": "The Santa Clause",
+      "funFact": "The \"clause\" is a rule printed in tiny letters on a card in Santa's pocket."
     },
     {
       "id": "q40",
@@ -844,12 +878,13 @@
       "answer": false,
       "questionSeconds": 20,
       "answerSeconds": 20,
-      "image": "../media/twemoji-1f383-bbd335aa90d91e60.png",
-      "movie": "The Nightmare Before Christmas",
-      "funFact": "Jack rules Halloween Town. He finds Christmas Town through a door in a tree.",
+      "image": "../media/med-pumpkin-4f33084f82f7a2a2.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: NewFearOC, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "The Nightmare Before Christmas",
+      "funFact": "Jack rules Halloween Town. He finds Christmas Town through a door in a tree."
     },
     {
       "id": "q41",
@@ -863,12 +898,13 @@
         "Two eyes made of coal"
       ],
       "answer": 2,
-      "image": "../media/twemoji-26c4-293c6f7146b34246.png",
-      "movie": "Frosty the Snowman",
-      "funFact": "The song says: \"a corncob pipe and a button nose and two eyes made out of coal.\"",
+      "image": "../media/med-snowman-5c7c874e669d3072.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Peachyeung316, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Frosty the Snowman",
+      "funFact": "The song says: \"a corncob pipe and a button nose and two eyes made out of coal.\""
     },
     {
       "id": "q42",
@@ -896,12 +932,13 @@
         "On a school stage"
       ],
       "answer": 1,
-      "image": "../media/twemoji-1f3b6-ce7945fcf42bdc1a.png",
-      "movie": "The Christmas Chronicles",
-      "funFact": "He sings \"Santa Claus Is Back in Town\", a song made famous by Elvis Presley.",
+      "image": "../media/med-music-4a0bdad8a716e16f.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Lachlan Donald from Melbourne, Australia, CC BY 2.0, via Wikimedia Commons"
+      ],
+      "movie": "The Christmas Chronicles",
+      "funFact": "He sings \"Santa Claus Is Back in Town\", a song made famous by Elvis Presley."
     },
     {
       "id": "q44",
@@ -947,12 +984,13 @@
         "Santa's attic"
       ],
       "answer": 0,
-      "image": "../media/twemoji-1f3d4-e2d9cbc4d3c8f6d0.png",
-      "movie": "Rudolph the Red-Nosed Reindeer",
-      "funFact": "The island is ruled by King Moonracer, a lion with wings.",
+      "image": "../media/med-snowflake-a6f0ed09fea07489.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Alexey Kljatov, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Rudolph the Red-Nosed Reindeer",
+      "funFact": "The island is ruled by King Moonracer, a lion with wings."
     },
     {
       "id": "q46",
@@ -984,12 +1022,13 @@
         "A puppy"
       ],
       "answer": 0,
-      "image": "../media/twemoji-1f4e6-2ee806c9e77640d1.png",
-      "movie": "Arthur Christmas",
-      "funFact": "He travels in Evie, the old wooden sleigh, with Grandsanta at the reins.",
+      "image": "../media/med-gift-a2f95ad7dfa6a415.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Ross Dunn, CC BY-SA 2.0, via Wikimedia Commons"
+      ],
+      "movie": "Arthur Christmas",
+      "funFact": "He travels in Evie, the old wooden sleigh, with Grandsanta at the reins."
     },
     {
       "id": "q48",
@@ -998,12 +1037,13 @@
       "answer": false,
       "questionSeconds": 20,
       "answerSeconds": 20,
-      "image": "../media/twemoji-1f36b-33eaee073d457051.png",
-      "movie": "Elf",
-      "funFact": "He's a human who crawled into Santa's sack as a baby and was raised by elves.",
+      "image": "../media/med-candy-42f12b1593960304.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Texas Lane, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "Elf",
+      "funFact": "He's a human who crawled into Santa's sack as a baby and was raised by elves."
     },
     {
       "id": "q49",
@@ -1017,12 +1057,13 @@
         "Tinker 2.0"
       ],
       "answer": 0,
-      "image": "../media/twemoji-1f514-da4615bca0fab4ef.png",
-      "movie": "Jingle Jangle: A Christmas Journey",
-      "funFact": "The robot only works if you truly believe, just like its inventor, Jeronicus Jangle.",
+      "image": "../media/med-bell-ba95c6cdb3e4f160.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Wiki.cullin, CC0 1.0, via Wikimedia Commons"
+      ],
+      "movie": "Jingle Jangle: A Christmas Journey",
+      "funFact": "The robot only works if you truly believe, just like its inventor, Jeronicus Jangle."
     },
     {
       "id": "q50",
@@ -1068,12 +1109,13 @@
         "Linus"
       ],
       "answer": 3,
-      "image": "../media/twemoji-1f384-2e66faff664c0dc7.png",
-      "movie": "A Charlie Brown Christmas",
-      "funFact": "Linus wraps his blue blanket around the little tree to hold it up.",
+      "image": "../media/med-christmas-tree-74b1ce9b78c45b49.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Alisa Anton alisaanton, CC0 1.0, via Wikimedia Commons"
+      ],
+      "movie": "A Charlie Brown Christmas",
+      "funFact": "Linus wraps his blue blanket around the little tree to hold it up."
     },
     {
       "id": "q52",
@@ -1082,12 +1124,13 @@
       "answer": "store",
       "fullLine": "Maybe Christmas doesn't come from a store.",
       "speaker": "The Grinch",
-      "image": "../media/twemoji-1f3d4-e2d9cbc4d3c8f6d0.png",
-      "movie": "How the Grinch Stole Christmas",
-      "funFact": "Right after he figures this out, the Grinch's small heart grows three sizes.",
+      "image": "../media/med-snowflake-a6f0ed09fea07489.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Alexey Kljatov, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "How the Grinch Stole Christmas",
+      "funFact": "Right after he figures this out, the Grinch's small heart grows three sizes."
     },
     {
       "id": "q53",
@@ -1101,12 +1144,13 @@
         "In a picnic basket"
       ],
       "answer": 1,
-      "image": "../media/twemoji-1f4e6-2ee806c9e77640d1.png",
-      "movie": "Lady and the Tramp",
-      "funFact": "Walt Disney once really gave his wife a puppy in a hatbox, and it inspired the scene.",
+      "image": "../media/med-gift-a2f95ad7dfa6a415.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Ross Dunn, CC BY-SA 2.0, via Wikimedia Commons"
+      ],
+      "movie": "Lady and the Tramp",
+      "funFact": "Walt Disney once really gave his wife a puppy in a hatbox, and it inspired the scene."
     },
     {
       "id": "q54",
@@ -1179,12 +1223,13 @@
       "answer": true,
       "questionSeconds": 20,
       "answerSeconds": 20,
-      "image": "../media/twemoji-2728-53f8f63507a4490a.png",
-      "movie": "The Santa Clause 2",
-      "funFact": "It's the \"Mrs. Clause\", another rule hiding in the fine print.",
+      "image": "../media/med-holiday-ornament-c2bb9b7fe8c2f436.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Aaron Burden aaronburden, CC0 1.0, via Wikimedia Commons"
+      ],
+      "movie": "The Santa Clause 2",
+      "funFact": "It's the \"Mrs. Clause\", another rule hiding in the fine print."
     },
     {
       "id": "q58",
@@ -1193,12 +1238,13 @@
       "answer": "humbug",
       "fullLine": "Bah, humbug!",
       "speaker": "Ebenezer Scrooge",
-      "image": "../media/twemoji-1f47b-adae0465b4d887c4.png",
-      "movie": "A Christmas Carol",
-      "funFact": "\"Humbug\" is an old word for nonsense or a trick.",
+      "image": "../media/med-candle-9cbac9de221c7e46.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: W.carter, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "A Christmas Carol",
+      "funFact": "\"Humbug\" is an old word for nonsense or a trick."
     },
     {
       "id": "q59",
@@ -1226,12 +1272,13 @@
       "answer": "night",
       "fullLine": "Merry Christmas to all, and to all a good night!",
       "speaker": "Santa Claus",
-      "image": "../media/twemoji-1f385-1562697cf906d1aa.png",
-      "movie": "The Santa Clause",
-      "funFact": "The line comes from the 1823 poem that begins \"'Twas the night before Christmas\".",
+      "image": "../media/med-reindeer-076fb05b6ae10424.webp",
       "credits": [
-        "Question adapted from the family movie-night deck."
-      ]
+        "Question adapted from the family movie-night deck.",
+        "Photo: Paul Asman and Jill Lenoble, CC BY 2.0, via Wikimedia Commons"
+      ],
+      "movie": "The Santa Clause",
+      "funFact": "The line comes from the 1823 poem that begins \"'Twas the night before Christmas\"."
     }
   ]
 }

@@ -45,15 +45,63 @@ Each source link identifies the photographer, source file and applicable licence
 - **J.K. Simmons** (c50). Jay Dixit. [JK Simmons at the 2024 Toronto International Film Festival.jpg](<https://commons.wikimedia.org/wiki/File:JK_Simmons_at_the_2024_Toronto_International_Film_Festival.jpg>). [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>).
 - **Anna Kendrick** (c56). David Shankbone. [Anna Kendrick 2011 Shankbone.JPG](<https://commons.wikimedia.org/wiki/File:Anna_Kendrick_2011_Shankbone.JPG>). [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0/>).
 
-## Pack covers and slide backgrounds
+## Pack covers, slide backgrounds and question medallions
 
-Pack covers and themed slide backgrounds are original TinkerNorth cinema illustrations, dedicated under CC0 1.0.
+All pack covers, slide backgrounds and circular question medallions are open-source photographs from Wikimedia Commons, cropped, resized and encoded to WebP. Each derivative keeps its source licence.
 
-## Emoji clues, pictograms and theme decorations
+### Pack covers
 
-Twemoji artwork by Twitter, Inc. and other contributors is used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The artwork was rendered as PNGs and used for emoji clues, question slide pictograms and corner theme decorations under CC BY 4.0.
+- **all-movie-trivia-cover**. Elijah Flores baesik. [Movie theater seats (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Movie_theater_seats_(Unsplash).jpg>). [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>).
+- **christmas-cover**. Joanna Kosinska joannakosinska. [Joanna Kosinska 2015-12-18 (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Joanna_Kosinska_2015-12-18_(Unsplash).jpg>). [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>).
+- **halloween-cover**. Alabama Extension. [Jack-O-Lantern at night.jpg](<https://commons.wikimedia.org/wiki/File:Jack-O-Lantern_at_night.jpg>). [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>).
 
-The following source files supply the Twemoji artwork used across the catalog. [Twemoji artwork and notices](https://github.com/jdecked/twemoji/tree/v15.1.0).
+### Slide backgrounds
+
+- **christmas-bg-answer**. Thomas M Bishop. [Christmas Lights and Bokeh.jpg](<https://commons.wikimedia.org/wiki/File:Christmas_Lights_and_Bokeh.jpg>). [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>).
+- **christmas-bg-default**. Dreamy Pixel. [Winter night at Pokljuka forest in Slovenia.jpg](<https://commons.wikimedia.org/wiki/File:Winter_night_at_Pokljuka_forest_in_Slovenia.jpg>). [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0/>).
+- **christmas-bg-spotlight**. Kristian Pikner. [Virmalised 18.03.15 (2).jpg](<https://commons.wikimedia.org/wiki/File:Virmalised_18.03.15_(2).jpg>). [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>).
+- **christmas-bg-stage**. Ahmed Bahi. [Chaleur.jpg](<https://commons.wikimedia.org/wiki/File:Chaleur.jpg>). [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>).
+- **halloween-bg-answer**. CauliflowerMoon. [Magic of the Jack O'Lanterns art installation in Denver.jpg](<https://commons.wikimedia.org/wiki/File:Magic_of_the_Jack_O%27Lanterns_art_installation_in_Denver.jpg>). [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0/>).
+- **halloween-bg-default**. Dietmar Rabich. [Fanal (Madeira, Portugal), Lorbeerwald -- 2025 -- 1532.jpg](<https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg>). [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>).
+- **halloween-bg-spotlight**. W.carter. [Full moon behind branches 2.jpg](<https://commons.wikimedia.org/wiki/File:Full_moon_behind_branches_2.jpg>). [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>).
+- **halloween-bg-stage**. Dietmar Rabich. [Hamburg, Speicherstadt, Wasserschloss -- 2016 -- 3237-43.jpg](<https://commons.wikimedia.org/wiki/File:Hamburg,_Speicherstadt,_Wasserschloss_--_2016_--_3237-43.jpg>). [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>).
+
+### Question medallions
+
+- **med-bell**. Wiki.cullin. [Gold jingle bell ornament on a Christmas tree.jpg](<https://commons.wikimedia.org/wiki/File:Gold_jingle_bell_ornament_on_a_Christmas_tree.jpg>). [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>).
+- **med-black-cat**. Candeadly. [Black cat lying on a blue bed quilt.jpg](<https://commons.wikimedia.org/wiki/File:Black_cat_lying_on_a_blue_bed_quilt.jpg>). [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0/>).
+- **med-books**. Clem Onojeghuo clemono2. [Old books on bookshelf. (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Old_books_on_bookshelf._(Unsplash).jpg>). [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>).
+- **med-candle**. W.carter. [Candle light projected through a glass orb.jpg](<https://commons.wikimedia.org/wiki/File:Candle_light_projected_through_a_glass_orb.jpg>). [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>).
+- **med-candy**. Texas Lane. [Candy Cane.jpg](<https://commons.wikimedia.org/wiki/File:Candy_Cane.jpg>). [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>).
+- **med-castle**. Ryanjoejohnmccleary. [Bran Castle cloudy.jpg](<https://commons.wikimedia.org/wiki/File:Bran_Castle_cloudy.jpg>). [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>).
+- **med-christmas-tree**. Alisa Anton alisaanton. [Christmas ornaments on tree (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Christmas_ornaments_on_tree_(Unsplash).jpg>). [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>).
+- **med-dog**. CONTRERAS Roberto. [Dog portrait Budapest.jpg](<https://commons.wikimedia.org/wiki/File:Dog_portrait_Budapest.jpg>). [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0/>).
+- **med-door**. David Adam Kess. [Antique Wooden Door, Salamanca (Madrid) 003.JPG](<https://commons.wikimedia.org/wiki/File:Antique_Wooden_Door,_Salamanca_(Madrid)_003.JPG>). [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>).
+- **med-forest-tree**. Kuhnmi. [Baumsilhouetten am Uetliberg mit Novembernebel und Sonnenstrahlen.jpg](<https://commons.wikimedia.org/wiki/File:Baumsilhouetten_am_Uetliberg_mit_Novembernebel_und_Sonnenstrahlen.jpg>). [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>).
+- **med-frog**. LiquidGhoul. [Australia green tree frog (Litoria caerulea) crop.jpg](<https://commons.wikimedia.org/wiki/File:Australia_green_tree_frog_(Litoria_caerulea)_crop.jpg>). [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>).
+- **med-gift**. Ross Dunn. [Christmas Present (31650400785).jpg](<https://commons.wikimedia.org/wiki/File:Christmas_Present_(31650400785).jpg>). [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>).
+- **med-holiday-ornament**. Aaron Burden aaronburden. [Christmas ornament (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Christmas_ornament_(Unsplash).jpg>). [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>).
+- **med-lantern**. Dietmar Rabich. [Dülmen, St.-Viktor-Kirche, Eingangsportal -- 2021 -- 4504-10.jpg](<https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_St.-Viktor-Kirche,_Eingangsportal_--_2021_--_4504-10.jpg>). [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>).
+- **med-moon**. Gregory H. Revera. [FullMoon2010.jpg](<https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg>). [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
+- **med-mouse**. Rasbak. [Apodemus sylvaticus bosmuis.jpg](<https://commons.wikimedia.org/wiki/File:Apodemus_sylvaticus_bosmuis.jpg>). [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
+- **med-music**. Lachlan Donald from Melbourne, Australia. [6 String - Flickr - Lachlan.jpg](<https://commons.wikimedia.org/wiki/File:6_String_-_Flickr_-_Lachlan.jpg>). [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>).
+- **med-pig**. Modris Putns. [A pig in Dundaga.jpg](<https://commons.wikimedia.org/wiki/File:A_pig_in_Dundaga.jpg>). [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
+- **med-pumpkin**. NewFearOC. [Jack O'Lantern.jpg](<https://commons.wikimedia.org/wiki/File:Jack_O%27Lantern.jpg>). [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0/>).
+- **med-reindeer**. Paul Asman and Jill Lenoble. [Caribou Rangifer tarandus caribou (47796957741).jpg](<https://commons.wikimedia.org/wiki/File:Caribou_Rangifer_tarandus_caribou_(47796957741).jpg>). [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>).
+- **med-snowflake**. Alexey Kljatov. [Snowflake macro photography 1.jpg](<https://commons.wikimedia.org/wiki/File:Snowflake_macro_photography_1.jpg>). [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>).
+- **med-snowman**. Peachyeung316. [Snowman in winter wonderland.jpg](<https://commons.wikimedia.org/wiki/File:Snowman_in_winter_wonderland.jpg>). [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>).
+- **med-train**. Markus Trienke. [Dampfzug am Brocken in Winterlandschaft (2).jpg](<https://commons.wikimedia.org/wiki/File:Dampfzug_am_Brocken_in_Winterlandschaft_(2).jpg>). [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>).
+- **med-vintage-car**. CZmarlin. [1965 Rambler Classic 550 Cross Country station wagon at 2021 AMO meet 1of3.jpg](<https://commons.wikimedia.org/wiki/File:1965_Rambler_Classic_550_Cross_Country_station_wagon_at_2021_AMO_meet_1of3.jpg>). [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>).
+
+## Corner theme emblems
+
+Corner slide decorations (`moon-star`, `flame`, `sparkles`, `snowflake`, `tree-pine`) are rendered from [Lucide Icons](https://lucide.dev/) under the [ISC licence](licenses/Lucide-ISC.txt).
+
+## Emoji clues
+
+Twemoji artwork by Twitter, Inc. and other contributors is used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The artwork was rendered as PNGs for emoji movie-guessing clues under CC BY 4.0.
+
+The following source files supply the Twemoji artwork used in emoji rounds. [Twemoji artwork and notices](https://github.com/jdecked/twemoji/tree/v15.1.0).
 
 - 🌕 [1f315](https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f315.svg)
 - 🌵 [1f335](https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f335.svg)
@@ -135,8 +183,9 @@ The following source files supply the Twemoji artwork used across the catalog. [
 
 The default track is built into the Android app. “Sneaky Snitch” by Kevin MacLeod ([incompetech.com](https://incompetech.com/music/royalty-free/)) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The bundled track is trimmed, normalised and looped.
 
-Halloween movie night plays “Mischief Maker” by Kevin MacLeod ([incompetech.com](https://incompetech.com/music/royalty-free/)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), trimmed, loudness-normalised and encoded to Ogg Vorbis.
+The themed pack playlists play Kevin MacLeod recordings ([incompetech.com](https://incompetech.com/music/royalty-free/)) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), loudness-normalised and encoded to Ogg Vorbis:
 
-Christmas movie night plays “Dance of the Sugar Plum Fairy” by Kevin MacLeod ([incompetech.com](https://incompetech.com/music/royalty-free/)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), trimmed, loudness-normalised and encoded to Ogg Vorbis.
+- **Halloween movie night playlist**: “Mischief Maker”, “Hall of the Mountain King”, and “Ghost Dance”.
+- **Christmas movie night playlist**: “Dance of the Sugar Plum Fairy”, “Deck the Halls B”, and “Jingle Bells Calm”.
 
 Slide theme fonts use Cinzel, Plus Jakarta Sans, Playfair Display and Nunito (all SIL Open Font License 1.1). The website uses Inter Regular and Bold by The Inter Project Authors (SIL Open Font License 1.1) and the Nord palette by Sven Greb (MIT). The served site includes the original notices in its licenses directory.

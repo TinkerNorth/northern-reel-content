@@ -1,0 +1,317 @@
+{
+  "artwork/all-movie-trivia-cover.webp": {
+    "role": "cover",
+    "credit_name": "Elijah Flores baesik",
+    "source_title": "Movie theater seats (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Movie_theater_seats_(Unsplash).jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "cff4095ce674e2dce56dbe1f27240480d4137aa779b3e4f015169db9f02a95c1"
+  },
+  "artwork/halloween-cover.webp": {
+    "role": "cover",
+    "credit_name": "Alabama Extension",
+    "source_title": "Jack-O-Lantern at night.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jack-O-Lantern_at_night.jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "cc3ddb0d3c75b38f64c09d1487c4bb620bb9fd69eb24a842bf97de51add3f8c6"
+  },
+  "artwork/christmas-cover.webp": {
+    "role": "cover",
+    "credit_name": "Joanna Kosinska joannakosinska",
+    "source_title": "Joanna Kosinska 2015-12-18 (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Joanna_Kosinska_2015-12-18_(Unsplash).jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "00e7f1401a824a0089f7b83b6c5328e03341902ddc02022f08000f2ca19d05f9"
+  },
+  "artwork/halloween-bg-default.webp": {
+    "role": "background",
+    "credit_name": "Dietmar Rabich",
+    "source_title": "Fanal (Madeira, Portugal), Lorbeerwald -- 2025 -- 1532.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "4a313ff47e080c88881ca2bc59f2bd5d6e5565e4e5bf5552531a664dd61f50fc"
+  },
+  "artwork/halloween-bg-stage.webp": {
+    "role": "background",
+    "credit_name": "Dietmar Rabich",
+    "source_title": "Hamburg, Speicherstadt, Wasserschloss -- 2016 -- 3237-43.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hamburg,_Speicherstadt,_Wasserschloss_--_2016_--_3237-43.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "595f89590a54fecda64ece2941a16ccd9ce48aa077454eaad03274d542132aea"
+  },
+  "artwork/halloween-bg-spotlight.webp": {
+    "role": "background",
+    "credit_name": "W.carter",
+    "source_title": "Full moon behind branches 2.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Full_moon_behind_branches_2.jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "a5b9f91f9605240a009de7aed84ae31637c8a3ca397362d114b5b28f8e1049bc"
+  },
+  "artwork/halloween-bg-answer.webp": {
+    "role": "background",
+    "credit_name": "CauliflowerMoon",
+    "source_title": "Magic of the Jack O'Lanterns art installation in Denver.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Magic_of_the_Jack_O%27Lanterns_art_installation_in_Denver.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "fc5a617cb38254e2de42c26e3d36ad179ffb2e29f6bb1e9b1dedd6e5379db64d"
+  },
+  "artwork/christmas-bg-default.webp": {
+    "role": "background",
+    "credit_name": "Dreamy Pixel",
+    "source_title": "Winter night at Pokljuka forest in Slovenia.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Winter_night_at_Pokljuka_forest_in_Slovenia.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "ebad43c18eabea8e2a1089a4b44e9462a6d79dcc8308553b2f2e9f39afb4c8ce"
+  },
+  "artwork/christmas-bg-stage.webp": {
+    "role": "background",
+    "credit_name": "Ahmed Bahi",
+    "source_title": "Chaleur.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chaleur.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "234f96b469c5e585c6dda5f38b36a91aca9a7b56e2ae923f6aa607ba9b0fb8de"
+  },
+  "artwork/christmas-bg-spotlight.webp": {
+    "role": "background",
+    "credit_name": "Kristian Pikner",
+    "source_title": "Virmalised 18.03.15 (2).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Virmalised_18.03.15_(2).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "0532e29e8790ae3942ac7dc9a0bd588710f128b4a9578c2acdeac7f9ad86419b"
+  },
+  "artwork/christmas-bg-answer.webp": {
+    "role": "background",
+    "credit_name": "Thomas M Bishop",
+    "source_title": "Christmas Lights and Bokeh.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_Lights_and_Bokeh.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "50365b514bcc25d2e0eca3246cf9f68085165c7e54f8e379b8157183fbcc770d"
+  },
+  "medallions/med-pumpkin.webp": {
+    "role": "medallion",
+    "credit_name": "NewFearOC",
+    "source_title": "Jack O'Lantern.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jack_O%27Lantern.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "4f33084f82f7a2a2129a73520d844f33912a98b0dd95823b9408857aebdf068f"
+  },
+  "medallions/med-door.webp": {
+    "role": "medallion",
+    "credit_name": "David Adam Kess",
+    "source_title": "Antique Wooden Door, Salamanca (Madrid) 003.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Antique_Wooden_Door,_Salamanca_(Madrid)_003.JPG",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "f25d0a21d530b8768ed99d522a00a4d11469324d4e9ccc43c116a26363a501fc"
+  },
+  "medallions/med-castle.webp": {
+    "role": "medallion",
+    "credit_name": "Ryanjoejohnmccleary",
+    "source_title": "Bran Castle cloudy.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bran_Castle_cloudy.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "c5dee3271709ce9ad35d323504df9af2316e2bfba1dc609dbb3c84d3dd7741b7"
+  },
+  "medallions/med-moon.webp": {
+    "role": "medallion",
+    "credit_name": "Gregory H. Revera",
+    "source_title": "FullMoon2010.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sha256": "1b575a30739f6c817ad2e9604700537e940030c716a2690b63db356a18311dd2"
+  },
+  "medallions/med-black-cat.webp": {
+    "role": "medallion",
+    "credit_name": "Candeadly",
+    "source_title": "Black cat lying on a blue bed quilt.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Black_cat_lying_on_a_blue_bed_quilt.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "8dd290eafab63e36e9884616e1d6f0ac8dd4dc1827d2dca6ac5c9ba01d999436"
+  },
+  "medallions/med-candle.webp": {
+    "role": "medallion",
+    "credit_name": "W.carter",
+    "source_title": "Candle light projected through a glass orb.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Candle_light_projected_through_a_glass_orb.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "9cbac9de221c7e466ef576fbf6251074dde9b0fdbc1f432d5dec4ac09ecc8dbc"
+  },
+  "medallions/med-lantern.webp": {
+    "role": "medallion",
+    "credit_name": "Dietmar Rabich",
+    "source_title": "Dülmen, St.-Viktor-Kirche, Eingangsportal -- 2021 -- 4504-10.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_St.-Viktor-Kirche,_Eingangsportal_--_2021_--_4504-10.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "42dc3b0ec990e8e78f4057c98a38bfc5c3fbbebcab82b2c74a7fad74f5db56a4"
+  },
+  "medallions/med-dog.webp": {
+    "role": "medallion",
+    "credit_name": "CONTRERAS Roberto",
+    "source_title": "Dog portrait Budapest.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dog_portrait_Budapest.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "fb2d97935a5924d2cf3d7c5377019727b71cc5a418cb28e988c2082c50d35105"
+  },
+  "medallions/med-books.webp": {
+    "role": "medallion",
+    "credit_name": "Clem Onojeghuo clemono2",
+    "source_title": "Old books on bookshelf. (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Old_books_on_bookshelf._(Unsplash).jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "65ce8f7f11ded3f64d9cff61935ce20c7c517aa6bacda56e0c98a4a7711d8afc"
+  },
+  "medallions/med-frog.webp": {
+    "role": "medallion",
+    "credit_name": "LiquidGhoul",
+    "source_title": "Australia green tree frog (Litoria caerulea) crop.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Australia_green_tree_frog_(Litoria_caerulea)_crop.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sha256": "74ababe0cc6879a67cdd319f4e87173e67d6fa2fc0a0bdbf6e259a55c9c20457"
+  },
+  "medallions/med-mouse.webp": {
+    "role": "medallion",
+    "credit_name": "Rasbak",
+    "source_title": "Apodemus sylvaticus bosmuis.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Apodemus_sylvaticus_bosmuis.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sha256": "b29444aca74d03a2ef692ab566e63a715712ec39b8af2c1d6462e6d2683a0710"
+  },
+  "medallions/med-pig.webp": {
+    "role": "medallion",
+    "credit_name": "Modris Putns",
+    "source_title": "A pig in Dundaga.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_pig_in_Dundaga.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sha256": "7c2337adb7a64be1c998a45a9f620a9b62499285fee75333a0e319aa15b51665"
+  },
+  "medallions/med-vintage-car.webp": {
+    "role": "medallion",
+    "credit_name": "CZmarlin",
+    "source_title": "1965 Rambler Classic 550 Cross Country station wagon at 2021 AMO meet 1of3.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1965_Rambler_Classic_550_Cross_Country_station_wagon_at_2021_AMO_meet_1of3.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "b45d555252ed34c242032cc5abddad5ea8b6e1d7da745089b2d78eb7afe3bfbf"
+  },
+  "medallions/med-forest-tree.webp": {
+    "role": "medallion",
+    "credit_name": "Kuhnmi",
+    "source_title": "Baumsilhouetten am Uetliberg mit Novembernebel und Sonnenstrahlen.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Baumsilhouetten_am_Uetliberg_mit_Novembernebel_und_Sonnenstrahlen.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "1710bfc8f7bffc23230a51e72362acb24c51b246d5fbf7568d15571e2f8c1bff"
+  },
+  "medallions/med-christmas-tree.webp": {
+    "role": "medallion",
+    "credit_name": "Alisa Anton alisaanton",
+    "source_title": "Christmas ornaments on tree (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_ornaments_on_tree_(Unsplash).jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "74b1ce9b78c45b497d32cbffbdf8b73c7be116aff2ec04f2a6e7637aaa65791e"
+  },
+  "medallions/med-bell.webp": {
+    "role": "medallion",
+    "credit_name": "Wiki.cullin",
+    "source_title": "Gold jingle bell ornament on a Christmas tree.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gold_jingle_bell_ornament_on_a_Christmas_tree.jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "ba95c6cdb3e4f16022ee8f1dd1618641ee8820d3421c70985748417d2159e916"
+  },
+  "medallions/med-gift.webp": {
+    "role": "medallion",
+    "credit_name": "Ross Dunn",
+    "source_title": "Christmas Present (31650400785).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_Present_(31650400785).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sha256": "a2f95ad7dfa6a4157c18359aed50e4b8f1779e23d9c26777a1c518a42843ba43"
+  },
+  "medallions/med-snowflake.webp": {
+    "role": "medallion",
+    "credit_name": "Alexey Kljatov",
+    "source_title": "Snowflake macro photography 1.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Snowflake_macro_photography_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "a6f0ed09fea0748988ab32259f3c4b9da7d09094e8a9d13b9fb73075b01df4e4"
+  },
+  "medallions/med-snowman.webp": {
+    "role": "medallion",
+    "credit_name": "Peachyeung316",
+    "source_title": "Snowman in winter wonderland.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Snowman_in_winter_wonderland.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "5c7c874e669d3072f98ab9d3471e40df2a5c81f46a1c7f74b53a5d626c6a2e51"
+  },
+  "medallions/med-train.webp": {
+    "role": "medallion",
+    "credit_name": "Markus Trienke",
+    "source_title": "Dampfzug am Brocken in Winterlandschaft (2).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dampfzug_am_Brocken_in_Winterlandschaft_(2).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sha256": "cd7306a54c7c7b95e6d8c523891f7688a898cefc12c79637c1890f2a595b2921"
+  },
+  "medallions/med-reindeer.webp": {
+    "role": "medallion",
+    "credit_name": "Paul Asman and Jill Lenoble",
+    "source_title": "Caribou Rangifer tarandus caribou (47796957741).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Caribou_Rangifer_tarandus_caribou_(47796957741).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "sha256": "076fb05b6ae10424af17f8fb69ee70eb96411412cf373b05e515ff4254ff5f3b"
+  },
+  "medallions/med-candy.webp": {
+    "role": "medallion",
+    "credit_name": "Texas Lane",
+    "source_title": "Candy Cane.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Candy_Cane.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "42f12b15939603043cf6dd64c19d19949e8592630189f8b2560f36d1355c9e8e"
+  },
+  "medallions/med-music.webp": {
+    "role": "medallion",
+    "credit_name": "Lachlan Donald from Melbourne, Australia",
+    "source_title": "6 String - Flickr - Lachlan.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:6_String_-_Flickr_-_Lachlan.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "sha256": "4a0bdad8a716e16f66bd0e2ffef2bc58709bc52c18aa704177c555dab7cd03e5"
+  },
+  "medallions/med-holiday-ornament.webp": {
+    "role": "medallion",
+    "credit_name": "Aaron Burden aaronburden",
+    "source_title": "Christmas ornament (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_ornament_(Unsplash).jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "c2bb9b7fe8c2f4369fb511851cac44282c9bc839646fe03cfd4cb7f2352a9c3d"
+  }
+}

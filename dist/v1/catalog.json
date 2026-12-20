@@ -13,7 +13,7 @@
       "questionCount": 180,
       "language": "en",
       "audience": "Ages 6 to 12",
-      "cover": "media/all-movie-trivia-cover-e9753d65ea52c0f3.webp",
+      "cover": "media/all-movie-trivia-cover-cff4095ce674e2dc.webp",
       "updated": "2026-12-19",
       "minAppVersion": "0.0.0"
     },
@@ -25,11 +25,16 @@
       "questionCount": 60,
       "language": "en",
       "audience": "Ages 6 to 12",
-      "cover": "media/halloween-cover-9a2e2c007e808846.webp",
+      "cover": "media/halloween-cover-cc3ddb0d3c75b38f.webp",
       "updated": "2026-12-19",
       "minAppVersion": "0.0.0",
       "theme": "halloween",
-      "audio": "mischief-maker"
+      "audio": "mischief-maker",
+      "audioPlaylist": [
+        "mischief-maker",
+        "hall-of-the-mountain-king",
+        "ghost-dance"
+      ]
     },
     {
       "id": "christmas-night",
@@ -39,11 +44,16 @@
       "questionCount": 60,
       "language": "en",
       "audience": "Ages 6 to 12",
-      "cover": "media/christmas-cover-70c4afb714fe8d72.webp",
+      "cover": "media/christmas-cover-00e7f1401a824a00.webp",
       "updated": "2026-12-19",
       "minAppVersion": "0.0.0",
       "theme": "christmas",
-      "audio": "sugar-plum-fairy"
+      "audio": "sugar-plum-fairy",
+      "audioPlaylist": [
+        "sugar-plum-fairy",
+        "deck-the-halls-b",
+        "jingle-bells-calm"
+      ]
     }
   ],
   "themes": [
@@ -93,20 +103,19 @@
         "body": "media/PlusJakartaSans-SemiBold-ca0c27490727f467.ttf"
       },
       "backgrounds": {
-        "default": "media/halloween-bg-default-63d633a17c8479f8.webp",
-        "question": "media/halloween-bg-default-63d633a17c8479f8.webp",
-        "answer": "media/halloween-bg-answer-0b5af8605cf9105d.webp",
-        "who_said_it": "media/halloween-bg-stage-8da62011bb1d861f.webp",
-        "finish_the_line": "media/halloween-bg-stage-8da62011bb1d861f.webp",
-        "mixed_up_title": "media/halloween-bg-spotlight-d49de207cf85dfef.webp",
-        "emoji": "media/halloween-bg-spotlight-d49de207cf85dfef.webp",
-        "mystery_star": "media/halloween-bg-spotlight-d49de207cf85dfef.webp"
+        "default": "media/halloween-bg-default-4a313ff47e080c88.webp",
+        "question": "media/halloween-bg-default-4a313ff47e080c88.webp",
+        "answer": "media/halloween-bg-answer-fc5a617cb38254e2.webp",
+        "who_said_it": "media/halloween-bg-stage-595f89590a54fecd.webp",
+        "finish_the_line": "media/halloween-bg-stage-595f89590a54fecd.webp",
+        "mixed_up_title": "media/halloween-bg-spotlight-a5b9f91f9605240a.webp",
+        "emoji": "media/halloween-bg-spotlight-a5b9f91f9605240a.webp",
+        "mystery_star": "media/halloween-bg-spotlight-a5b9f91f9605240a.webp"
       },
       "decorations": [
-        "media/twemoji-1f383-bbd335aa90d91e60.png",
-        "media/twemoji-1f47b-adae0465b4d887c4.png",
-        "media/twemoji-1f315-9ce0513109099fc4.png",
-        "media/twemoji-1f408-200d-2b1b-f2c872f7ddc8f112.png"
+        "media/dec-halloween-moon-bace6a251cd984f9.png",
+        "media/dec-halloween-flame-a37f683b8d8428ee.png",
+        "media/dec-halloween-sparkles-1a8853a230006eac.png"
       ]
     },
     {
@@ -155,20 +164,19 @@
         "body": "media/Nunito-SemiBold-c4243c91b03b2b2f.ttf"
       },
       "backgrounds": {
-        "default": "media/christmas-bg-default-62a1a7d1c29f86ca.webp",
-        "question": "media/christmas-bg-default-62a1a7d1c29f86ca.webp",
-        "answer": "media/christmas-bg-answer-9bf6483c9be48f90.webp",
-        "who_said_it": "media/christmas-bg-stage-b1265ee949087c37.webp",
-        "finish_the_line": "media/christmas-bg-stage-b1265ee949087c37.webp",
-        "mixed_up_title": "media/christmas-bg-spotlight-9cd99d9b684bc2f8.webp",
-        "emoji": "media/christmas-bg-spotlight-9cd99d9b684bc2f8.webp",
-        "mystery_star": "media/christmas-bg-spotlight-9cd99d9b684bc2f8.webp"
+        "default": "media/christmas-bg-default-ebad43c18eabea8e.webp",
+        "question": "media/christmas-bg-default-ebad43c18eabea8e.webp",
+        "answer": "media/christmas-bg-answer-50365b514bcc25d2.webp",
+        "who_said_it": "media/christmas-bg-stage-234f96b469c5e585.webp",
+        "finish_the_line": "media/christmas-bg-stage-234f96b469c5e585.webp",
+        "mixed_up_title": "media/christmas-bg-spotlight-0532e29e8790ae39.webp",
+        "emoji": "media/christmas-bg-spotlight-0532e29e8790ae39.webp",
+        "mystery_star": "media/christmas-bg-spotlight-0532e29e8790ae39.webp"
       },
       "decorations": [
-        "media/twemoji-1f384-2e66faff664c0dc7.png",
-        "media/twemoji-2744-87171db919318c91.png",
-        "media/twemoji-26c4-293c6f7146b34246.png",
-        "media/twemoji-2b50-103e3a971d05da58.png"
+        "media/dec-christmas-snowflake-f2997d0a1c0fa823.png",
+        "media/dec-christmas-tree-2425acb07f59bcee.png",
+        "media/dec-christmas-sparkles-900797a2dcdee88c.png"
       ]
     }
   ],
@@ -183,12 +191,48 @@
       "gainDb": -3.0
     },
     {
+      "id": "hall-of-the-mountain-king",
+      "title": "Hall of the Mountain King",
+      "artist": "Kevin MacLeod",
+      "url": "media/hall-of-the-mountain-king-loop-7abe20c426d69ecb.ogg",
+      "license": "CC BY 4.0",
+      "attribution": "\"Hall of the Mountain King\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License.",
+      "gainDb": -3.0
+    },
+    {
+      "id": "ghost-dance",
+      "title": "Ghost Dance",
+      "artist": "Kevin MacLeod",
+      "url": "media/ghost-dance-loop-27dfb1b9ebec97a8.ogg",
+      "license": "CC BY 4.0",
+      "attribution": "\"Ghost Dance\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License.",
+      "gainDb": -3.0
+    },
+    {
       "id": "sugar-plum-fairy",
       "title": "Dance of the Sugar Plum Fairy",
       "artist": "Kevin MacLeod",
       "url": "media/sugar-plum-fairy-loop-5c0a6cd96c6192c4.ogg",
       "license": "CC BY 4.0",
       "attribution": "\"Dance of the Sugar Plum Fairy\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License.",
+      "gainDb": -3.0
+    },
+    {
+      "id": "deck-the-halls-b",
+      "title": "Deck the Halls B",
+      "artist": "Kevin MacLeod",
+      "url": "media/deck-the-halls-b-loop-ec615b83129115a3.ogg",
+      "license": "CC BY 4.0",
+      "attribution": "\"Deck the Halls B\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License.",
+      "gainDb": -3.0
+    },
+    {
+      "id": "jingle-bells-calm",
+      "title": "Jingle Bells Calm",
+      "artist": "Kevin MacLeod",
+      "url": "media/jingle-bells-calm-loop-f70b7ba9da12abc6.ogg",
+      "license": "CC BY 4.0",
+      "attribution": "\"Jingle Bells Calm\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License.",
       "gainDb": -3.0
     }
   ]

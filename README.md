@@ -6,15 +6,17 @@ ready-to-serve copy is in [dist](dist/). It ships three English packs:
 | Pack | Questions | Theme & audio |
 | --- | ---: | --- |
 | All movie trivia | 180 | Default TinkerNorth theme & built-in music |
-| Halloween movie night | 60 | Halloween Night palette & decoration |
-| Christmas movie night | 60 | Christmas Night palette, decoration & holiday loop |
+| Halloween movie night | 60 | Halloween Night photography, fonts, Lucide emblems & 3-song playlist |
+| Christmas movie night | 60 | Christmas Night photography, fonts, Lucide emblems & 3-song playlist |
 
 **All movie trivia** combines all 180 questions from the family classics,
 Halloween, and Christmas decks into one interleaved collection. **Halloween
 movie night** and **Christmas movie night** each contain the 60 questions
-themed for their holiday, paired with their own slide theme and (for
-Christmas) a dedicated background music track. Each 60-question deck covers
-all nine rounds for children ages 6 to 12.
+themed for their holiday, paired with their own slide theme (open-source
+Wikimedia Commons photography covers, round-aware backgrounds, and circular
+question medallions; custom OFL fonts; Lucide corner emblems) and a 3-song
+looping background music playlist. Each 60-question deck covers all nine rounds
+for children ages 6 to 12.
 
 ## Build
 

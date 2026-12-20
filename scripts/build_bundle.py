@@ -27,9 +27,10 @@ SOURCE_DECKS = (
 )
 
 # Hosted themed packs in catalog order. Each showcases the full Trivia Content API v1 surface:
-# custom 16:9 artwork cover, full theme palette + glow + custom OFL display/body fonts +
-# round-aware 16:9 backgrounds + 4 corner decorations, custom CC BY 4.0 looping audio track,
-# pack & per-question slide durations, question pictograms, authored anagrams, and portrait focus.
+# curated open-source 16:9 photographic covers, full theme palette + glow + custom OFL display/body
+# fonts + round-aware 16:9 photographic backgrounds + Lucide corner emblems, multi-song CC BY 4.0
+# looping playlists, pack & per-question slide durations, circular photographic question medallions,
+# authored anagrams, and portrait focus.
 THEMED_PACKS = (
     {
         "id": "halloween-night",
@@ -40,10 +41,11 @@ THEMED_PACKS = (
         "cover_artwork": "halloween-cover.webp",
         "theme": "halloween",
         "audio": "mischief-maker",
+        "audio_playlist": ["mischief-maker", "hall-of-the-mountain-king", "ghost-dance"],
         "question_seconds": 30,
         "answer_seconds": 25,
         "showcase": True,
-        "default_pictogram": "1f383",
+        "default_medallion": "med-pumpkin.webp",
     },
     {
         "id": "christmas-night",
@@ -54,10 +56,11 @@ THEMED_PACKS = (
         "cover_artwork": "christmas-cover.webp",
         "theme": "christmas",
         "audio": "sugar-plum-fairy",
+        "audio_playlist": ["sugar-plum-fairy", "deck-the-halls-b", "jingle-bells-calm"],
         "question_seconds": 30,
         "answer_seconds": 25,
         "showcase": True,
-        "default_pictogram": "1f384",
+        "default_medallion": "med-christmas-tree.webp",
     },
 )
 
@@ -71,14 +74,62 @@ FULL_PACK = {
 
 ROUNDS = {"standard": "standard", "odd": "odd_one_out", "where": "where_in_the_world", "who": "who_said_it"}
 TWEMOJI = "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
-HALLOWEEN_AUDIO_ATTRIBUTION = (
-    '"Mischief Maker" Kevin MacLeod (incompetech.com). '
-    "Licensed under Creative Commons: By Attribution 4.0 License."
+LUCIDE_CREDIT = "Corner emblems: Lucide Icons (ISC licence). https://trivia.tinkernorth.com/licenses/Lucide-ISC.txt"
+
+AUDIO_TRACK_SPECS = (
+    {
+        "id": "mischief-maker",
+        "title": "Mischief Maker",
+        "artist": "Kevin MacLeod",
+        "filename": "mischief-maker-loop.ogg",
+        "gainDb": -3.0,
+    },
+    {
+        "id": "hall-of-the-mountain-king",
+        "title": "Hall of the Mountain King",
+        "artist": "Kevin MacLeod",
+        "filename": "hall-of-the-mountain-king-loop.ogg",
+        "gainDb": -3.0,
+    },
+    {
+        "id": "ghost-dance",
+        "title": "Ghost Dance",
+        "artist": "Kevin MacLeod",
+        "filename": "ghost-dance-loop.ogg",
+        "gainDb": -3.0,
+    },
+    {
+        "id": "sugar-plum-fairy",
+        "title": "Dance of the Sugar Plum Fairy",
+        "artist": "Kevin MacLeod",
+        "filename": "sugar-plum-fairy-loop.ogg",
+        "gainDb": -3.0,
+    },
+    {
+        "id": "deck-the-halls-b",
+        "title": "Deck the Halls B",
+        "artist": "Kevin MacLeod",
+        "filename": "deck-the-halls-b-loop.ogg",
+        "gainDb": -3.0,
+    },
+    {
+        "id": "jingle-bells-calm",
+        "title": "Jingle Bells Calm",
+        "artist": "Kevin MacLeod",
+        "filename": "jingle-bells-calm-loop.ogg",
+        "gainDb": -3.0,
+    },
 )
-HOLIDAY_AUDIO_ATTRIBUTION = (
-    '"Dance of the Sugar Plum Fairy" Kevin MacLeod (incompetech.com). '
-    "Licensed under Creative Commons: By Attribution 4.0 License."
-)
+
+AUDIO_BY_ID = {spec["id"]: spec for spec in AUDIO_TRACK_SPECS}
+
+
+def audio_attribution(spec):
+    return (
+        f'"{spec["title"]}" {spec["artist"]} (incompetech.com). '
+        "Licensed under Creative Commons: By Attribution 4.0 License."
+    )
+
 
 # Validated authored scrambles for mixed_up_title questions (exact same letters & case per word).
 AUTHORED_SCRAMBLES = {
@@ -90,89 +141,89 @@ AUTHORED_SCRAMBLES = {
     "NOELLE": "LENOLE",
 }
 
-# Keyword-to-Twemoji mapping for question slide pictograms (multiple_choice, true_false, finish_the_line).
-KEYWORD_TO_EMOJI = {
-    "pumpkin": "1f383",
-    "ghost": "1f47b",
-    "moon": "1f315",
-    "cat": "1f408-200d-2b1b",
-    "witch": "1f9d9-200d-2640",
-    "broom": "1f9f9",
-    "cauldron": "1f9d9-200d-2640",
-    "potion": "2728",
-    "wand": "1fa84",
-    "magic": "1fa84",
-    "castle": "1f3f0",
-    "mansion": "1f3f0",
-    "house": "1f3e0",
-    "door": "1f6aa",
-    "button": "1f6aa",
-    "key": "1f511",
-    "dog": "1f436",
-    "paw": "1f436",
-    "lightning": "26a1",
-    "tombstone": "26b0",
-    "pig": "1f437",
-    "dragon": "1f409",
-    "mouse": "1f42d",
-    "frog": "1f438",
-    "cheese": "1f9c0",
-    "car": "1f697",
-    "van": "1f697",
-    "bus": "1f697",
-    "monster": "1f47b",
-    "zombie": "1f480",
-    "bat": "1f315",
-    "hat": "1f3a9",
-    "mask": "1f47b",
-    "candle": "2728",
-    "lantern": "1f383",
-    "book": "2728",
-    "ring": "2728",
-    "bell": "1f514",
-    "snowman": "26c4",
-    "snow": "2744",
-    "train": "1f682",
-    "tree": "1f384",
-    "gift": "1f4e6",
-    "mail": "1f4e6",
-    "candy": "1f36b",
-    "music": "1f3b6",
-    "trophy": "2b50",
-    "hero": "2b50",
-    "island": "1f3d4",
-    "heart": "2728",
-    "cake": "1f36b",
-    "motel": "1f3e0",
-    "clock": "1f315",
+# Keyword-to-photographic-medallion mapping for question slides (multiple_choice, true_false, finish_the_line).
+KEYWORD_TO_MEDALLION = {
+    "pumpkin": "med-pumpkin.webp",
+    "ghost": "med-lantern.webp",
+    "moon": "med-moon.webp",
+    "cat": "med-black-cat.webp",
+    "witch": "med-candle.webp",
+    "broom": "med-forest-tree.webp",
+    "cauldron": "med-candle.webp",
+    "potion": "med-candle.webp",
+    "wand": "med-candle.webp",
+    "magic": "med-candle.webp",
+    "castle": "med-castle.webp",
+    "mansion": "med-lantern.webp",
+    "house": "med-door.webp",
+    "door": "med-door.webp",
+    "button": "med-door.webp",
+    "key": "med-door.webp",
+    "dog": "med-dog.webp",
+    "paw": "med-dog.webp",
+    "lightning": "med-moon.webp",
+    "tombstone": "med-moon.webp",
+    "pig": "med-pig.webp",
+    "dragon": "med-lantern.webp",
+    "mouse": "med-mouse.webp",
+    "frog": "med-frog.webp",
+    "cheese": "med-dog.webp",
+    "car": "med-vintage-car.webp",
+    "van": "med-vintage-car.webp",
+    "bus": "med-vintage-car.webp",
+    "monster": "med-lantern.webp",
+    "zombie": "med-moon.webp",
+    "bat": "med-castle.webp",
+    "hat": "med-candle.webp",
+    "mask": "med-lantern.webp",
+    "candle": "med-candle.webp",
+    "lantern": "med-lantern.webp",
+    "book": "med-books.webp",
+    "ring": "med-forest-tree.webp",
+    "bell": "med-bell.webp",
+    "snowman": "med-snowman.webp",
+    "snow": "med-snowflake.webp",
+    "train": "med-train.webp",
+    "tree": "med-christmas-tree.webp",
+    "gift": "med-gift.webp",
+    "mail": "med-gift.webp",
+    "candy": "med-candy.webp",
+    "music": "med-music.webp",
+    "trophy": "med-holiday-ornament.webp",
+    "hero": "med-holiday-ornament.webp",
+    "island": "med-snowflake.webp",
+    "heart": "med-holiday-ornament.webp",
+    "cake": "med-candle.webp",
+    "motel": "med-door.webp",
+    "clock": "med-moon.webp",
 }
 
-# Movie-specific pictogram overrides for finish_the_line and signature themed questions.
-MOVIE_TO_EMOJI = {
-    "The Addams Family": "1f3f0",
-    "Ghostbusters": "1f47b",
-    "Casper": "1f47b",
-    "Halloweentown": "1f383",
-    "The Wizard of Oz": "1f9f9",
-    "The Nightmare Before Christmas": "1f383",
-    "Elf": "1f384",
-    "It's a Wonderful Life": "1f514",
-    "A Christmas Story": "2744",
-    "How the Grinch Stole Christmas": "1f3d4",
-    "A Christmas Carol": "1f47b",
-    "The Santa Clause": "1f385",
-    "The Santa Clause 2": "1f385",
-    "The Polar Express": "1f682",
-    "Frosty the Snowman": "26c4",
-    "A Charlie Brown Christmas": "1f384",
-    "The Christmas Chronicles": "1f3b6",
-    "Klaus": "1f4e6",
-    "Miracle on 34th Street": "1f385",
-    "Rise of the Guardians": "2744",
-    "Rudolph the Red-Nosed Reindeer": "2b50",
-    "Arthur Christmas": "1f385",
-    "Olaf's Frozen Adventure": "26c4",
-    "Jingle Jangle: A Christmas Journey": "2728",
+# Movie-specific photographic medallion overrides for finish_the_line and signature themed questions.
+MOVIE_TO_MEDALLION = {
+    "The Addams Family": "med-lantern.webp",
+    "Ghostbusters": "med-vintage-car.webp",
+    "Casper": "med-lantern.webp",
+    "Halloweentown": "med-pumpkin.webp",
+    "The Wizard of Oz": "med-forest-tree.webp",
+    "The Nightmare Before Christmas": "med-pumpkin.webp",
+    "Elf": "med-christmas-tree.webp",
+    "It's a Wonderful Life": "med-bell.webp",
+    "A Christmas Story": "med-snowflake.webp",
+    "How the Grinch Stole Christmas": "med-snowflake.webp",
+    "A Christmas Carol": "med-candle.webp",
+    "The Santa Clause": "med-reindeer.webp",
+    "The Santa Clause 2": "med-holiday-ornament.webp",
+    "The Polar Express": "med-train.webp",
+    "Frosty the Snowman": "med-snowman.webp",
+    "A Charlie Brown Christmas": "med-christmas-tree.webp",
+    "The Christmas Chronicles": "med-music.webp",
+    "Klaus": "med-gift.webp",
+    "Miracle on 34th Street": "med-gift.webp",
+    "Rise of the Guardians": "med-snowflake.webp",
+    "Rudolph the Red-Nosed Reindeer": "med-reindeer.webp",
+    "Arthur Christmas": "med-gift.webp",
+    "Olaf's Frozen Adventure": "med-snowman.webp",
+    "Jingle Jangle: A Christmas Journey": "med-bell.webp",
 }
 
 STAR_REVEALS = {
@@ -281,6 +332,15 @@ def validate_scramble(title, scrambled):
     return scrambled
 
 
+def read_artwork_attribution():
+    verified = document(ROOT / "assets/artwork-attribution.json")
+    for rel_key, entry in verified.items():
+        lic = entry["license"]
+        if not re.fullmatch(r"CC (BY|BY-SA) (1|2|2\.5|3|4)(\.0)?|CC0 1\.0|Public domain", lic):
+            raise ValueError(f"Unrecognised artwork licence for {rel_key}: {lic}")
+    return verified
+
+
 class Media:
     def __init__(self, dist, builder):
         self.directory = dist / "v1" / "media"
@@ -289,6 +349,8 @@ class Media:
         self.emoji_urls = {}
         self.portrait_cache = {}
         self.asset_cache = {}
+        self.artwork_attribution = read_artwork_attribution()
+        self.used_photos = {}
         self.emoji_files = {f.stem: f for f in (builder / "assets/emoji").glob("*.png")}
         self.emoji_files.update({f.stem: f for f in (ROOT / "assets/emoji").glob("*.png")})
 
@@ -300,23 +362,43 @@ class Media:
             target.write_bytes(data)
         return "media/" + target.name
 
-    def static_asset(self, folder, filename):
+    def static_asset(self, folder, filename, *, check_attribution=False):
         key = (folder, filename)
         if key not in self.asset_cache:
             path = ROOT / "assets" / folder / filename
             if not path.is_file():
                 raise ValueError(f"Missing static asset: {path}")
-            self.asset_cache[key] = self.store(filename, path.read_bytes())
+            raw = path.read_bytes()
+            if check_attribution:
+                attr_key = f"{folder}/{filename}"
+                entry = self.artwork_attribution.get(attr_key)
+                if not entry:
+                    raise ValueError(f"Missing attribution entry for {attr_key}")
+                digest = hashlib.sha256(raw).hexdigest()
+                if digest != entry.get("sha256"):
+                    raise ValueError(f"Attribution hash mismatch for {attr_key}")
+                self.used_photos[attr_key] = entry
+            self.asset_cache[key] = self.store(filename, raw)
         return self.asset_cache[key]
 
     def artwork(self, filename):
-        return self.static_asset("artwork", filename)
+        return self.static_asset("artwork", filename, check_attribution=True)
+
+    def medallion(self, filename):
+        return self.static_asset("medallions", filename, check_attribution=True)
+
+    def decoration(self, filename):
+        return self.static_asset("decorations", filename)
 
     def font(self, filename):
         return self.static_asset("fonts", filename)
 
     def audio_asset(self, filename):
         return self.static_asset("audio", filename)
+
+    def photo_credit_line(self, folder, filename):
+        entry = self.artwork_attribution[f"{folder}/{filename}"]
+        return f"Photo: {entry['credit_name']}, {entry['license']}, via Wikimedia Commons"
 
     def emoji_asset(self, code):
         if code not in self.emoji_urls:
@@ -382,21 +464,19 @@ def photo_lines(c):
             "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."]
 
 
-def choose_pictogram_code(src, media, default_code):
-    """Select the best matching Twemoji code for a question's medallion pictogram."""
+def choose_medallion_file(src, default_medallion):
+    """Select the best matching photographic medallion WebP for a question slide."""
     for kw in src.get("iconKeywords") or ():
-        code = KEYWORD_TO_EMOJI.get(kw.lower())
-        if code and code in media.emoji_files:
-            return code
+        filename = KEYWORD_TO_MEDALLION.get(kw.lower())
+        if filename:
+            return filename
     movie = src.get("movie")
-    if movie and movie in MOVIE_TO_EMOJI:
-        code = MOVIE_TO_EMOJI[movie]
-        if code in media.emoji_files:
-            return code
-    return default_code
+    if movie and movie in MOVIE_TO_MEDALLION:
+        return MOVIE_TO_MEDALLION[movie]
+    return default_medallion
 
 
-def make_question(src, media, folder, stars, id_prefix="q", *, showcase=False, default_pictogram=None):
+def make_question(src, media, folder, stars, id_prefix="q", *, showcase=False, default_medallion=None):
     number = src["n"]
     q = {"id": f"{id_prefix}{number:02d}"}
     kind = src["type"]
@@ -440,9 +520,10 @@ def make_question(src, media, folder, stars, id_prefix="q", *, showcase=False, d
     else:
         raise ValueError(f"Unknown deck question type {kind}")
 
-    if showcase and kind in ("mc", "tf", "line") and default_pictogram:
-        code = choose_pictogram_code(src, media, default_pictogram)
-        q["image"] = "../" + media.emoji_asset(code)
+    if showcase and kind in ("mc", "tf", "line") and default_medallion:
+        filename = choose_medallion_file(src, default_medallion)
+        q["image"] = "../" + media.medallion(filename)
+        q.setdefault("credits", []).append(media.photo_credit_line("medallions", filename))
 
     if "movie" in src:
         q["movie"] = src["movie"]
@@ -473,20 +554,23 @@ def read_stars(folder):
     return result
 
 
-def pack_credits(questions, stars_by_name, *, theme=None, audio=None):
+def pack_credits(questions, stars_by_name, *, theme=None, audio_ids=()):
     credits = [
         TWEMOJI,
-        "Covers and slide backgrounds: TinkerNorth original artwork, CC0 1.0.",
+        "Covers, backgrounds and question photos: Wikimedia Commons contributors (CC0 / Public domain / CC BY / CC BY-SA). "
+        "Full sources and licences: https://trivia.tinkernorth.com/CREDITS.md",
         "Portraits have been resized, cropped, cut out and converted to WebP. Each derivative keeps its source licence.",
     ]
     if theme == "halloween":
+        credits.append(LUCIDE_CREDIT)
         credits.append("Slide fonts: Cinzel & Plus Jakarta Sans (SIL Open Font License 1.1).")
     elif theme == "christmas":
+        credits.append(LUCIDE_CREDIT)
         credits.append("Slide fonts: Playfair Display & Nunito (SIL Open Font License 1.1).")
-    if audio == "mischief-maker":
-        credits.append(HALLOWEEN_AUDIO_ATTRIBUTION)
-    elif audio == "sugar-plum-fairy":
-        credits.append(HOLIDAY_AUDIO_ATTRIBUTION)
+    for track_id in audio_ids:
+        spec = AUDIO_BY_ID.get(track_id)
+        if spec:
+            credits.append(audio_attribution(spec))
 
     star_questions = [q for q in questions if q["type"] == "mystery_star"]
     if len(credits) + len(star_questions) * 3 <= 50:
@@ -498,16 +582,16 @@ def pack_credits(questions, stars_by_name, *, theme=None, audio=None):
         for q in star_questions:
             c = stars_by_name[q["name"]]
             credits.append(q["name"] + ". " + c["creditLine"])
-    return credits
+    return credits[:50]
 
 
-def load_source_deck(source_name, asset_folder, builder, media, id_prefix="q", *, showcase=False, default_pictogram=None):
+def load_source_deck(source_name, asset_folder, builder, media, id_prefix="q", *, showcase=False, default_medallion=None):
     folder = builder / "assets" / asset_folder
     spec_dir = builder / "specs" if (builder / "specs").is_dir() else builder / "spec"
     deck = document(spec_dir / (source_name + ".json"))
     stars = read_stars(folder)
     questions = [
-        make_question(q, media, folder, stars, id_prefix=id_prefix, showcase=showcase, default_pictogram=default_pictogram)
+        make_question(q, media, folder, stars, id_prefix=id_prefix, showcase=showcase, default_medallion=default_medallion)
         for q in deck["questions"]
     ]
     if len({q["id"] for q in questions}) != len(questions) or len(questions) != deck["meta"]["count"]:
@@ -526,6 +610,7 @@ def write_pack(
     *,
     theme=None,
     audio=None,
+    audio_playlist=None,
     question_seconds=None,
     answer_seconds=None,
 ):
@@ -542,7 +627,10 @@ def write_pack(
         pack["theme"] = theme
     if audio:
         pack["audio"] = audio
-    pack["credits"] = pack_credits(questions, stars_by_name, theme=theme, audio=audio)
+    if audio_playlist:
+        pack["audioPlaylist"] = list(audio_playlist)
+    credit_audio_ids = list(audio_playlist) if audio_playlist else ([audio] if audio else [])
+    pack["credits"] = pack_credits(questions, stars_by_name, theme=theme, audio_ids=credit_audio_ids)
     pack["questions"] = questions
 
     url = "packs/" + pack_id + ".json"
@@ -563,6 +651,8 @@ def write_pack(
         entry["theme"] = theme
     if audio:
         entry["audio"] = audio
+    if audio_playlist:
+        entry["audioPlaylist"] = list(audio_playlist)
     return entry
 
 
@@ -580,8 +670,16 @@ def round_backgrounds(default_bg, stage_bg, spotlight_bg, answer_bg):
 
 
 def build_themes(media):
-    halloween_decs = [media.emoji_asset(code) for code in ("1f383", "1f47b", "1f315", "1f408-200d-2b1b")]
-    christmas_decs = [media.emoji_asset(code) for code in ("1f384", "2744", "26c4", "2b50")]
+    halloween_decs = [
+        media.decoration("dec-halloween-moon.png"),
+        media.decoration("dec-halloween-flame.png"),
+        media.decoration("dec-halloween-sparkles.png"),
+    ]
+    christmas_decs = [
+        media.decoration("dec-christmas-snowflake.png"),
+        media.decoration("dec-christmas-tree.png"),
+        media.decoration("dec-christmas-sparkles.png"),
+    ]
 
     h_default = media.artwork("halloween-bg-default.webp")
     h_stage = media.artwork("halloween-bg-stage.webp")
@@ -686,23 +784,15 @@ def build_themes(media):
 def build_audio(media):
     return [
         {
-            "id": "mischief-maker",
-            "title": "Mischief Maker",
-            "artist": "Kevin MacLeod",
-            "url": media.audio_asset("mischief-maker-loop.ogg"),
+            "id": spec["id"],
+            "title": spec["title"],
+            "artist": spec["artist"],
+            "url": media.audio_asset(spec["filename"]),
             "license": "CC BY 4.0",
-            "attribution": HALLOWEEN_AUDIO_ATTRIBUTION,
-            "gainDb": -3.0,
-        },
-        {
-            "id": "sugar-plum-fairy",
-            "title": "Dance of the Sugar Plum Fairy",
-            "artist": "Kevin MacLeod",
-            "url": media.audio_asset("sugar-plum-fairy-loop.ogg"),
-            "license": "CC BY 4.0",
-            "attribution": HOLIDAY_AUDIO_ATTRIBUTION,
-            "gainDb": -3.0,
-        },
+            "attribution": audio_attribution(spec),
+            "gainDb": spec["gainDb"],
+        }
+        for spec in AUDIO_TRACK_SPECS
     ]
 
 
@@ -733,25 +823,51 @@ def make_credits(source_sections, media):
                 f"[{c['license']}](<{c['license_url']}>).",
             ]
         lines.append("")
+
     lines += [
-        "## Pack covers and slide backgrounds",
+        "## Pack covers, slide backgrounds and question medallions",
         "",
-        "Pack covers and themed slide backgrounds are original TinkerNorth cinema illustrations, "
-        "dedicated under CC0 1.0.",
+        "All pack covers, slide backgrounds and circular question medallions are open-source photographs "
+        "from Wikimedia Commons, cropped, resized and encoded to WebP. Each derivative keeps its source licence.",
         "",
-        "## Emoji clues, pictograms and theme decorations",
+    ]
+    for role_label, role_key in (
+        ("### Pack covers", "cover"),
+        ("### Slide backgrounds", "background"),
+        ("### Question medallions", "medallion"),
+    ):
+        entries = [(k, v) for k, v in sorted(media.used_photos.items()) if v.get("role") == role_key]
+        if not entries:
+            continue
+        lines.extend([role_label, ""])
+        for rel_key, item in entries:
+            name = Path(rel_key).stem
+            lines.append(
+                f"- **{name}**. {item['credit_name']}. [{item['source_title']}](<{item['source_url']}>). "
+                f"[{item['license']}](<{item['license_url']}>)."
+            )
+        lines.append("")
+
+    lines += [
+        "## Corner theme emblems",
+        "",
+        "Corner slide decorations (`moon-star`, `flame`, `sparkles`, `snowflake`, `tree-pine`) are rendered "
+        "from [Lucide Icons](https://lucide.dev/) under the [ISC licence](licenses/Lucide-ISC.txt).",
+        "",
+        "## Emoji clues",
         "",
         "Twemoji artwork by Twitter, Inc. and other contributors is used under "
         "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The artwork was rendered as PNGs "
-        "and used for emoji clues, question slide pictograms and corner theme decorations under CC BY 4.0.",
+        "for emoji movie-guessing clues under CC BY 4.0.",
         "",
-        "The following source files supply the Twemoji artwork used across the catalog. "
+        "The following source files supply the Twemoji artwork used in emoji rounds. "
         "[Twemoji artwork and notices](https://github.com/jdecked/twemoji/tree/v15.1.0).",
         "",
     ]
     for code in sorted(media.emoji_urls.keys()):
         glyph = "".join(chr(int(cp, 16)) for cp in code.split("-"))
         lines.append(f"- {glyph} [{code}](https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/{code}.svg)")
+
     lines += [
         "",
         "## Music, fonts and colours",
@@ -760,13 +876,12 @@ def make_credits(source_sections, media):
         "([incompetech.com](https://incompetech.com/music/royalty-free/)) is licensed under "
         "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The bundled track is trimmed, normalised and looped.",
         "",
-        "Halloween movie night plays “Mischief Maker” by Kevin MacLeod "
-        "([incompetech.com](https://incompetech.com/music/royalty-free/)), licensed under "
-        "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), trimmed, loudness-normalised and encoded to Ogg Vorbis.",
+        "The themed pack playlists play Kevin MacLeod recordings "
+        "([incompetech.com](https://incompetech.com/music/royalty-free/)) under "
+        "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), loudness-normalised and encoded to Ogg Vorbis:",
         "",
-        "Christmas movie night plays “Dance of the Sugar Plum Fairy” by Kevin MacLeod "
-        "([incompetech.com](https://incompetech.com/music/royalty-free/)), licensed under "
-        "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), trimmed, loudness-normalised and encoded to Ogg Vorbis.",
+        "- **Halloween movie night playlist**: “Mischief Maker”, “Hall of the Mountain King”, and “Ghost Dance”.",
+        "- **Christmas movie night playlist**: “Dance of the Sugar Plum Fairy”, “Deck the Halls B”, and “Jingle Bells Calm”.",
         "",
         "Slide theme fonts use Cinzel, Plus Jakarta Sans, Playfair Display and Nunito "
         "(all SIL Open Font License 1.1). The website uses Inter Regular and Bold by The Inter Project Authors "
@@ -823,7 +938,7 @@ def build(android, builder, dist):
             media,
             id_prefix="q",
             showcase=spec.get("showcase", False),
-            default_pictogram=spec.get("default_pictogram"),
+            default_medallion=spec.get("default_medallion"),
         )
         cover = media.artwork(spec["cover_artwork"])
         entry = write_pack(
@@ -836,6 +951,7 @@ def build(android, builder, dist):
             dist,
             theme=spec.get("theme"),
             audio=spec.get("audio"),
+            audio_playlist=spec.get("audio_playlist"),
             question_seconds=spec.get("question_seconds"),
             answer_seconds=spec.get("answer_seconds"),
         )
