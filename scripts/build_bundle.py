@@ -274,7 +274,8 @@ def read_stars(folder):
 def build_deck(spec, builder, media, dist):
     pack_id, title, source, assets, description = spec
     folder = builder / "assets" / assets
-    deck = document(builder / "spec" / (source + ".json"))
+    spec_dir = builder / "specs" if (builder / "specs").is_dir() else builder / "spec"
+    deck = document(spec_dir / (source + ".json"))
     stars = read_stars(folder)
     questions = [make_question(q, media, folder, stars) for q in deck["questions"]]
     if len({q["id"] for q in questions}) != len(questions) or len(questions) != deck["meta"]["count"]:
@@ -387,7 +388,8 @@ def check_output(output):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--android-root", type=Path, default=ROOT.parent / "trivia-android")
-    parser.add_argument("--builder-root", type=Path, default=ROOT.parent / "trivia-builder")
+    default_packs = ROOT.parent / "packs" if (ROOT.parent / "packs").is_dir() else ROOT.parent / "trivia-builder"
+    parser.add_argument("--builder-root", type=Path, default=default_packs)
     parser.add_argument("--out", type=Path, default=ROOT / "dist", help="output directory, normally dist")
     args = parser.parse_args()
     out = args.out.absolute()
