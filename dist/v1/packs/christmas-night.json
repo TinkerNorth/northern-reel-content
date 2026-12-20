@@ -1,0 +1,1111 @@
+{
+  "schemaVersion": 1,
+  "id": "christmas-night",
+  "title": "Christmas movie night",
+  "credits": [
+    "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/",
+    "Cover: Twemoji on a coloured background, CC BY 4.0.",
+    "Portraits have been resized, cropped, cut out and converted to WebP. Each derivative keeps its source licence.",
+    "Will Ferrell. Photo: Adam Chitayat, CC BY-SA 4.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Will_Ferrell_at_the_2024_Toronto_International_Film_Festival_5_(cropped).jpg",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "Tim Allen. Photo: MingleMediaTVNetwork, CC BY-SA 2.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Tim_Allen_2012.jpg",
+    "https://creativecommons.org/licenses/by-sa/2.0/",
+    "Zooey Deschanel. Photo: Genevieve, CC BY 2.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Flickr_-_Genevieve719_-_Zooey_Deschanel_(9)_(cropped).jpg",
+    "https://creativecommons.org/licenses/by/2.0/",
+    "Kurt Russell. Photo: Gage Skidmore, CC BY-SA 3.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Kurt_Russell_by_Gage_Skidmore_2.jpg",
+    "https://creativecommons.org/licenses/by-sa/3.0/",
+    "Benedict Cumberbatch. Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Benedict_Cumberbatch-67555.jpg",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "Hugh Jackman. Photo: Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-67.jpg",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "Arnold Schwarzenegger. Photo: State of California, Public domain, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:A._Schwarzenegger.jpg",
+    "https://commons.wikimedia.org/wiki/Template:PD-CAGov",
+    "Michael Caine. Photo: Manfred Werner / Tsui, CC BY-SA 3.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Michael_Caine_-_Viennale_2012_a.jpg",
+    "https://creativecommons.org/licenses/by-sa/3.0/",
+    "J.K. Simmons. Photo: Jay Dixit, CC BY-SA 4.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:JK_Simmons_at_the_2024_Toronto_International_Film_Festival.jpg",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "Anna Kendrick. Photo: David Shankbone, CC BY 3.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Anna_Kendrick_2011_Shankbone.JPG",
+    "https://creativecommons.org/licenses/by/3.0/"
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "What is the name of the Grinch's loyal dog?",
+      "options": [
+        "Rex",
+        "Zero",
+        "Buddy",
+        "Max"
+      ],
+      "answer": 3,
+      "movie": "How the Grinch Stole Christmas",
+      "funFact": "In the 1966 cartoon, the Grinch ties a single antler to Max's head so he can play reindeer.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "mystery_star",
+      "name": "Will Ferrell",
+      "clues": [
+        "He voices the big-headed blue villain Megamind.",
+        "He's Lord Business in The LEGO Movie.",
+        "He's Buddy in the Christmas movie Elf."
+      ],
+      "reveal": "He plays Buddy the Elf in Elf.",
+      "portrait": {
+        "silhouette": "../media/will-ferrell-silhouette-9d0cb3d42ca20236.webp",
+        "cutout": "../media/will-ferrell-cutout-d2205421d66da8ca.webp",
+        "original": "../media/will-ferrell-photo-63f5930a122da60a.webp",
+        "credit": "Photo: Adam Chitayat, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Adam Chitayat, CC BY-SA 4.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Will_Ferrell_at_the_2024_Toronto_International_Film_Festival_5_(cropped).jpg",
+        "CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Elf",
+      "funFact": "The cotton balls Buddy munches at the doctor's office were really undyed cotton candy."
+    },
+    {
+      "id": "q03",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In The Polar Express, Santa lets the boy pick the first gift of Christmas. What does he choose?",
+      "options": [
+        "A toy train",
+        "A golden ticket",
+        "A silver sleigh bell",
+        "A red scarf"
+      ],
+      "answer": 2,
+      "movie": "The Polar Express",
+      "funFact": "Only people who truly believe can hear the bell ring.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "emoji",
+      "emoji": "⛄🎩🪄🎶",
+      "images": [
+        "../media/twemoji-26c4-293c6f7146b34246.png",
+        "../media/twemoji-1f3a9-c57949d324b40fdd.png",
+        "../media/twemoji-1fa84-01b14f25878b2990.png",
+        "../media/twemoji-1f3b6-ce7945fcf42bdc1a.png"
+      ],
+      "answer": "Frosty the Snowman",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "Frosty the Snowman",
+      "funFact": "The 1969 cartoon grew out of a hit song first recorded by Gene Autry in 1950."
+    },
+    {
+      "id": "q05",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Rudolph the Red-Nosed Reindeer, Hermey the elf doesn't want to make toys. What does he want to be?",
+      "options": [
+        "A dentist",
+        "A baker",
+        "A pilot",
+        "A singer"
+      ],
+      "answer": 0,
+      "movie": "Rudolph the Red-Nosed Reindeer",
+      "funFact": "The stop-motion special first aired in 1964 and has been on TV every Christmas since.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q06",
+      "type": "true_false",
+      "statement": "In A Charlie Brown Christmas, Snoopy wins first prize for decorating his doghouse.",
+      "answer": true,
+      "movie": "A Charlie Brown Christmas",
+      "funFact": "Snoopy covers his doghouse in lights and wins the big lights and display contest.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In A Christmas Story, what strange \"major award\" does Ralphie's dad win?",
+      "options": [
+        "A lamp shaped like a leg",
+        "A giant trophy",
+        "A talking fish",
+        "A golden bowling ball"
+      ],
+      "answer": 0,
+      "movie": "A Christmas Story",
+      "funFact": "The crate says FRAGILE, which he proudly reads as \"Fra-GEE-lay. It must be Italian!\"",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "mystery_star",
+      "name": "Tim Allen",
+      "clues": [
+        "On TV he played Tim \"The Tool Man\" Taylor.",
+        "He becomes Santa in The Santa Clause.",
+        "To infinity and beyond! He voices Buzz Lightyear."
+      ],
+      "reveal": "He plays Scott Calvin in The Santa Clause and voices Buzz Lightyear.",
+      "portrait": {
+        "silhouette": "../media/tim-allen-silhouette-f363ce52169ec728.webp",
+        "cutout": "../media/tim-allen-cutout-a529b7ed89efc314.webp",
+        "original": "../media/tim-allen-photo-9d0dbbe0d465b79d.webp",
+        "credit": "Photo: MingleMediaTVNetwork, CC BY-SA 2.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: MingleMediaTVNetwork, CC BY-SA 2.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Tim_Allen_2012.jpg",
+        "CC BY-SA 2.0: https://creativecommons.org/licenses/by-sa/2.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "The Santa Clause",
+      "funFact": "He has played Santa in three movies and in the TV series The Santa Clauses."
+    },
+    {
+      "id": "q09",
+      "type": "multiple_choice",
+      "round": "odd_one_out",
+      "prompt": "Which of these is not one of the ghosts who visit Scrooge in A Christmas Carol?",
+      "options": [
+        "Ghost of Christmas Past",
+        "Ghost of Christmas Present",
+        "Ghost of Christmas Morning",
+        "Ghost of Christmas Yet to Come"
+      ],
+      "answer": 2,
+      "movie": "A Christmas Carol",
+      "funFact": "Charles Dickens wrote the story in 1843, and it has been turned into dozens of movies.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "finish_the_line",
+      "line": "The best way to spread Christmas cheer is singing loud for all to ____.",
+      "answer": "hear",
+      "fullLine": "The best way to spread Christmas cheer is singing loud for all to hear.",
+      "speaker": "Buddy",
+      "movie": "Elf",
+      "funFact": "It's rule number three in the Code of the Elves.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In the classic Miracle on 34th Street, which real New York store hires Kris Kringle as its Santa?",
+      "options": [
+        "Harrods",
+        "Toys \"R\" Us",
+        "Walmart",
+        "Macy's"
+      ],
+      "answer": 3,
+      "movie": "Miracle on 34th Street",
+      "funFact": "The 1947 film shot its parade scenes at the real Macy's Thanksgiving Day Parade.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "emoji",
+      "emoji": "🚂🎫🔔🎅",
+      "images": [
+        "../media/twemoji-1f682-4fb489b2ac038693.png",
+        "../media/twemoji-1f3ab-615afba4edbfb58a.png",
+        "../media/twemoji-1f514-da4615bca0fab4ef.png",
+        "../media/twemoji-1f385-1562697cf906d1aa.png"
+      ],
+      "answer": "The Polar Express",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "The Polar Express",
+      "funFact": "Dancing waiters serve hot chocolate on board while singing a song called \"Hot Chocolate\"."
+    },
+    {
+      "id": "q13",
+      "type": "multiple_choice",
+      "round": "where_in_the_world",
+      "prompt": "The Grinch lives in a cave high above Whoville. What is his mountain called?",
+      "options": [
+        "Snowflake Peak",
+        "Mount Crumpit",
+        "Mount Grump",
+        "Mount Who"
+      ],
+      "answer": 1,
+      "movie": "How the Grinch Stole Christmas",
+      "funFact": "Dr. Seuss's book says Mount Crumpit is three thousand feet up.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "mystery_star",
+      "name": "Zooey Deschanel",
+      "clues": [
+        "She voices Bridget in the Trolls movies.",
+        "She's Jess in the TV comedy New Girl.",
+        "She's Jovie, who sings with Buddy in Elf."
+      ],
+      "reveal": "She plays Jovie in Elf and voices Bridget in Trolls.",
+      "portrait": {
+        "silhouette": "../media/zooey-deschanel-silhouette-71bf406556dadf87.webp",
+        "cutout": "../media/zooey-deschanel-cutout-91df831a043c00c6.webp",
+        "original": "../media/zooey-deschanel-photo-9209fdfa843df732.webp",
+        "credit": "Photo: Genevieve, CC BY 2.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Genevieve, CC BY 2.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Flickr_-_Genevieve719_-_Zooey_Deschanel_(9)_(cropped).jpg",
+        "CC BY 2.0: https://creativecommons.org/licenses/by/2.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Elf",
+      "funFact": "She really sings: her band She & Him has released two Christmas albums."
+    },
+    {
+      "id": "q15",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Rise of the Guardians, who really builds the toys at the North Pole?",
+      "options": [
+        "The elves",
+        "Reindeer",
+        "Penguins",
+        "Yetis"
+      ],
+      "answer": 3,
+      "movie": "Rise of the Guardians",
+      "funFact": "Santa, known as North, has \"Naughty\" and \"Nice\" tattooed on his arms.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q16",
+      "type": "true_false",
+      "statement": "In A Christmas Story, Ralphie's little brother Randy gets his tongue stuck to a frozen flagpole.",
+      "answer": false,
+      "movie": "A Christmas Story",
+      "funFact": "It's his friend Flick, after a \"triple dog dare\" from Schwartz.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "multiple_choice",
+      "round": "who_said_it",
+      "prompt": "Happy Birthday!",
+      "options": [
+        "Rudolph",
+        "Frosty the Snowman",
+        "Buddy the Elf",
+        "Olaf"
+      ],
+      "answer": 1,
+      "movie": "Frosty the Snowman",
+      "funFact": "They're Frosty's first words every time the magic hat brings him to life.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q18",
+      "type": "emoji",
+      "emoji": "🥜🩰🐭👑",
+      "images": [
+        "../media/twemoji-1f95c-cb9b1172ea3825cc.png",
+        "../media/twemoji-1fa70-b3b9335ad59dfc1d.png",
+        "../media/twemoji-1f42d-947963f2fc780106.png",
+        "../media/twemoji-1f451-7b3ce5bf2240a1e6.png"
+      ],
+      "answer": "The Nutcracker",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "The Nutcracker",
+      "funFact": "The ballet's Mouse King and Sugar Plum Fairy first danced on stage in 1892."
+    },
+    {
+      "id": "q19",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "At the end of the first Toy Story, Andy opens a Christmas present that makes Woody and Buzz nervous. What is it?",
+      "options": [
+        "A robot",
+        "A kitten",
+        "A toy dinosaur",
+        "A puppy"
+      ],
+      "answer": 3,
+      "movie": "Toy Story",
+      "funFact": "The puppy grows up to be Buster, Andy's dachshund in Toy Story 2.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q20",
+      "type": "mystery_star",
+      "name": "Kurt Russell",
+      "clues": [
+        "As a kid, he starred in lots of Disney movies.",
+        "He's Ego, Star-Lord's dad, in Guardians of the Galaxy Vol. 2.",
+        "He's the cool, singing Santa in The Christmas Chronicles."
+      ],
+      "reveal": "He plays Santa Claus in The Christmas Chronicles.",
+      "portrait": {
+        "silhouette": "../media/kurt-russell-silhouette-502f2d90ad7f732b.webp",
+        "cutout": "../media/kurt-russell-cutout-2c6dc95a1ba18a3a.webp",
+        "original": "../media/kurt-russell-photo-e4c8ccd103edb553.webp",
+        "credit": "Photo: Gage Skidmore, CC BY-SA 3.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Gage Skidmore, CC BY-SA 3.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Kurt_Russell_by_Gage_Skidmore_2.jpg",
+        "CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "The Christmas Chronicles",
+      "funFact": "Mrs. Claus is played by Goldie Hawn, his partner in real life."
+    },
+    {
+      "id": "q21",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In The Nightmare Before Christmas, what does Jack Skellington call Santa Claus?",
+      "options": [
+        "Sandy Claws",
+        "Father Frost",
+        "Mr. Jingles",
+        "The Red Baron"
+      ],
+      "answer": 0,
+      "movie": "The Nightmare Before Christmas",
+      "funFact": "The stop-motion movie took about three years to make, one tiny puppet move at a time.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q22",
+      "type": "mixed_up_title",
+      "title": "KLAUS",
+      "hint": "A spoiled rich kid meets a lonely toymaker in the far north",
+      "movie": "KLAUS",
+      "funFact": "Klaus looks 3D, but it was drawn by hand. It was Netflix's first animated feature film.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q23",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Jingle All the Way, which sold-out action figure is dad Howard desperately hunting for?",
+      "options": [
+        "Captain Comet",
+        "Turbo-Man",
+        "Mega Ranger",
+        "Power Pilot"
+      ],
+      "answer": 1,
+      "movie": "Jingle All the Way",
+      "funFact": "Real Turbo-Man toys went on sale when the movie came out in 1996.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q24",
+      "type": "finish_the_line",
+      "line": "Every time a bell rings, an angel gets his ____.",
+      "answer": "wings",
+      "fullLine": "Every time a bell rings, an angel gets his wings.",
+      "speaker": "Zuzu Bailey",
+      "movie": "It's a Wonderful Life",
+      "funFact": "The 1946 classic flopped at first, then became a Christmas tradition on TV.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q25",
+      "type": "multiple_choice",
+      "round": "odd_one_out",
+      "prompt": "Which of these is not one of Santa's reindeer?",
+      "options": [
+        "Dasher",
+        "Bumble",
+        "Vixen",
+        "Comet"
+      ],
+      "answer": 1,
+      "movie": "Rudolph the Red-Nosed Reindeer",
+      "funFact": "Bumble is the Abominable Snow Monster in Rudolph the Red-Nosed Reindeer.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q26",
+      "type": "mystery_star",
+      "name": "Benedict Cumberbatch",
+      "clues": [
+        "He's the voice of the dragon Smaug in The Hobbit.",
+        "He voices the green grump in The Grinch (2018).",
+        "He's the sorcerer Doctor Strange in the Marvel movies."
+      ],
+      "reveal": "He voices the Grinch in Illumination's 2018 film.",
+      "portrait": {
+        "silhouette": "../media/benedict-cumberbatch-silhouette-3679133134ea73f0.webp",
+        "cutout": "../media/benedict-cumberbatch-cutout-4aeb3bfbc9483673.webp",
+        "original": "../media/benedict-cumberbatch-photo-0809d11c1b40ceca.webp",
+        "credit": "Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Benedict_Cumberbatch-67555.jpg",
+        "CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "The Grinch",
+      "funFact": "He chose to give the Grinch an American accent instead of his own British one."
+    },
+    {
+      "id": "q27",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In the first Harry Potter movie, what surprise present does Harry get at Christmas?",
+      "options": [
+        "A flying broomstick",
+        "An invisibility cloak",
+        "A snowy owl",
+        "A magic map"
+      ],
+      "answer": 1,
+      "movie": "Harry Potter",
+      "funFact": "The cloak once belonged to his dad, James Potter.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q28",
+      "type": "emoji",
+      "emoji": "🎅🐰🧚🦷❄️",
+      "images": [
+        "../media/twemoji-1f385-1562697cf906d1aa.png",
+        "../media/twemoji-1f430-07d4ebe2dd42de43.png",
+        "../media/twemoji-1f9da-9f4e548b7c0a1010.png",
+        "../media/twemoji-1f9b7-bc529e7327eccc40.png",
+        "../media/twemoji-2744-87171db919318c91.png"
+      ],
+      "answer": "Rise of the Guardians",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "Rise of the Guardians",
+      "funFact": "The Guardians are Santa, the Easter Bunny, the Tooth Fairy, the Sandman and Jack Frost."
+    },
+    {
+      "id": "q29",
+      "type": "multiple_choice",
+      "round": "where_in_the_world",
+      "prompt": "Klaus is set in a gloomy, feuding town on a frozen island. What is it called?",
+      "options": [
+        "Arendelle",
+        "Whoville",
+        "Smeerensburg",
+        "Halloween Town"
+      ],
+      "answer": 2,
+      "movie": "Klaus",
+      "funFact": "It's named after Smeerenburg, a real Arctic whaling station from the 1600s.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q30",
+      "type": "true_false",
+      "statement": "In The Polar Express, Tom Hanks plays six different characters.",
+      "answer": true,
+      "movie": "The Polar Express",
+      "funFact": "Thanks to motion capture, he's the Conductor, the Hobo, Santa, the boy's dad and more.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q31",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In A Charlie Brown Christmas, what kind of Christmas tree does Charlie Brown bring back?",
+      "options": [
+        "A shiny pink aluminum tree",
+        "A giant spruce",
+        "A tiny, droopy real tree",
+        "A palm tree"
+      ],
+      "answer": 2,
+      "movie": "A Charlie Brown Christmas",
+      "funFact": "In 1965, real kids voiced the Peanuts gang, which was unusual for cartoons back then.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q32",
+      "type": "mystery_star",
+      "name": "Hugh Jackman",
+      "clues": [
+        "He voices the Easter Bunny in Rise of the Guardians.",
+        "He's showman P.T. Barnum in The Greatest Showman.",
+        "He's Wolverine in the X-Men movies."
+      ],
+      "reveal": "He plays Wolverine and voices the Easter Bunny in Rise of the Guardians.",
+      "portrait": {
+        "silhouette": "../media/hugh-jackman-silhouette-866e2c1a4ae44daa.webp",
+        "cutout": "../media/hugh-jackman-cutout-d924443c2cb41ea3.webp",
+        "original": "../media/hugh-jackman-photo-ed8bc8ab5c51bbef.webp",
+        "credit": "Photo: Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-67.jpg",
+        "CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Rise of the Guardians",
+      "funFact": "He's Australian, which is why his Easter Bunny throws boomerangs."
+    },
+    {
+      "id": "q33",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Klaus, spoiled Jesper is sent to a faraway island to do which job?",
+      "options": [
+        "Postman",
+        "Toymaker",
+        "Fisherman",
+        "Teacher"
+      ],
+      "answer": 0,
+      "movie": "Klaus",
+      "funFact": "He has to deliver 6,000 letters in one year, or his dad will cut him off.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q34",
+      "type": "finish_the_line",
+      "line": "You'll shoot your ____ out!",
+      "answer": "eye",
+      "fullLine": "You'll shoot your eye out!",
+      "speaker": "Ralphie's mom",
+      "movie": "A Christmas Story",
+      "funFact": "It's what every grown-up says when Ralphie asks for a Red Ryder BB gun.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q35",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Olaf's Frozen Adventure, what does Olaf go door to door collecting for Anna and Elsa?",
+      "options": [
+        "Lost mittens",
+        "Snowballs",
+        "Christmas cookies",
+        "Holiday traditions"
+      ],
+      "answer": 3,
+      "movie": "Olaf's Frozen Adventure",
+      "funFact": "The 21-minute short first played in theaters before Pixar's Coco in 2017.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q36",
+      "type": "emoji",
+      "emoji": "🐸🐷👻🎄",
+      "images": [
+        "../media/twemoji-1f438-fcc57f4de67eb5ff.png",
+        "../media/twemoji-1f437-67afe3a7ea8c35ed.png",
+        "../media/twemoji-1f47b-adae0465b4d887c4.png",
+        "../media/twemoji-1f384-2e66faff664c0dc7.png"
+      ],
+      "answer": "The Muppet Christmas Carol",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "The Muppet Christmas Carol",
+      "funFact": "Kermit plays Bob Cratchit, and Miss Piggy is his wife, Emily."
+    },
+    {
+      "id": "q37",
+      "type": "multiple_choice",
+      "round": "who_said_it",
+      "prompt": "I'm a cotton-headed ninny-muggins!",
+      "options": [
+        "The Grinch",
+        "Hermey the elf",
+        "Buddy the Elf",
+        "Frosty the Snowman"
+      ],
+      "answer": 2,
+      "movie": "Elf",
+      "funFact": "Buddy says it when he can't make toys as fast as the other elves.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q38",
+      "type": "mystery_star",
+      "name": "Arnold Schwarzenegger",
+      "clues": [
+        "He was a world-champion bodybuilder before making movies.",
+        "He's the undercover cop teaching little kids in Kindergarten Cop.",
+        "He's the dad chasing a sold-out toy in Jingle All the Way."
+      ],
+      "reveal": "He plays Howard Langston hunting for a Turbo-Man doll.",
+      "portrait": {
+        "silhouette": "../media/arnold-schwarzenegger-silhouette-78edea3a2e4a84ce.webp",
+        "cutout": "../media/arnold-schwarzenegger-cutout-ea5ecf35e78144a8.webp",
+        "original": "../media/arnold-schwarzenegger-photo-1ce338dddabc491a.webp",
+        "credit": "Photo: State of California, Public domain, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: State of California, Public domain, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:A._Schwarzenegger.jpg",
+        "Public domain: https://commons.wikimedia.org/wiki/Template:PD-CAGov",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Jingle All the Way",
+      "funFact": "He was also the Governor of California from 2003 to 2011."
+    },
+    {
+      "id": "q39",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In The Santa Clause, how does Scott Calvin end up becoming the new Santa?",
+      "options": [
+        "He wins a contest",
+        "He eats a magic cookie",
+        "He finds a magic lamp",
+        "He puts on Santa's suit"
+      ],
+      "answer": 3,
+      "movie": "The Santa Clause",
+      "funFact": "The \"clause\" is a rule printed in tiny letters on a card in Santa's pocket.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q40",
+      "type": "true_false",
+      "statement": "In The Nightmare Before Christmas, Jack Skellington is the Pumpkin King of Christmas Town.",
+      "answer": false,
+      "movie": "The Nightmare Before Christmas",
+      "funFact": "Jack rules Halloween Town. He finds Christmas Town through a door in a tree.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q41",
+      "type": "multiple_choice",
+      "round": "odd_one_out",
+      "prompt": "Which of these does Frosty the Snowman not have?",
+      "options": [
+        "A corncob pipe",
+        "A button nose",
+        "A carrot nose",
+        "Two eyes made of coal"
+      ],
+      "answer": 2,
+      "movie": "Frosty the Snowman",
+      "funFact": "The song says: \"a corncob pipe and a button nose and two eyes made out of coal.\"",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q42",
+      "type": "mixed_up_title",
+      "title": "ARTHUR CHRISTMAS",
+      "hint": "Santa's clumsy younger son saves the day",
+      "movie": "ARTHUR CHRISTMAS",
+      "funFact": "It was made by Aardman, the studio behind Wallace & Gromit and Shaun the Sheep.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q43",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In The Christmas Chronicles, where does Santa end up singing a rock 'n' roll song with a band?",
+      "options": [
+        "On a rooftop",
+        "In a jail cell",
+        "At a shopping mall",
+        "On a school stage"
+      ],
+      "answer": 1,
+      "movie": "The Christmas Chronicles",
+      "funFact": "He sings \"Santa Claus Is Back in Town\", a song made famous by Elvis Presley.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q44",
+      "type": "mystery_star",
+      "name": "Michael Caine",
+      "clues": [
+        "He voices spy car Finn McMissile in Cars 2.",
+        "He's Alfred, Batman's loyal butler, in The Dark Knight.",
+        "He's Scrooge in The Muppet Christmas Carol."
+      ],
+      "reveal": "He plays Ebenezer Scrooge alongside the Muppets.",
+      "portrait": {
+        "silhouette": "../media/michael-caine-silhouette-a5c028ed179be46d.webp",
+        "cutout": "../media/michael-caine-cutout-5efcf5468883fce4.webp",
+        "original": "../media/michael-caine-photo-6f255d38f6a03579.webp",
+        "credit": "Photo: Manfred Werner / Tsui, CC BY-SA 3.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Manfred Werner / Tsui, CC BY-SA 3.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Michael_Caine_-_Viennale_2012_a.jpg",
+        "CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "The Muppet Christmas Carol",
+      "funFact": "He played Scrooge completely seriously, as if the Muppets were human actors."
+    },
+    {
+      "id": "q45",
+      "type": "multiple_choice",
+      "round": "where_in_the_world",
+      "prompt": "In Rudolph the Red-Nosed Reindeer, where do the toys that nobody wants live?",
+      "options": [
+        "The Island of Misfit Toys",
+        "Toyland Mountain",
+        "The Lost Toy Lagoon",
+        "Santa's attic"
+      ],
+      "answer": 0,
+      "movie": "Rudolph the Red-Nosed Reindeer",
+      "funFact": "The island is ruled by King Moonracer, a lion with wings.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q46",
+      "type": "emoji",
+      "emoji": "🦁🧙‍♀️🚪❄️",
+      "images": [
+        "../media/twemoji-1f981-d397ac0f81c7d407.png",
+        "../media/twemoji-1f9d9-200d-2640-8f529bb78359d08a.png",
+        "../media/twemoji-1f6aa-60fc1707bc29308a.png",
+        "../media/twemoji-2744-87171db919318c91.png"
+      ],
+      "answer": "The Lion, the Witch and the Wardrobe",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "The Lion, the Witch and the Wardrobe",
+      "funFact": "The White Witch makes it always winter but never Christmas, until Father Christmas returns."
+    },
+    {
+      "id": "q47",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Arthur Christmas, what present does Arthur race around the world to deliver to little Gwen?",
+      "options": [
+        "A bicycle",
+        "A dollhouse",
+        "A sled",
+        "A puppy"
+      ],
+      "answer": 0,
+      "movie": "Arthur Christmas",
+      "funFact": "He travels in Evie, the old wooden sleigh, with Grandsanta at the reins.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q48",
+      "type": "true_false",
+      "statement": "In Elf, Buddy is a real elf who was born at the North Pole.",
+      "answer": false,
+      "movie": "Elf",
+      "funFact": "He's a human who crawled into Santa's sack as a baby and was raised by elves.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q49",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Jingle Jangle, what is the name of the little flying robot that Journey brings to life?",
+      "options": [
+        "Buddy 3000",
+        "Sparky 500",
+        "Robo-Jingle",
+        "Tinker 2.0"
+      ],
+      "answer": 0,
+      "movie": "Jingle Jangle: A Christmas Journey",
+      "funFact": "The robot only works if you truly believe, just like its inventor, Jeronicus Jangle.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q50",
+      "type": "mystery_star",
+      "name": "J.K. Simmons",
+      "clues": [
+        "He voices Kai, the villain in Kung Fu Panda 3.",
+        "He's the voice of the toymaker in Klaus.",
+        "He's grumpy newspaper boss J. Jonah Jameson in Spider-Man."
+      ],
+      "reveal": "He voices Klaus the woodsman in Klaus.",
+      "portrait": {
+        "silhouette": "../media/j-k-simmons-silhouette-fc0654ce0b1af05d.webp",
+        "cutout": "../media/j-k-simmons-cutout-1e2d1f5376d334ca.webp",
+        "original": "../media/j-k-simmons-photo-7bd5fc827e392ad3.webp",
+        "credit": "Photo: Jay Dixit, CC BY-SA 4.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: Jay Dixit, CC BY-SA 4.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:JK_Simmons_at_the_2024_Toronto_International_Film_Festival.jpg",
+        "CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Klaus",
+      "funFact": "He also plays Santa in Red One, and he voices the yellow M&M on TV."
+    },
+    {
+      "id": "q51",
+      "type": "multiple_choice",
+      "round": "who_said_it",
+      "prompt": "I never thought it was such a bad little tree. It's not bad at all, really. Maybe it just needs a little love.",
+      "options": [
+        "Lucy",
+        "Charlie Brown",
+        "Snoopy",
+        "Linus"
+      ],
+      "answer": 3,
+      "movie": "A Charlie Brown Christmas",
+      "funFact": "Linus wraps his blue blanket around the little tree to hold it up.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q52",
+      "type": "finish_the_line",
+      "line": "Maybe Christmas doesn't come from a ____.",
+      "answer": "store",
+      "fullLine": "Maybe Christmas doesn't come from a store.",
+      "speaker": "The Grinch",
+      "movie": "How the Grinch Stole Christmas",
+      "funFact": "Right after he figures this out, the Grinch's small heart grows three sizes.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q53",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "In Disney's Lady and the Tramp, how does puppy Lady arrive as a Christmas present?",
+      "options": [
+        "In a stocking",
+        "In a hatbox",
+        "On a sled",
+        "In a picnic basket"
+      ],
+      "answer": 1,
+      "movie": "Lady and the Tramp",
+      "funFact": "Walt Disney once really gave his wife a puppy in a hatbox, and it inspired the scene.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q54",
+      "type": "emoji",
+      "emoji": "⭐🫏🐑🕊️",
+      "images": [
+        "../media/twemoji-2b50-103e3a971d05da58.png",
+        "../media/twemoji-1facf-a748b8fdb678e16b.png",
+        "../media/twemoji-1f411-52385db79966f40b.png",
+        "../media/twemoji-1f54a-9ef1727672692bc6.png"
+      ],
+      "answer": "The Star",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "The Star",
+      "funFact": "Bo the donkey, Ruth the sheep and Dave the dove follow the star to the very first Christmas."
+    },
+    {
+      "id": "q55",
+      "type": "mixed_up_title",
+      "title": "NOELLE",
+      "hint": "Santa's daughter has to save Christmas",
+      "movie": "NOELLE",
+      "funFact": "Noelle was one of the very first movies made for Disney+, in 2019.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q56",
+      "type": "mystery_star",
+      "name": "Anna Kendrick",
+      "clues": [
+        "She plays Santa's daughter in Noelle.",
+        "She sings the \"Cups\" song in Pitch Perfect.",
+        "She's the voice of Poppy in Trolls."
+      ],
+      "reveal": "She plays Noelle Kringle and voices Queen Poppy in Trolls.",
+      "portrait": {
+        "silhouette": "../media/anna-kendrick-silhouette-b9e2efc414419c76.webp",
+        "cutout": "../media/anna-kendrick-cutout-69c234457afd5c1e.webp",
+        "original": "../media/anna-kendrick-photo-3efe0b05cc754f20.webp",
+        "credit": "Photo: David Shankbone, CC BY 3.0, via Wikimedia Commons"
+      },
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Photo: David Shankbone, CC BY 3.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Anna_Kendrick_2011_Shankbone.JPG",
+        "CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "Noelle",
+      "funFact": "Her \"Cups\" song from Pitch Perfect became a real hit on the radio."
+    },
+    {
+      "id": "q57",
+      "type": "true_false",
+      "statement": "In The Santa Clause 2, Santa must find a Mrs. Claus or he will stop being Santa.",
+      "answer": true,
+      "movie": "The Santa Clause 2",
+      "funFact": "It's the \"Mrs. Clause\", another rule hiding in the fine print.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q58",
+      "type": "finish_the_line",
+      "line": "Bah, ____!",
+      "answer": "humbug",
+      "fullLine": "Bah, humbug!",
+      "speaker": "Ebenezer Scrooge",
+      "movie": "A Christmas Carol",
+      "funFact": "\"Humbug\" is an old word for nonsense or a trick.",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    },
+    {
+      "id": "q59",
+      "type": "emoji",
+      "emoji": "✨3️⃣4️⃣🛣️🎅",
+      "images": [
+        "../media/twemoji-2728-53f8f63507a4490a.png",
+        "../media/twemoji-33-20e3-be2f5168b389402b.png",
+        "../media/twemoji-34-20e3-4c4f1e368e406728.png",
+        "../media/twemoji-1f6e3-bb7216d7ce2b97ec.png",
+        "../media/twemoji-1f385-1562697cf906d1aa.png"
+      ],
+      "answer": "Miracle on 34th Street",
+      "credits": [
+        "Question adapted from the family movie-night deck.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "Miracle on 34th Street",
+      "funFact": "In the story, the post office delivers sacks of letters to court to prove Kris Kringle is Santa."
+    },
+    {
+      "id": "q60",
+      "type": "finish_the_line",
+      "line": "Merry Christmas to all, and to all a good ____!",
+      "answer": "night",
+      "fullLine": "Merry Christmas to all, and to all a good night!",
+      "speaker": "Santa Claus",
+      "movie": "The Santa Clause",
+      "funFact": "The line comes from the 1823 poem that begins \"'Twas the night before Christmas\".",
+      "credits": [
+        "Question adapted from the family movie-night deck."
+      ]
+    }
+  ]
+}

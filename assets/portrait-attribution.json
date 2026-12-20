@@ -238,5 +238,125 @@
       "bette-midler-cutout.png": "e9af12178ec86c380f658842ab9931611a1d5a9d72f029252ae42adb6f6d2169",
       "bette-midler-silhouette.png": "1146ca84f79a75e05cdd46d56d6a12df5f0c3db86bd6f3c2d8c60b074c3421f2"
     }
+  },
+  "Will Ferrell": {
+    "credit_name": "Adam Chitayat",
+    "source_title": "Will Ferrell at the 2024 Toronto International Film Festival 5 (cropped).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Will_Ferrell_at_the_2024_Toronto_International_Film_Festival_5_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "input_sha256": {
+      "will-ferrell-photo.png": "41e8ddac90bdc2f0d677bee833cbc9eb92f1302acfc73427b5bd421e44bdfba4",
+      "will-ferrell-cutout.png": "2a5b53e1a7a05181b8684a8d9fd16472215951216c70e67dca640a296f1e5420",
+      "will-ferrell-silhouette.png": "cc3b76464f6d4defa09baa4596f8929c6d2ff3cfb393ff5106642d66d05b333d"
+    }
+  },
+  "Tim Allen": {
+    "credit_name": "MingleMediaTVNetwork",
+    "source_title": "Tim Allen 2012.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tim_Allen_2012.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "input_sha256": {
+      "tim-allen-photo.png": "85424c50ca786244e6c4975f514c5d9871dcab5f01bc14f005463c687f5b11db",
+      "tim-allen-cutout.png": "7a8707fdbe5f7472e95a08a733935fd36d4e4b813eaaf76368528e4422042b81",
+      "tim-allen-silhouette.png": "1aa7d64a0019262135415402dfcd39a68526f937617aea2dc940a07c1c2b44a2"
+    }
+  },
+  "Zooey Deschanel": {
+    "credit_name": "Genevieve",
+    "source_title": "Flickr - Genevieve719 - Zooey Deschanel (9) (cropped).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Genevieve719_-_Zooey_Deschanel_(9)_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "input_sha256": {
+      "zooey-deschanel-photo.png": "3f93a302ea4ffd478490e1a2b8a876b4e4925429b3d2f9093baa60e87cf6cace",
+      "zooey-deschanel-cutout.png": "fd18d97a14efa0b09928b7b6cdc9f9fe3c8dea42a226670f32c46a4a2fcb5352",
+      "zooey-deschanel-silhouette.png": "852482ba9a88f58ba578653883487db973598c70d7b1ee183e6b6f62a65e596f"
+    }
+  },
+  "Kurt Russell": {
+    "credit_name": "Gage Skidmore",
+    "source_title": "Kurt Russell by Gage Skidmore 2.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kurt_Russell_by_Gage_Skidmore_2.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "input_sha256": {
+      "kurt-russell-photo.png": "6c63b848add40c95e52c001fb811a0c66676a01912d7ee2e7de4c3b9126d8d5c",
+      "kurt-russell-cutout.png": "ab0aceb59bccc80cc2c494498d6aa3d288437431e4c818c75d13b27c8b0ec5a9",
+      "kurt-russell-silhouette.png": "a00fe63a0607dc64a5c445ff4b348e05ee36fbfcdf3b02c9db02322dfad76ef2"
+    }
+  },
+  "Benedict Cumberbatch": {
+    "credit_name": "Harald Krichel",
+    "source_title": "Benedict Cumberbatch-67555.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Benedict_Cumberbatch-67555.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "input_sha256": {
+      "benedict-cumberbatch-photo.png": "80343b054b02e8c27f5d05639e9b63117c716de764bbb89213245728c6cd6763",
+      "benedict-cumberbatch-cutout.png": "afa2df035805ddd15d5afd6feabc1d2be02b41addcf581b067571ffa2549fa85",
+      "benedict-cumberbatch-silhouette.png": "f1702827bfda8008de6fd5822e5e1777e5b1fcd9c478b15a0057096570400e5b"
+    }
+  },
+  "Anna Kendrick": {
+    "credit_name": "David Shankbone",
+    "source_title": "Anna Kendrick 2011 Shankbone.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anna_Kendrick_2011_Shankbone.JPG",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "input_sha256": {
+      "anna-kendrick-photo.png": "472fd7c91dfc90343d22758f5ffef9112591816e2e07e0595d6f6cd3678c7c53",
+      "anna-kendrick-cutout.png": "9a13c9f0dbdfc0968cc609fa9bc3ab9e5c83bd53232e048efc56cf480f63e5ec",
+      "anna-kendrick-silhouette.png": "43ae244036bac4daaee324865942bc664a1aaf31eef8166c3cf60ff4b942f7bd"
+    }
+  },
+  "Hugh Jackman": {
+    "credit_name": "Bryan Berlin",
+    "source_title": "Hugh Jackman Is This Thing On-67.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-67.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "input_sha256": {
+      "hugh-jackman-photo.png": "f5c1c489e4e455e60b5a81d6dcb1b7a3e63e3f4e5c80243debfee6e6c6aa6d6b",
+      "hugh-jackman-cutout.png": "2c738e1a78d8faef8431f611a450632809588df93083cc78c77c3b7544684be0",
+      "hugh-jackman-silhouette.png": "b57f75dd7c7d833aaa9602b0cd14fffc34a044121ac557056af482094e62d186"
+    }
+  },
+  "J.K. Simmons": {
+    "credit_name": "Jay Dixit",
+    "source_title": "JK Simmons at the 2024 Toronto International Film Festival.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:JK_Simmons_at_the_2024_Toronto_International_Film_Festival.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "input_sha256": {
+      "j-k-simmons-photo.png": "abe20a4d5aefbcd3e5bd1c667cc4965e37bc34b513fa18670ccdccbde0e8d61d",
+      "j-k-simmons-cutout.png": "a2961fba4dc39493a968952b6a5ec07055ce2a9b28ac47188ec73726a586538c",
+      "j-k-simmons-silhouette.png": "b22e1f21eff2d7347502c20eb1ab731b1e39e18f283959a32a4234428a1872a0"
+    }
+  },
+  "Arnold Schwarzenegger": {
+    "credit_name": "State of California",
+    "source_title": "A. Schwarzenegger.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A._Schwarzenegger.jpg",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-CAGov",
+    "input_sha256": {
+      "arnold-schwarzenegger-photo.png": "0eeb0792810da0b30678b772d5f984fd22cf7091d31de7e925b8e9dd2e6ebbaa",
+      "arnold-schwarzenegger-cutout.png": "ec473c3d2e6070fb3ff503fddf285c8359ad31863dc585f84a0ccb72ed63e105",
+      "arnold-schwarzenegger-silhouette.png": "7d7b536d4c54d78e4d15a54a8be3715f0bcc914cd524db1311f7cbf94ac55dc1"
+    }
+  },
+  "Michael Caine": {
+    "credit_name": "Manfred Werner / Tsui",
+    "source_title": "Michael Caine - Viennale 2012 a.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Caine_-_Viennale_2012_a.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "input_sha256": {
+      "michael-caine-photo.png": "f9102ab9b10e4bab2bd330fefa8c77d02e63f866a8547ca8cdf3448415722d41",
+      "michael-caine-cutout.png": "0d598b8eaab8fc2ea3ea191cc3743ced44c6368dc6ad42c964b67f07335b04e9",
+      "michael-caine-silhouette.png": "6d5ecb6554d3e3a00e4beae2a839484260c24700601fe40123153c0ab9a54986"
+    }
   }
 }

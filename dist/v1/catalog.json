@@ -6,112 +6,140 @@
   },
   "packs": [
     {
-      "id": "back-to-the-future-night",
-      "title": "Back to the Future night",
-      "description": "A family movie quiz to play before Back to the Future. Guess the films, fill in the lines and name the mystery stars.",
-      "url": "packs/back-to-the-future-night.json",
-      "questionCount": 60,
+      "id": "all-movie-trivia",
+      "title": "All movie trivia",
+      "description": "Every family movie question in one big mix: general classics, Halloween favourites, and holiday hits.",
+      "url": "packs/all-movie-trivia.json",
+      "questionCount": 180,
       "language": "en",
       "audience": "Ages 6 to 12",
-      "cover": "media/back-to-the-future-night-cover-70ef61d752fe5aeb.webp"
+      "cover": "media/all-movie-trivia-cover-4ceb37bee46fd63e.webp"
     },
     {
       "id": "halloween-night",
       "title": "Halloween movie night",
-      "description": "Match the monsters, untangle movie titles and name the stars in a family Halloween quiz.",
+      "description": "Match the monsters, untangle movie titles, and name the stars in a family Halloween quiz.",
       "url": "packs/halloween-night.json",
       "questionCount": 60,
       "language": "en",
       "audience": "Ages 6 to 12",
-      "cover": "media/halloween-night-cover-88ffa4ee8d23dea0.webp"
+      "cover": "media/halloween-night-cover-aff8c49f63ab7906.webp",
+      "theme": "halloween"
     },
     {
-      "id": "sample-movie-night",
-      "title": "Sample: movie night",
-      "description": "One question of every kind about well-known family films, to try the app with.",
-      "url": "packs/sample-movie-night.json",
-      "questionCount": 11,
+      "id": "christmas-night",
+      "title": "Christmas movie night",
+      "description": "Festive family movie trivia with winter classics, holiday quotes, and mystery stars.",
+      "url": "packs/christmas-night.json",
+      "questionCount": 60,
       "language": "en",
-      "audience": "Ages 6 and up",
-      "cover": "media/movie-night-cover-5fa936340a19eb28.png",
-      "updated": "2026-10-17"
-    },
-    {
-      "id": "sample-space-explorers",
-      "title": "Sample: space explorers",
-      "description": "Meet Orbit the projector, guess the space pioneers and play two movie rounds.",
-      "url": "packs/sample-space-explorers.json",
-      "questionCount": 7,
-      "language": "en",
-      "audience": "Ages 8 and up",
-      "cover": "media/space-cover-e18a4da817ce5a7f.png",
-      "theme": "sample-space",
-      "audio": "sample-chime",
-      "updated": "2026-11-29"
+      "audience": "Ages 6 to 12",
+      "cover": "media/christmas-night-cover-19698c5df6c5b784.webp",
+      "theme": "christmas",
+      "audio": "sugar-plum-fairy"
     }
   ],
   "themes": [
     {
-      "id": "sample-space",
-      "name": "Sample space",
+      "id": "halloween",
+      "name": "Halloween Night",
       "colors": {
-        "background": "#0B1026",
-        "backgroundGradientEnd": "#1B1F4A",
-        "surface": "#1C2350",
-        "surfaceStroke": "#2E3A78",
-        "onBackground": "#F5F3FF",
-        "onSurface": "#F5F3FF",
-        "muted": "#A9B1D6",
-        "accent": "#FFB547",
-        "onAccent": "#0B1026",
-        "correct": "#5EE6A8",
-        "onCorrect": "#0B1026",
-        "incorrect": "#FF6B81",
-        "onIncorrect": "#0B1026",
+        "background": "#1D1529",
+        "backgroundGradientEnd": "#2B203D",
+        "surface": "#261C36",
+        "surfaceStroke": "#42325C",
+        "onBackground": "#F2EEF7",
+        "onSurface": "#F2EEF7",
+        "muted": "#B5A6C9",
+        "accent": "#DE9666",
+        "onAccent": "#1D1529",
+        "correct": "#82BA9B",
+        "onCorrect": "#1D1529",
+        "incorrect": "#D4747D",
+        "onIncorrect": "#1D1529",
         "options": [
-          "#FF8C61",
-          "#6C8CFF",
-          "#4FD1C5",
-          "#FFD166"
+          "#DE9666",
+          "#A785C9",
+          "#82BA9B",
+          "#DFC278"
         ],
-        "timerQuestion": "#FFD166",
-        "timerAnswer": "#5EE6A8",
-        "timerTrack": "#1C2350",
-        "silhouette": "#0B1026",
-        "silhouetteBackdrop": "#FFD166",
+        "timerQuestion": "#DE9666",
+        "timerAnswer": "#82BA9B",
+        "timerTrack": "#322547",
+        "silhouette": "#1D1529",
+        "silhouetteBackdrop": "#DE9666",
         "rounds": {
-          "standard": "#6C8CFF",
-          "odd_one_out": "#C792EA",
-          "where_in_the_world": "#4FD1C5",
-          "who_said_it": "#89A4FF",
-          "true_false": "#FF8C61",
-          "finish_the_line": "#E0E4FF",
-          "mixed_up_title": "#7F6CFF",
-          "emoji": "#FFD166",
-          "mystery_star": "#FF6B81"
+          "standard": "#DE9666",
+          "odd_one_out": "#B48FD4",
+          "where_in_the_world": "#82BA9B",
+          "who_said_it": "#7FAEC9",
+          "true_false": "#D6818F",
+          "finish_the_line": "#DDD1EB",
+          "mixed_up_title": "#A3BA78",
+          "emoji": "#DFC278",
+          "mystery_star": "#D4747D"
         }
       },
-      "glowAlpha": 0.3,
-      "fonts": {
-        "display": "media/fonts-space-display-81bee912c20f7ebd.ttf"
-      },
-      "backgrounds": {
-        "default": "media/sample-space-starfield-6af66a6717029a57.png"
-      },
+      "glowAlpha": 0.18,
       "decorations": [
-        "media/sample-space-star-97cef9d79983f88b.png"
+        "media/twemoji-1f383-bbd335aa90d91e60.png"
+      ]
+    },
+    {
+      "id": "christmas",
+      "name": "Christmas Night",
+      "colors": {
+        "background": "#0E1F1B",
+        "backgroundGradientEnd": "#17312B",
+        "surface": "#152B26",
+        "surfaceStroke": "#2A4E46",
+        "onBackground": "#F1F6F3",
+        "onSurface": "#F1F6F3",
+        "muted": "#A7C2BA",
+        "accent": "#E4B865",
+        "onAccent": "#0E1F1B",
+        "correct": "#7CD4A0",
+        "onCorrect": "#0E1F1B",
+        "incorrect": "#DF6E75",
+        "onIncorrect": "#0E1F1B",
+        "options": [
+          "#DF6E75",
+          "#6FAFE0",
+          "#7CD4A0",
+          "#E4B865"
+        ],
+        "timerQuestion": "#E4B865",
+        "timerAnswer": "#7CD4A0",
+        "timerTrack": "#24443C",
+        "silhouette": "#0E1F1B",
+        "silhouetteBackdrop": "#E4B865",
+        "rounds": {
+          "standard": "#E4B865",
+          "odd_one_out": "#6FAFE0",
+          "where_in_the_world": "#7CD4A0",
+          "who_said_it": "#92C5EB",
+          "true_false": "#DF6E75",
+          "finish_the_line": "#DDECE7",
+          "mixed_up_title": "#A8CF8E",
+          "emoji": "#E4B865",
+          "mystery_star": "#DF6E75"
+        }
+      },
+      "glowAlpha": 0.18,
+      "decorations": [
+        "media/twemoji-2744-87171db919318c91.png"
       ]
     }
   ],
   "audio": [
     {
-      "id": "sample-chime",
-      "title": "Sample chime",
-      "artist": "The Trivia sample",
-      "url": "media/audio-sample-chime-9ebe923d87bbb5d7.ogg",
-      "license": "CC0 1.0",
-      "attribution": "Sample chime, synthesised for the Trivia sample server. Public domain (CC0 1.0).",
-      "gainDb": -3
+      "id": "sugar-plum-fairy",
+      "title": "Dance of the Sugar Plum Fairy",
+      "artist": "Kevin MacLeod",
+      "url": "media/sugar-plum-fairy-loop-5c0a6cd96c6192c4.ogg",
+      "license": "CC BY 4.0",
+      "attribution": "\"Dance of the Sugar Plum Fairy\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License.",
+      "gainDb": -3.0
     }
   ]
 }

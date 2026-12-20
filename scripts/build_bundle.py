@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
-"""Build the static movie-night catalogue from the deck materials and Android sample."""
+"""Build the static movie-night catalogue from the deck materials."""
 
 import argparse
 import hashlib
 import json
 import re
-import shutil
 import tempfile
 from io import BytesIO
 from pathlib import Path
@@ -17,18 +16,55 @@ from build_pages import write_pages
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ".trivia-bundle.json"
-PACKS = (
-    ("back-to-the-future-night", "Back to the Future night", "questions60", "stars",
-     "A family movie quiz to play before Back to the Future. Guess the films, fill in the lines and name the mystery stars."),
-    ("halloween-night", "Halloween movie night", "halloween60", "stars_halloween",
-     "Match the monsters, untangle movie titles and name the stars in a family Halloween quiz."),
+
+# Source decks: (source_name, asset_folder, id_prefix, section_title)
+SOURCE_DECKS = (
+    ("questions60", "stars", "g", "Family movie classics"),
+    ("halloween60", "stars_halloween", "h", "Halloween movie night"),
+    ("christmas60", "stars_christmas", "c", "Christmas movie night"),
 )
+
+# Hosted packs in catalog order.
+THEMED_PACKS = (
+    {
+        "id": "halloween-night",
+        "title": "Halloween movie night",
+        "source": "halloween60",
+        "assets": "stars_halloween",
+        "description": "Match the monsters, untangle movie titles, and name the stars in a family Halloween quiz.",
+        "cover_emoji": "1f383",
+        "cover_colors": ("#1D1529", "#5E3C4E"),
+        "theme": "halloween",
+    },
+    {
+        "id": "christmas-night",
+        "title": "Christmas movie night",
+        "source": "christmas60",
+        "assets": "stars_christmas",
+        "description": "Festive family movie trivia with winter classics, holiday quotes, and mystery stars.",
+        "cover_emoji": "1f384",
+        "cover_colors": ("#0E1F1B", "#275145"),
+        "theme": "christmas",
+        "audio": "sugar-plum-fairy",
+    },
+)
+
+FULL_PACK = {
+    "id": "all-movie-trivia",
+    "title": "All movie trivia",
+    "description": "Every family movie question in one big mix: general classics, Halloween favourites, and holiday hits.",
+    "cover_emoji": "1f3ab",
+    "cover_colors": ("#0B1228", "#203659"),
+    "offsets": (0, 2, 4),
+}
+
 ROUNDS = {"standard": "standard", "odd": "odd_one_out", "where": "where_in_the_world", "who": "who_said_it"}
 TWEMOJI = "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
-SAMPLE = "Trivia sample artwork, CC0 1.0."
-NASA = {"star-armstrong": ("Neil Armstrong", "Neil_Armstrong_pose.jpg", "NASA", "Cut-out and silhouette"),
-        "star-jemison": ("Mae Jemison", "Mae_Carol_Jemison.jpg", "NASA", "Cut-out"),
-        "star-ride": ("Sally Ride", "Sally_Ride_(1984).jpg", "NASA, retouched by Coffeeandcrumbs", "Cropped photograph")}
+HOLIDAY_AUDIO_ATTRIBUTION = (
+    '"Dance of the Sugar Plum Fairy" Kevin MacLeod (incompetech.com). '
+    "Licensed under Creative Commons: By Attribution 4.0 License."
+)
+
 STAR_REVEALS = {
     "Dwayne Johnson": ("Moana", "He voices Maui in Moana and Moana 2."),
     "Tom Hanks": ("Toy Story", "He voices Woody in the Toy Story movies."),
@@ -50,6 +86,16 @@ STAR_REVEALS = {
     "Anne Hathaway": ("The Witches", "She plays Princess Mia and the Grand High Witch, and voices Jewel in Rio."),
     "Michael Keaton": ("Beetlejuice", "He plays Batman and Beetlejuice, and voices Ken in Toy Story 3."),
     "Bette Midler": ("Hocus Pocus", "She plays Winifred Sanderson in Hocus Pocus."),
+    "Will Ferrell": ("Elf", "He plays Buddy the Elf in Elf."),
+    "Tim Allen": ("The Santa Clause", "He plays Scott Calvin in The Santa Clause and voices Buzz Lightyear."),
+    "Zooey Deschanel": ("Elf", "She plays Jovie in Elf and voices Bridget in Trolls."),
+    "Kurt Russell": ("The Christmas Chronicles", "He plays Santa Claus in The Christmas Chronicles."),
+    "Benedict Cumberbatch": ("The Grinch", "He voices the Grinch in Illumination's 2018 film."),
+    "Hugh Jackman": ("Rise of the Guardians", "He plays Wolverine and voices the Easter Bunny in Rise of the Guardians."),
+    "Arnold Schwarzenegger": ("Jingle All the Way", "He plays Howard Langston hunting for a Turbo-Man doll."),
+    "Michael Caine": ("The Muppet Christmas Carol", "He plays Ebenezer Scrooge alongside the Muppets."),
+    "J.K. Simmons": ("Klaus", "He voices Klaus the woodsman in Klaus."),
+    "Anna Kendrick": ("Noelle", "She plays Noelle Kringle and voices Queen Poppy in Trolls."),
 }
 
 
@@ -87,6 +133,7 @@ class Media:
         self.directory.mkdir(parents=True)
         self.builder = builder
         self.emoji_urls = {}
+        self.portrait_cache = {}
         self.emoji_files = {f.stem: f for f in (builder / "assets/emoji").glob("*.png")}
         self.emoji_files.update({f.stem: f for f in (ROOT / "assets/emoji").glob("*.png")})
 
@@ -94,8 +141,14 @@ class Media:
         p = Path(name)
         digest = hashlib.sha256(data).hexdigest()[:16]
         target = self.directory / f"{p.stem}-{digest}{p.suffix.lower()}"
-        target.write_bytes(data)
+        if not target.exists():
+            target.write_bytes(data)
         return "media/" + target.name
+
+    def emoji_asset(self, code):
+        if code not in self.emoji_urls:
+            self.emoji_urls[code] = self.store("twemoji-" + code + ".png", self.emoji_files[code].read_bytes())
+        return self.emoji_urls[code]
 
     def emoji(self, line):
         # The PNG names are Unicode code points. Longest first keeps joined glyphs together.
@@ -111,10 +164,7 @@ class Media:
             remaining = remaining[len(glyph):]
         if not 1 <= len(codes) <= 8:
             raise ValueError(f"Emoji clue has {len(codes)} glyphs")
-        for code in codes:
-            if code not in self.emoji_urls:
-                self.emoji_urls[code] = self.store("twemoji-" + code + ".png", self.emoji_files[code].read_bytes())
-        return ["../" + self.emoji_urls[code] for code in codes]
+        return ["../" + self.emoji_asset(code) for code in codes]
 
     def cover(self, pack, code, base, light):
         size = (960, 540)
@@ -127,6 +177,9 @@ class Media:
         return self.store(pack + "-cover.webp", webp(canvas.convert("RGB")))
 
     def portrait(self, folder, credit):
+        cache_key = (folder, credit["name"])
+        if cache_key in self.portrait_cache:
+            return dict(self.portrait_cache[cache_key])
         result = {}
         pair_size = None
         for role in ("silhouette", "cutout", "original"):
@@ -151,7 +204,8 @@ class Media:
                 im.thumbnail((1120, 1120), Image.Resampling.LANCZOS)
                 result[role] = "../" + self.store(source.stem + ".webp", webp(im, lossless=role == "silhouette"))
         result["credit"] = credit["creditLine"]
-        return result
+        self.portrait_cache[cache_key] = result
+        return dict(result)
 
 
 def photo_lines(c):
@@ -160,9 +214,9 @@ def photo_lines(c):
             "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."]
 
 
-def make_question(src, media, folder, stars):
+def make_question(src, media, folder, stars, id_prefix="q"):
     number = src["n"]
-    q = {"id": f"q{number:02d}"}
+    q = {"id": f"{id_prefix}{number:02d}"}
     kind = src["type"]
     if kind == "mc":
         prompt = text(src["question"])
@@ -200,59 +254,6 @@ def make_question(src, media, folder, stars):
     return q
 
 
-def sample_packs(media, android, dist):
-    source = android / "api/sample/v1"
-    catalog = document(source / "catalog.json")
-    paths = {}
-
-    def rewrite(value, in_pack=False):
-        if isinstance(value, dict):
-            return {k: rewrite(v, in_pack) for k, v in value.items()}
-        if isinstance(value, list):
-            return [rewrite(item, in_pack) for item in value]
-        prefix = "../media/" if in_pack else "media/"
-        if not isinstance(value, str) or not value.startswith(prefix):
-            return value
-        rel = value.removeprefix("../")
-        if rel not in paths:
-            f = source / rel
-            # Use one web image format for photographs throughout the catalogue.
-            if f.suffix == ".jpg":
-                with Image.open(f) as im:
-                    paths[rel] = media.store(f.stem + ".webp", webp(im.convert("RGB")))
-            else:
-                paths[rel] = media.store(f.parent.name + "-" + f.name, f.read_bytes())
-        return ("../" if in_pack else "") + paths[rel]
-
-    for entry in catalog["packs"]:
-        pack = document(source / entry["url"])
-        questions = []
-        for q in pack["questions"]:
-            if entry["id"] == "sample-movie-night":
-                if q["id"] == "castle-picture":
-                    continue
-                if q["id"] == "dwarfs-odd-one-out":
-                    del q["image"]
-            if q["id"] in NASA:
-                name, source_name, photographer, modification = NASA[q["id"]]
-                q["portrait"]["credit"] = f"Photo: {photographer}, public domain, via Wikimedia Commons"
-                q["credits"] = [f"{name} photograph. {photographer}. Public domain in the United States.",
-                                "Source: https://commons.wikimedia.org/wiki/File:" + source_name,
-                                modification + ". Repackaged for the Trivia sample."]
-            elif q.get("images"):
-                q["credits"] = [TWEMOJI]
-            elif q.get("image") or q.get("portrait"):
-                q["credits"] = [SAMPLE]
-            q.setdefault("credits", []).insert(0, "Trivia sample question text, CC0 1.0.")
-            questions.append(q)
-        entry["questionCount"] = len(questions)
-        pack["questions"] = questions
-        write_json(dist / "v1" / entry["url"], rewrite(pack, True))
-    (dist / "licenses").mkdir(exist_ok=True)
-    shutil.copyfile(source / "media/fonts/OFL.txt", dist / "licenses/RobotoMono-OFL.txt")
-    return rewrite(catalog)
-
-
 def read_stars(folder):
     credits = document(folder / "credits.json")
     verified = document(ROOT / "assets/portrait-attribution.json")
@@ -264,97 +265,299 @@ def read_stars(folder):
                  license=rights["license"], license_url=rights["license_url"], input_sha256=rights["input_sha256"])
         if c["license"] == "CC0":
             c["license"] = "CC0 1.0"
-        if not re.fullmatch(r"CC (BY|BY-SA) (1|2|2\.5|3|4)(\.0)?|CC0 1\.0", c["license"]):
+        if not re.fullmatch(r"CC (BY|BY-SA) (1|2|2\.5|3|4)(\.0)?|CC0 1\.0|Public domain", c["license"]):
             raise ValueError(f"Unrecognised portrait licence for {c['name']}: {c['license']}")
         c["creditLine"] = f"Photo: {c['author']}, {c['license']}, via Wikimedia Commons"
         result[c["name"]] = c
     return result
 
 
-def build_deck(spec, builder, media, dist):
-    pack_id, title, source, assets, description = spec
-    folder = builder / "assets" / assets
-    spec_dir = builder / "specs" if (builder / "specs").is_dir() else builder / "spec"
-    deck = document(spec_dir / (source + ".json"))
-    stars = read_stars(folder)
-    questions = [make_question(q, media, folder, stars) for q in deck["questions"]]
-    if len({q["id"] for q in questions}) != len(questions) or len(questions) != deck["meta"]["count"]:
-        raise ValueError(f"Question count or duplicate ID in {source}")
-    credits = [TWEMOJI, "Cover: Twemoji on a coloured background, CC BY 4.0.",
-               "Portraits have been resized, cropped, cut out and converted to WebP. Each derivative keeps its source licence."]
-    for q in questions:
-        if q["type"] == "mystery_star":
-            c = stars[q["name"]]
+def pack_credits(questions, stars_by_name):
+    credits = [
+        TWEMOJI,
+        "Cover: Twemoji on a coloured background, CC BY 4.0.",
+        "Portraits have been resized, cropped, cut out and converted to WebP. Each derivative keeps its source licence.",
+    ]
+    star_questions = [q for q in questions if q["type"] == "mystery_star"]
+    if len(credits) + len(star_questions) * 3 <= 50:
+        for q in star_questions:
+            c = stars_by_name[q["name"]]
             credits.extend([q["name"] + ". " + c["creditLine"], c["source_url"], c["license_url"]])
-    pack = {"schemaVersion": 1, "id": pack_id, "title": title, "credits": credits, "questions": questions}
+    else:
+        credits.append("Full source and licence URLs for all portraits: https://trivia.tinkernorth.com/CREDITS.md")
+        for q in star_questions:
+            c = stars_by_name[q["name"]]
+            credits.append(q["name"] + ". " + c["creditLine"])
+    return credits
+
+
+def load_source_deck(source_name, asset_folder, builder, media, id_prefix="q"):
+    folder = builder / "assets" / asset_folder
+    spec_dir = builder / "specs" if (builder / "specs").is_dir() else builder / "spec"
+    deck = document(spec_dir / (source_name + ".json"))
+    stars = read_stars(folder)
+    questions = [make_question(q, media, folder, stars, id_prefix=id_prefix) for q in deck["questions"]]
+    if len({q["id"] for q in questions}) != len(questions) or len(questions) != deck["meta"]["count"]:
+        raise ValueError(f"Question count or duplicate ID in {source_name}")
+    return questions, stars
+
+
+def write_pack(pack_id, title, description, questions, stars_by_name, cover, dist, *, theme=None, audio=None):
+    pack = {
+        "schemaVersion": 1,
+        "id": pack_id,
+        "title": title,
+        "credits": pack_credits(questions, stars_by_name),
+        "questions": questions,
+    }
     url = "packs/" + pack_id + ".json"
     write_json(dist / "v1" / url, pack)
-    if assets == "stars":
-        cover = media.cover(pack_id, "1f3ce", "#27374d", "#587487")
-    else:
-        cover = media.cover(pack_id, "1f383", "#302633", "#705043")
-    entry = {"id": pack_id, "title": title, "description": description, "url": url,
-             "questionCount": len(questions), "language": "en", "audience": "Ages 6 to 12", "cover": cover}
-    return entry, stars, questions
+    entry = {
+        "id": pack_id,
+        "title": title,
+        "description": description,
+        "url": url,
+        "questionCount": len(questions),
+        "language": "en",
+        "audience": "Ages 6 to 12",
+        "cover": cover,
+    }
+    if theme:
+        entry["theme"] = theme
+    if audio:
+        entry["audio"] = audio
+    return entry
 
 
-def make_credits(decks, media):
-    lines = ["# Content credits", "",
-             "The two movie-night decks are adapted from their original family trivia slides. "
-             "Question text, film titles and quotations identify the films and performers discussed.", "",
-             "## Mystery star photographs", "",
-             "Each source link identifies the photographer, source file and applicable licence. "
-             "The hosted original is resized and encoded as WebP. The cut-out and silhouette are cropped "
-             "derivatives with the background removed. Each derivative is offered under the same licence "
-             "as the photograph. Copyright licences cover the images. The people depicted may have "
-             "separate personality or publicity rights.", ""]
-    for entry, stars, questions in decks:
-        lines.extend(["### " + entry["title"], ""])
+def build_themes(media):
+    pumpkin_dec = media.emoji_asset("1f383")
+    snowflake_dec = media.emoji_asset("2744")
+    return [
+        {
+            "id": "halloween",
+            "name": "Halloween Night",
+            "colors": {
+                "background": "#1D1529",
+                "backgroundGradientEnd": "#2B203D",
+                "surface": "#261C36",
+                "surfaceStroke": "#42325C",
+                "onBackground": "#F2EEF7",
+                "onSurface": "#F2EEF7",
+                "muted": "#B5A6C9",
+                "accent": "#DE9666",
+                "onAccent": "#1D1529",
+                "correct": "#82BA9B",
+                "onCorrect": "#1D1529",
+                "incorrect": "#D4747D",
+                "onIncorrect": "#1D1529",
+                "options": ["#DE9666", "#A785C9", "#82BA9B", "#DFC278"],
+                "timerQuestion": "#DE9666",
+                "timerAnswer": "#82BA9B",
+                "timerTrack": "#322547",
+                "silhouette": "#1D1529",
+                "silhouetteBackdrop": "#DE9666",
+                "rounds": {
+                    "standard": "#DE9666",
+                    "odd_one_out": "#B48FD4",
+                    "where_in_the_world": "#82BA9B",
+                    "who_said_it": "#7FAEC9",
+                    "true_false": "#D6818F",
+                    "finish_the_line": "#DDD1EB",
+                    "mixed_up_title": "#A3BA78",
+                    "emoji": "#DFC278",
+                    "mystery_star": "#D4747D",
+                },
+            },
+            "glowAlpha": 0.18,
+            "decorations": [pumpkin_dec],
+        },
+        {
+            "id": "christmas",
+            "name": "Christmas Night",
+            "colors": {
+                "background": "#0E1F1B",
+                "backgroundGradientEnd": "#17312B",
+                "surface": "#152B26",
+                "surfaceStroke": "#2A4E46",
+                "onBackground": "#F1F6F3",
+                "onSurface": "#F1F6F3",
+                "muted": "#A7C2BA",
+                "accent": "#E4B865",
+                "onAccent": "#0E1F1B",
+                "correct": "#7CD4A0",
+                "onCorrect": "#0E1F1B",
+                "incorrect": "#DF6E75",
+                "onIncorrect": "#0E1F1B",
+                "options": ["#DF6E75", "#6FAFE0", "#7CD4A0", "#E4B865"],
+                "timerQuestion": "#E4B865",
+                "timerAnswer": "#7CD4A0",
+                "timerTrack": "#24443C",
+                "silhouette": "#0E1F1B",
+                "silhouetteBackdrop": "#E4B865",
+                "rounds": {
+                    "standard": "#E4B865",
+                    "odd_one_out": "#6FAFE0",
+                    "where_in_the_world": "#7CD4A0",
+                    "who_said_it": "#92C5EB",
+                    "true_false": "#DF6E75",
+                    "finish_the_line": "#DDECE7",
+                    "mixed_up_title": "#A8CF8E",
+                    "emoji": "#E4B865",
+                    "mystery_star": "#DF6E75",
+                },
+            },
+            "glowAlpha": 0.18,
+            "decorations": [snowflake_dec],
+        },
+    ]
+
+
+def build_audio(media):
+    holiday_track = ROOT / "assets/audio/sugar-plum-fairy-loop.ogg"
+    url = media.store(holiday_track.name, holiday_track.read_bytes())
+    return [
+        {
+            "id": "sugar-plum-fairy",
+            "title": "Dance of the Sugar Plum Fairy",
+            "artist": "Kevin MacLeod",
+            "url": url,
+            "license": "CC BY 4.0",
+            "attribution": HOLIDAY_AUDIO_ATTRIBUTION,
+            "gainDb": -3.0,
+        },
+    ]
+
+
+def make_credits(source_sections, media):
+    lines = [
+        "# Content credits",
+        "",
+        "The movie-night packs are adapted from family movie-night trivia decks. "
+        "Question text, film titles and quotations identify the films and performers discussed.",
+        "",
+        "## Mystery star photographs",
+        "",
+        "Each source link identifies the photographer, source file and applicable licence. "
+        "The hosted original is resized and encoded as WebP. The cut-out and silhouette are cropped "
+        "derivatives with the background removed. Each derivative is offered under the same licence "
+        "as the photograph. Copyright licences cover the images. The people depicted may have "
+        "separate personality or publicity rights.",
+        "",
+    ]
+    for section_title, stars, questions in source_sections:
+        lines.extend(["### " + section_title, ""])
         for q in questions:
             if q["type"] != "mystery_star":
                 continue
             c = stars[q["name"]]
-            lines += [f"- **{q['name']}** ({q['id']}). {c['author']}. [{c['source_file']}](<{c['source_url']}>). "
-                      f"[{c['license']}](<{c['license_url']}>)."]
+            lines += [
+                f"- **{q['name']}** ({q['id']}). {c['author']}. [{c['source_file']}](<{c['source_url']}>). "
+                f"[{c['license']}](<{c['license_url']}>).",
+            ]
         lines.append("")
-    lines += ["## Emoji and covers", "",
-              "Twemoji artwork by Twitter, Inc. and other contributors is used under "
-              "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The artwork was rendered as PNGs. "
-              "The racing car and jack-o’-lantern also appear over coloured backgrounds on the two main pack "
-              "covers. Those covers are offered under CC BY 4.0.", "",
-              "The following source files supply the image clues, including repeated glyphs in the same row. "
-              "[Twemoji artwork and notices](https://github.com/jdecked/twemoji/tree/v15.1.0).", ""]
-    for code in sorted(media.emoji_urls.keys() | {"1f3ce", "26a1", "1f383"}):
+    lines += [
+        "## Emoji, covers and theme decorations",
+        "",
+        "Twemoji artwork by Twitter, Inc. and other contributors is used under "
+        "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The artwork was rendered as PNGs. "
+        "The movie ticket, jack-o’-lantern, Christmas tree and snowflake also appear on pack covers and "
+        "slide theme decorations under CC BY 4.0.",
+        "",
+        "The following source files supply the image clues, covers and decorations, including repeated glyphs. "
+        "[Twemoji artwork and notices](https://github.com/jdecked/twemoji/tree/v15.1.0).",
+        "",
+    ]
+    cover_codes = {FULL_PACK["cover_emoji"], *(p["cover_emoji"] for p in THEMED_PACKS)}
+    for code in sorted(media.emoji_urls.keys() | cover_codes):
         glyph = "".join(chr(int(cp, 16)) for cp in code.split("-"))
         lines.append(f"- {glyph} [{code}](https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/{code}.svg)")
-    lines += ["", "## Sample packs", "",
-              "The two sample packs, their covers, pictograms, Orbit illustration, space decorations, starfield "
-              "and sample chime were created for the Android sample and are offered under "
-              "[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). "
-              "[Original art and media credits](https://github.com/TinkerNorth/trivia-android/blob/main/api/README.md#sample-media).", ""]
-    for name, source, photographer, modification in NASA.values():
-        lines.append(f"- {name}. {photographer}. Public domain in the United States. {modification}. "
-                     f"[Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:{source}>).")
-    lines += ["", "The Cars emoji clue uses Twemoji under the licence above.", "",
-              "## Music, fonts and colours", "",
-              "The default track is built into the Android app. “Sneaky Snitch” by Kevin MacLeod "
-              "([incompetech.com](https://incompetech.com/music/royalty-free/)) is licensed under "
-              "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The bundled track is trimmed, normalised and looped.", "",
-              "The sample space display font is Roboto Mono Bold, a Latin subset by The Roboto Mono Project Authors "
-              "(SIL Open Font License 1.1). The website uses Inter Regular and Bold by The Inter Project Authors "
-              "(SIL Open Font License 1.1) and the Nord palette by Sven Greb (MIT). "
-              "The served site includes the original notices in its licenses directory.", ""]
+    lines += [
+        "",
+        "## Music, fonts and colours",
+        "",
+        "The default track is built into the Android app. “Sneaky Snitch” by Kevin MacLeod "
+        "([incompetech.com](https://incompetech.com/music/royalty-free/)) is licensed under "
+        "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The bundled track is trimmed, normalised and looped.",
+        "",
+        "Christmas movie night plays “Dance of the Sugar Plum Fairy” by Kevin MacLeod "
+        "([incompetech.com](https://incompetech.com/music/royalty-free/)), licensed under "
+        "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), trimmed, loudness-normalised and encoded to Ogg Vorbis.",
+        "",
+        "The website uses Inter Regular and Bold by The Inter Project Authors "
+        "(SIL Open Font License 1.1) and the Nord palette by Sven Greb (MIT). "
+        "The served site includes the original notices in its licenses directory.",
+        "",
+    ]
     return "\n".join(lines)
+
+
+def interleave_full_pack(source_lists, offsets):
+    lengths = {len(items) for items in source_lists}
+    if len(lengths) != 1:
+        raise ValueError("All source decks for the full pack must have equal length")
+    size = next(iter(lengths))
+    combined = []
+    for index in range(size):
+        for items, offset in zip(source_lists, offsets):
+            combined.append(items[(index + offset) % size])
+    return combined
 
 
 def build(android, builder, dist):
     media = Media(dist, builder)
-    catalog = sample_packs(media, android, dist)
-    decks = [build_deck(spec, builder, media, dist) for spec in PACKS]
-    catalog["packs"] = [entry for entry, _, _ in decks] + catalog["packs"]
+
+    # Load all three source decks for the combined full pack and credits.
+    full_source_lists = []
+    all_stars = {}
+    credit_sections = []
+    for source_name, asset_folder, prefix, section_title in SOURCE_DECKS:
+        qs, stars = load_source_deck(source_name, asset_folder, builder, media, id_prefix=prefix)
+        full_source_lists.append(qs)
+        all_stars.update(stars)
+        credit_sections.append((section_title, stars, qs))
+
+    full_questions = interleave_full_pack(full_source_lists, FULL_PACK["offsets"])
+    full_cover = media.cover(FULL_PACK["id"], FULL_PACK["cover_emoji"], *FULL_PACK["cover_colors"])
+    full_entry = write_pack(
+        FULL_PACK["id"],
+        FULL_PACK["title"],
+        FULL_PACK["description"],
+        full_questions,
+        all_stars,
+        full_cover,
+        dist,
+    )
+
+    pack_entries = [full_entry]
+    for spec in THEMED_PACKS:
+        qs, stars = load_source_deck(spec["source"], spec["assets"], builder, media, id_prefix="q")
+        cover = media.cover(spec["id"], spec["cover_emoji"], *spec["cover_colors"])
+        entry = write_pack(
+            spec["id"],
+            spec["title"],
+            spec["description"],
+            qs,
+            stars,
+            cover,
+            dist,
+            theme=spec.get("theme"),
+            audio=spec.get("audio"),
+        )
+        pack_entries.append(entry)
+
+    catalog = {
+        "schemaVersion": 1,
+        "defaults": {
+            "theme": "tinkernorth",
+            "audio": "sneaky-snitch",
+        },
+        "packs": pack_entries,
+        "themes": build_themes(media),
+        "audio": build_audio(media),
+    }
+
     write_json(dist / "v1/catalog.json", catalog)
-    credits = make_credits(decks, media)
-    (dist / "CREDITS.md").write_text(credits, encoding="utf-8")
+    (dist / "CREDITS.md").write_text(make_credits(credit_sections, media), encoding="utf-8")
     write_pages(android, dist)
     return catalog
 
@@ -418,13 +621,12 @@ def main():
                 if old.exists():
                     old.rename(out)
                 raise
-            if out.resolve() == ROOT / "dist":
-                shutil.copyfile(out / "CREDITS.md", ROOT / "CREDITS.md")
         finally:
             lock.rmdir()
-    for entry in catalog["packs"]:
-        print(f'{entry["title"]}: {entry["questionCount"]} questions')
-    print(f"Wrote {out}")
+    if out == ROOT / "dist":
+        (ROOT / "CREDITS.md").write_text((out / "CREDITS.md").read_text(encoding="utf-8"), encoding="utf-8")
+    total = sum(pack["questionCount"] for pack in catalog["packs"])
+    print(f"Wrote {len(catalog['packs'])} packs ({total} questions) to {out}")
 
 
 if __name__ == "__main__":

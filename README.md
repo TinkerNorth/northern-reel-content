@@ -1,21 +1,20 @@
 # Movie night trivia packs
 
 The Android TV app reads `v1/catalog.json` from this static site. The
-ready-to-serve copy is in [dist](dist/). Its four English packs contain
-138 questions.
+ready-to-serve copy is in [dist](dist/). It ships three English packs:
 
-| Pack | Questions |
-| --- | ---: |
-| Back to the Future night | 60 |
-| Halloween movie night | 60 |
-| Sample: movie night | 11 |
-| Sample: space explorers | 7 |
+| Pack | Questions | Theme & audio |
+| --- | ---: | --- |
+| All movie trivia | 180 | Default TinkerNorth theme & built-in music |
+| Halloween movie night | 60 | Halloween Night palette & decoration |
+| Christmas movie night | 60 | Christmas Night palette, decoration & holiday loop |
 
-Back to the Future night is the quiz for the hour before the feature. Its
-questions cover other family films. Each full-length pack includes all nine
-rounds, with 30 seconds for each question and each answer. The two decks
-were written for children ages 6 to 12. The sample packs demonstrate the
-other looks, audio and portrait options supported by the app.
+**All movie trivia** combines all 180 questions from the family classics,
+Halloween, and Christmas decks into one interleaved collection. **Halloween
+movie night** and **Christmas movie night** each contain the 60 questions
+themed for their holiday, paired with their own slide theme and (for
+Christmas) a dedicated background music track. Each 60-question deck covers
+all nine rounds for children ages 6 to 12.
 
 ## Build
 
