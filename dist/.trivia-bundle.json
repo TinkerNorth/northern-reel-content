@@ -1,12 +1,14 @@
 {
   "format": "tinkernorth-trivia-bundle-v1",
   "files": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CNAME": "f770087a728dda7d83c59b51962fc4be1191534bb5568427bcbd53f75014d32c",
     "CREDITS.md": "a63cba8090c40a74321bdf551abfcffeb724434f084fc1d7a16135e0e84b8513",
     "index.html": "9b054c25861b7dd6e86ba8fd873ce1960f1f5d05677cc58629380438c860334c",
     "licenses/Inter-OFL.txt": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
     "licenses/Nord-MIT.txt": "25ac8188d670bd2ad2ce2f4f55ab88573010ee9f7a4502543cb1eea1e2274f8a",
     "licenses/RobotoMono-OFL.txt": "50ab8dd54680d3473f649c9db86fece88434d097c7834475c1c72d2f8c429215",
-    "privacy/index.html": "540c774c2a266396cfe1fe0f9807e88310751e175a521635b9848892e21c2700",
+    "privacy/index.html": "1316dfe253b7581e35a6f78e6d251f7b975121662e8750559066486d015b035e",
     "v1/catalog.json": "5736dcd57354fd333159206ce2068f25c4b9c00e2f86a0cf95f961fa53e84921",
     "v1/media/adam-sandler-cutout-51fd1d200c687cb2.webp": "51fd1d200c687cb28cd1a1e5d562c9f722d2808cda3214e0dd826ae94c0b143e",
     "v1/media/adam-sandler-photo-c17441bcd98834a9.webp": "c17441bcd98834a9954fafea6cdf0f0aee601e04e0360226052c7c0f1c344e09",

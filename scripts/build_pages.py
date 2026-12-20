@@ -9,6 +9,7 @@ from urllib.parse import urljoin, urlsplit
 
 
 REPOSITORY = "https://github.com/TinkerNorth/trivia-android"
+CUSTOM_DOMAIN = "trivia.tinkernorth.com"
 INLINE = re.compile(r"\[([^\]]+)\]\(([^)]+)\)|`([^`]+)`|\*\*([^*]+)\*\*|\*([^*]+)\*")
 
 
@@ -158,3 +159,5 @@ def write_pages(android_root: Path, dist: Path) -> None:
 <li><a href="{REPOSITORY}">Android app on GitHub</a></li>
 </ul></nav>"""
     (dist / "index.html").write_text(page("Movie night trivia · TinkerNorth", home, font_urls, ""), encoding="utf-8")
+    (dist / ".nojekyll").write_text("", encoding="utf-8")
+    (dist / "CNAME").write_text(f"{CUSTOM_DOMAIN}\n", encoding="utf-8")

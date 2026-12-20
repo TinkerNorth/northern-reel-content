@@ -71,14 +71,12 @@ Release builds use HTTPS servers.
 
 ## Hosting
 
-[Hosting instructions](infra/README.md) cover the private S3 origin,
-CloudFront, certificate and DNS. When the publisher has approved going
-live, run this from the repository root with the actual profile and
-distribution ID.
-
-```sh
-AWS_PROFILE="<profile>" CLOUDFRONT_DISTRIBUTION_ID="<distribution-id>" ./deploy.sh
-```
+The static site in [dist](dist/) is deployed to **GitHub Pages** by
+[`.github/workflows/pages.yml`](.github/workflows/pages.yml) on every push to
+`main` and served at `https://trivia.tinkernorth.com` via a Route 53 CNAME
+pointing to `tinkernorth.github.io`. See [hosting instructions](infra/README.md)
+for DNS setup and verification.
 
 The checked-in [privacy page](dist/privacy/index.html) is generated from
-the Android policy. Hosting must match its access-logging disclosure.
+the Android policy (`trivia-android/PRIVACY.md`). Keep the privacy policy's
+hosting disclosure aligned with GitHub Pages.
