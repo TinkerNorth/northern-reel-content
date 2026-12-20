@@ -17,7 +17,7 @@ from build_pages import write_pages
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ".trivia-bundle.json"
 PACK_UPDATED = "2026-12-19"
-PACK_MIN_APP_VERSION = "1.0.0"
+PACK_MIN_APP_VERSION = "0.0.0"
 
 # Source decks: (source_name, asset_folder, id_prefix, section_title)
 SOURCE_DECKS = (

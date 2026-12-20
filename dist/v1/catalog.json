@@ -15,7 +15,7 @@
       "audience": "Ages 6 to 12",
       "cover": "media/all-movie-trivia-cover-e9753d65ea52c0f3.webp",
       "updated": "2026-12-19",
-      "minAppVersion": "1.0.0"
+      "minAppVersion": "0.0.0"
     },
     {
       "id": "halloween-night",
@@ -27,7 +27,7 @@
       "audience": "Ages 6 to 12",
       "cover": "media/halloween-cover-9a2e2c007e808846.webp",
       "updated": "2026-12-19",
-      "minAppVersion": "1.0.0",
+      "minAppVersion": "0.0.0",
       "theme": "halloween",
       "audio": "mischief-maker"
     },
@@ -41,7 +41,7 @@
       "audience": "Ages 6 to 12",
       "cover": "media/christmas-cover-70c4afb714fe8d72.webp",
       "updated": "2026-12-19",
-      "minAppVersion": "1.0.0",
+      "minAppVersion": "0.0.0",
       "theme": "christmas",
       "audio": "sugar-plum-fairy"
     }
