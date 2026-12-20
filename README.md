@@ -1,6 +1,6 @@
-# Movie night trivia packs
+# Northern Reel trivia packs
 
-The Android TV app reads `v1/catalog.json` from this static site. The
+The Northern Reel Android TV app reads `v1/catalog.json` from this static site. The
 ready-to-serve copy is in [dist](dist/). It ships three English packs:
 
 | Pack | Questions | Theme & audio |
@@ -66,7 +66,7 @@ python3 ../trivia-android/scripts/check_trivia_server.py --strict http://127.0.0
 adb reverse tcp:8798 tcp:8798
 ```
 
-Install a debug build of the Android app, choose
+Install a debug build of Northern Reel, choose
 `http://127.0.0.1:8798` in Settings and select **Start new trivia**.
 Release builds use HTTPS servers.
 
@@ -79,5 +79,5 @@ pointing to `tinkernorth.github.io`. See [hosting instructions](infra/README.md)
 for DNS setup and verification.
 
 The checked-in [privacy page](dist/privacy/index.html) is generated from
-the Android policy (`trivia-android/PRIVACY.md`). Keep the privacy policy's
+the Northern Reel privacy policy (`trivia-android/PRIVACY.md`). Keep the privacy policy's
 hosting disclosure aligned with GitHub Pages.

@@ -156,15 +156,15 @@ def write_pages(android_root: Path, dist: Path) -> None:
         for notice in sorted(content_licenses.glob("*.txt")):
             shutil.copyfile(notice, licenses / notice.name)
     body = policy_html((android_root / "PRIVACY.md").read_text(encoding="utf-8"))
-    (privacy / "index.html").write_text(page("Trivia Android privacy policy", body, font_urls, "../"), encoding="utf-8")
-    home = f"""<h1>Movie night trivia</h1>
-<p>Trivia packs for the TinkerNorth Android TV app. Choose a pack on your Android TV or Google TV to play.</p>
-<nav aria-label="Trivia resources"><ul>
+    (privacy / "index.html").write_text(page("Northern Reel privacy policy", body, font_urls, "../"), encoding="utf-8")
+    home = f"""<h1>Northern Reel</h1>
+<p>Movie-night trivia packs for Northern Reel on Android TV and Google TV.</p>
+<nav aria-label="Northern Reel resources"><ul>
 <li><a href="v1/catalog.json">Pack catalog (JSON)</a></li>
 <li><a href="privacy/">Privacy policy</a></li>
 <li><a href="CREDITS.md">Content credits</a></li>
-<li><a href="{REPOSITORY}">Android app on GitHub</a></li>
+<li><a href="{REPOSITORY}">Northern Reel on GitHub</a></li>
 </ul></nav>"""
-    (dist / "index.html").write_text(page("Movie night trivia · TinkerNorth", home, font_urls, ""), encoding="utf-8")
+    (dist / "index.html").write_text(page("Northern Reel · TinkerNorth", home, font_urls, ""), encoding="utf-8")
     (dist / ".nojekyll").write_text("", encoding="utf-8")
     (dist / "CNAME").write_text(f"{CUSTOM_DOMAIN}\n", encoding="utf-8")
