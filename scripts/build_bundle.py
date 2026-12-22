@@ -12,6 +12,7 @@ from pathlib import Path
 from PIL import Image, ImageOps
 
 from build_pages import write_pages
+from localize_packs import apply as add_translated_packs
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -1015,7 +1016,12 @@ def main():
     out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix=".trivia-build-", dir=out.parent) as temp:
         stage = Path(temp) / "dist"
-        catalog = build(args.android_root.resolve(), args.builder_root.resolve(), stage)
+        build(args.android_root.resolve(), args.builder_root.resolve(), stage)
+        try:
+            add_translated_packs(stage)
+        except (OSError, ValueError, KeyError) as e:
+            parser.error(str(e))
+        catalog = document(stage / "v1/catalog.json")
         write_json(stage / MANIFEST, file_manifest(stage))
         lock = out.parent / f".{out.name}.trivia-install"
         try:

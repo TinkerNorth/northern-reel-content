@@ -1,7 +1,8 @@
 # Northern Reel trivia packs
 
 The Northern Reel Android TV app reads `v1/catalog.json` from this static site. The
-ready-to-serve copy is in [dist](dist/). It ships three English packs:
+ready-to-serve copy is in [dist](dist/). It ships three English packs, each with a
+Korean version (see [Translated packs](#translated-packs)):
 
 | Pack | Questions | Theme & audio |
 | --- | ---: | --- |
@@ -17,6 +18,34 @@ Wikimedia Commons photography covers, round-aware backgrounds, and circular
 question medallions; custom OFL fonts; Lucide corner emblems) and a 3-song
 looping background music playlist. Each 60-question deck covers all nine rounds
 for children ages 6 to 12.
+
+## Translated packs
+
+Each English pack has a sibling in every language under
+[`localizations/`](localizations/): the same questions, pictures, theme, music
+and answers with only the words translated, listed in the catalog after the
+English packs. The app shows packs in the device's language first, and names a
+pack's language when it differs from the app's.
+
+| Language | Packs | Folder |
+| --- | --- | --- |
+| Korean (`ko`) | `all-movie-trivia-ko`, `halloween-night-ko`, `christmas-night-ko` | `localizations/ko/` |
+
+A language folder holds three files: `catalog.json` (each pack's title,
+description, audience and `updated` date, and the credit line that opens every
+question), `movies.json` (each film's English title, in lower case, and its
+title in the language) and `questions.json` (every question's translated
+words, found by its type, English movie and English question text).
+`scripts/localize_packs.py` builds the translated packs from the English ones,
+and `build_bundle.py` runs it on every build. When an English question
+changes, the build stops until its translation matches, so no pack ships stale
+words. A mixed-up title's tiles are left to the app, which mixes the letters
+of the translated title itself, the same on every device.
+
+To add a language, add a folder named for its language tag with those three
+files, then run `python3 scripts/localize_packs.py` to add its packs to an
+existing `dist/`, or rebuild. Run the tests with
+`cd scripts && python3 -m unittest test_localize_packs`.
 
 ## Build
 

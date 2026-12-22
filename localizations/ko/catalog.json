@@ -1,0 +1,21 @@
+{
+  "updated": "2026-12-22",
+  "questionCredit": "가족 무비 나이트 덱에서 가져온 문제예요.",
+  "packs": {
+    "all-movie-trivia": {
+      "title": "모든 영화 퀴즈",
+      "description": "온 가족이 즐기는 영화 퀴즈를 한 번에: 고전 명작, 핼러윈 인기작, 연말 히트작까지 모았어요.",
+      "audience": "만 6~12세"
+    },
+    "halloween-night": {
+      "title": "핼러윈 무비 나이트",
+      "description": "괴물을 맞히고, 뒤섞인 영화 제목을 풀고, 배우 이름까지 맞히는 온 가족 핼러윈 퀴즈예요.",
+      "audience": "만 6~12세"
+    },
+    "christmas-night": {
+      "title": "크리스마스 무비 나이트",
+      "description": "겨울 명작, 연말 명대사, 미스터리 스타가 가득한 온 가족 영화 퀴즈예요.",
+      "audience": "만 6~12세"
+    }
+  }
+}

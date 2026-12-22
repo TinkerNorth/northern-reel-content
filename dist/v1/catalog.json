@@ -54,6 +54,56 @@
         "deck-the-halls-b",
         "jingle-bells-calm"
       ]
+    },
+    {
+      "id": "all-movie-trivia-ko",
+      "title": "모든 영화 퀴즈",
+      "description": "온 가족이 즐기는 영화 퀴즈를 한 번에: 고전 명작, 핼러윈 인기작, 연말 히트작까지 모았어요.",
+      "url": "packs/all-movie-trivia-ko.json",
+      "questionCount": 180,
+      "language": "ko",
+      "audience": "만 6~12세",
+      "cover": "media/all-movie-trivia-cover-cff4095ce674e2dc.webp",
+      "updated": "2026-12-22",
+      "minAppVersion": "0.0.0"
+    },
+    {
+      "id": "halloween-night-ko",
+      "title": "핼러윈 무비 나이트",
+      "description": "괴물을 맞히고, 뒤섞인 영화 제목을 풀고, 배우 이름까지 맞히는 온 가족 핼러윈 퀴즈예요.",
+      "url": "packs/halloween-night-ko.json",
+      "questionCount": 60,
+      "language": "ko",
+      "audience": "만 6~12세",
+      "cover": "media/halloween-cover-cc3ddb0d3c75b38f.webp",
+      "updated": "2026-12-22",
+      "minAppVersion": "0.0.0",
+      "theme": "halloween",
+      "audio": "mischief-maker",
+      "audioPlaylist": [
+        "mischief-maker",
+        "hall-of-the-mountain-king",
+        "ghost-dance"
+      ]
+    },
+    {
+      "id": "christmas-night-ko",
+      "title": "크리스마스 무비 나이트",
+      "description": "겨울 명작, 연말 명대사, 미스터리 스타가 가득한 온 가족 영화 퀴즈예요.",
+      "url": "packs/christmas-night-ko.json",
+      "questionCount": 60,
+      "language": "ko",
+      "audience": "만 6~12세",
+      "cover": "media/christmas-cover-00e7f1401a824a00.webp",
+      "updated": "2026-12-22",
+      "minAppVersion": "0.0.0",
+      "theme": "christmas",
+      "audio": "sugar-plum-fairy",
+      "audioPlaylist": [
+        "sugar-plum-fairy",
+        "deck-the-halls-b",
+        "jingle-bells-calm"
+      ]
     }
   ],
   "themes": [
