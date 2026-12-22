@@ -55,7 +55,7 @@ CATALOG = {
             "questionCount": 3,
             "language": "en",
             "audience": "Ages 6 to 12",
-            "cover": "media/cover.webp",
+            "cover": "media/cover-0123456789abcdef.webp",
             "updated": "2026-12-19",
             "minAppVersion": "0.0.0",
         }
@@ -92,6 +92,8 @@ QUESTIONS = [
 
 def make_bundle(root, questions=QUESTIONS):
     dist = root / "dist"
+    (dist / "v1/media").mkdir(parents=True)
+    (dist / "v1/media/cover-0123456789abcdef.webp").write_bytes(b"cover bytes")
     write_json(dist / "v1/catalog.json", CATALOG)
     write_json(dist / "v1/packs/movies.json", ENGLISH_PACK)
     localizations = root / "localizations"
@@ -118,7 +120,10 @@ class LocalizePacksTest(unittest.TestCase):
             self.assertEqual(["movies", "movies-ko"], [entry["id"] for entry in catalog["packs"]])
             sibling = catalog["packs"][1]
             self.assertEqual(("ko", "packs/movies-ko.json", 3), (sibling["language"], sibling["url"], sibling["questionCount"]))
-            self.assertEqual(("2026-12-22", "media/cover.webp"), (sibling["updated"], sibling["cover"]))
+            self.assertEqual("2026-12-22", sibling["updated"])
+            self.assertEqual("media/cover-ko-0123456789abcdef.webp", sibling["cover"])
+            self.assertNotEqual(catalog["packs"][0]["cover"], sibling["cover"])
+            self.assertEqual(b"cover bytes", (dist / "v1" / sibling["cover"]).read_bytes())
             pack = read_json(dist / "v1/packs/movies-ko.json")
             self.assertEqual(("movies-ko", "영화"), (pack["id"], pack["title"]))
             first, _, third = pack["questions"]
