@@ -1,0 +1,1280 @@
+{
+  "schemaVersion": 1,
+  "id": "halloween-night-ko",
+  "title": "핼러윈 무비 나이트",
+  "questionSeconds": 30,
+  "answerSeconds": 25,
+  "theme": "halloween",
+  "audio": "mischief-maker",
+  "audioPlaylist": [
+    "mischief-maker",
+    "hall-of-the-mountain-king",
+    "ghost-dance"
+  ],
+  "credits": [
+    "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/",
+    "Covers, backgrounds and question photos: Wikimedia Commons contributors (CC0 / Public domain / CC BY / CC BY-SA). Full sources and licences: https://northern-reel.tinkernorth.com/CREDITS.md",
+    "Portraits have been resized, cropped, cut out and converted to WebP. Each derivative keeps its source licence.",
+    "Corner emblems: Lucide Icons (ISC licence). https://northern-reel.tinkernorth.com/licenses/Lucide-ISC.txt",
+    "Slide fonts: Cinzel & Plus Jakarta Sans (SIL Open Font License 1.1).",
+    "\"Mischief Maker\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License.",
+    "\"Hall of the Mountain King\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License.",
+    "\"Ghost Dance\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License.",
+    "Adam Sandler. Photo: Elena Ternovaja, CC BY-SA 3.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Adam_Sandler_at_Berlinale_2024.jpg",
+    "https://creativecommons.org/licenses/by-sa/3.0/",
+    "Selena Gomez. Photo: Frank Sun / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_3_(Cropped).jpg",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "Jenna Ortega. Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Jenna_Ortega-63792_(cropped).jpg",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "Owen Wilson. Photo: aphrodite-in-nyc from new york city, CC BY 2.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:P1080145_(15297064969).jpg",
+    "https://creativecommons.org/licenses/by/2.0/",
+    "Catherine O'Hara. Photo: John Sears / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "Jamie Lee Curtis. Photo: Gabriel Hutchinson / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:2025_Jamie_Lee_Curtis_(cropped).jpg",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "Paul Rudd. Photo: Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Paul_Rudd_at_the_2026_New_York_Film_Festival-003.jpg",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "Anne Hathaway. Photo: Harald Krichel, CC BY-SA 3.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Anne_Hathaway-68408_(cropped).jpg",
+    "https://creativecommons.org/licenses/by-sa/3.0/",
+    "Michael Keaton. Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Michael_Keaton-63916_(cropped).jpg",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "Bette Midler. Photo: Shawn Miller / Library of Congress (Library of Congress Life), CC0 1.0, via Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Bette_Midler_2021_Kennedy_Center_Honors_(cropped).jpg",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "코렐라인: 비밀의 문에서 또 다른 엄마는 눈이 있어야 할 자리에 무엇을 달고 있을까요?",
+      "options": [
+        "단추",
+        "구슬",
+        "금화",
+        "진주"
+      ],
+      "answer": 0,
+      "image": "../media/med-door-f25d0a21d530b876.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: David Adam Kess, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "코렐라인: 비밀의 문",
+      "funFact": "코렐라인은 파라노만을 만든 스톱모션 스튜디오 라이카의 첫 번째 영화예요."
+    },
+    {
+      "id": "q02",
+      "type": "mystery_star",
+      "name": "애덤 샌들러",
+      "clues": [
+        "74세 반려 도마뱀 레오의 목소리를 연기해요.",
+        "몬스터들을 위한 호텔을 운영하는 아빠예요.",
+        "몬스터 호텔에서 드락의 목소리를 연기해요."
+      ],
+      "reveal": "몬스터 호텔에서 드라큘라의 목소리를 연기해요.",
+      "portrait": {
+        "silhouette": "../media/adam-sandler-silhouette-03f5f5286480e1a3.webp",
+        "cutout": "../media/adam-sandler-cutout-51fd1d200c687cb2.webp",
+        "original": "../media/adam-sandler-photo-c17441bcd98834a9.webp",
+        "credit": "Photo: Elena Ternovaja, CC BY-SA 3.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.49,
+          "y": 0.25
+        }
+      },
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Elena Ternovaja, CC BY-SA 3.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Adam_Sandler_at_Berlinale_2024.jpg",
+        "CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "몬스터 호텔",
+      "questionSeconds": 35,
+      "answerSeconds": 25,
+      "funFact": "몬스터 호텔 4에는 출연하지 않아서, 성대모사 배우 브라이언 헐이 드락의 목소리를 맡았어요."
+    },
+    {
+      "id": "q03",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "영화 캐스퍼에서 말썽꾸러기 유령 삼촌 세 명을 합쳐서 뭐라고 부를까요?",
+      "options": [
+        "부 브라더스",
+        "고스틀리 트리오",
+        "스푸크 스쿼드",
+        "하울링 쓰리"
+      ],
+      "answer": 1,
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "캐스퍼",
+      "funFact": "삼촌들의 이름은 스트레치, 스팅키, 팻소예요. 캐스퍼는 주인공을 완전히 CGI로 만든 첫 번째 영화예요."
+    },
+    {
+      "id": "q04",
+      "type": "emoji",
+      "emoji": "🪲🧃⚰️👻",
+      "images": [
+        "../media/twemoji-1fab2-27c1ec03dd179352.png",
+        "../media/twemoji-1f9c3-15176486d11aa3be.png",
+        "../media/twemoji-26b0-671ff790f9574e97.png",
+        "../media/twemoji-1f47b-adae0465b4d887c4.png"
+      ],
+      "answer": "비틀쥬스",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "비틀쥬스",
+      "funFact": "그의 이름은 영어로 Betelgeuse라고 쓰고, 오리온자리에 있는 거대한 붉은 별 베텔게우스와 같은 이름이에요."
+    },
+    {
+      "id": "q05",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "프랑켄위니에서 빅터가 아끼는 강아지의 이름은 무엇일까요?",
+      "options": [
+        "제로",
+        "볼트",
+        "스파키",
+        "렉스"
+      ],
+      "answer": 2,
+      "image": "../media/med-dog-fb2d97935a5924d2.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: CONTRERAS Roberto, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "프랑켄위니",
+      "funFact": "스파키는 불 테리어예요. 영화 전체가 옛날 괴물 영화처럼 흑백이에요."
+    },
+    {
+      "id": "q06",
+      "type": "true_false",
+      "statement": "센과 치히로의 행방불명에서 치히로의 부모님은 신들을 위한 음식을 게걸스럽게 먹고 돼지로 변해요.",
+      "answer": true,
+      "questionSeconds": 20,
+      "answerSeconds": 20,
+      "image": "../media/med-pig-7c2337adb7a64be1.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Modris Putns, CC BY-SA 3.0, via Wikimedia Commons"
+      ],
+      "movie": "센과 치히로의 행방불명",
+      "funFact": "센과 치히로의 행방불명은 2003년에 아카데미 장편 애니메이션상을 받았어요."
+    },
+    {
+      "id": "q07",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "아담스 패밀리에서 싱은 정확히 무엇일까요?",
+      "options": [
+        "애완 박쥐",
+        "말하는 해골",
+        "검은 고양이",
+        "살아 움직이는 손"
+      ],
+      "answer": 3,
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "아담스 패밀리",
+      "funFact": "1991년 영화에서 싱은 진짜 손이 연기했어요. 마술사 크리스토퍼 하트의 손이에요!"
+    },
+    {
+      "id": "q08",
+      "type": "mystery_star",
+      "name": "셀레나 고메즈",
+      "clues": [
+        "처음 맡은 TV 역할은 바니와 친구들이었어요.",
+        "Wizards of Waverly Place의 알렉스 루소예요.",
+        "몬스터 호텔에서 메이비스의 목소리를 연기해요."
+      ],
+      "reveal": "몬스터 호텔에서 메이비스의 목소리를 연기해요.",
+      "portrait": {
+        "silhouette": "../media/selena-gomez-silhouette-ab4e257c030ddc98.webp",
+        "cutout": "../media/selena-gomez-cutout-5488f9fa3be4cb32.webp",
+        "original": "../media/selena-gomez-photo-d4c8d92735f4fc6e.webp",
+        "credit": "Photo: Frank Sun / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.56,
+          "y": 0.25
+        }
+      },
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Frank Sun / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_3_(Cropped).jpg",
+        "CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "몬스터 호텔 2",
+      "questionSeconds": 35,
+      "answerSeconds": 25,
+      "funFact": "후속 시리즈 Wizards Beyond Waverly Place에서 다시 알렉스 루소로 돌아왔어요."
+    },
+    {
+      "id": "q09",
+      "type": "multiple_choice",
+      "round": "odd_one_out",
+      "prompt": "그렘린에서 모과이를 돌보는 세 가지 규칙에 들어 있지 않은 것은 무엇일까요?",
+      "options": [
+        "빛을 쬐지 않게 하기",
+        "물에 닿지 않게 하기",
+        "자정이 지나면 먹이 주지 않기",
+        "TV를 절대 보여 주지 않기"
+      ],
+      "answer": 3,
+      "image": "../media/med-gift-a2f95ad7dfa6a415.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Ross Dunn, CC BY-SA 2.0, via Wikimedia Commons"
+      ],
+      "movie": "그렘린",
+      "funFact": "그렘린은 사실 크리스마스가 배경이에요. 모과이는 빌리의 아빠가 빌리에게 준 선물이에요."
+    },
+    {
+      "id": "q10",
+      "type": "finish_the_line",
+      "line": "그들은 으스스하고 ____.",
+      "answer": "별나요",
+      "fullLine": "그들은 으스스하고 별나요.",
+      "speaker": "아담스 패밀리 주제가",
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "아담스 패밀리",
+      "funFact": "손가락을 튕기는 주제가는 1964년 TV 시리즈에서 시작됐어요. 2019년 애니메이션 영화에서도 손가락을 튕겨요."
+    },
+    {
+      "id": "q11",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "구스범스(2015)에서 괴물들은 어디에서 탈출할까요?",
+      "options": [
+        "R.L. 스타인의 책",
+        "귀신 들린 TV",
+        "오래된 비디오 게임",
+        "저주받은 카니발"
+      ],
+      "answer": 0,
+      "image": "../media/med-books-65ce8f7f11ded3f6.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Clem Onojeghuo clemono2, CC0 1.0, via Wikimedia Commons"
+      ],
+      "movie": "구스범스",
+      "funFact": "잭 블랙이 작가 R.L. 스타인을 연기하고, 슬래피와 투명 소년의 목소리도 맡았어요."
+    },
+    {
+      "id": "q12",
+      "type": "emoji",
+      "emoji": "🎃💀🎄🐕",
+      "images": [
+        "../media/twemoji-1f383-bbd335aa90d91e60.png",
+        "../media/twemoji-1f480-98ce969ff82b8825.png",
+        "../media/twemoji-1f384-2e66faff664c0dc7.png",
+        "../media/twemoji-1f415-aaccd13248172517.png"
+      ],
+      "answer": "크리스마스 악몽",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "크리스마스 악몽",
+      "funFact": "잭의 유령 강아지 제로는 반짝이는 잭오랜턴 코를 달고 둥둥 떠다녀요."
+    },
+    {
+      "id": "q13",
+      "type": "multiple_choice",
+      "round": "where_in_the_world",
+      "prompt": "호커스 포커스 2에서 샌더슨 자매는 실제로 어느 마을로 돌아올까요?",
+      "options": [
+        "슬리피 할로우, 뉴욕",
+        "세일럼, 매사추세츠",
+        "서배너, 조지아",
+        "보스턴, 매사추세츠"
+      ],
+      "answer": 1,
+      "image": "../media/med-candle-9cbac9de221c7e46.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: W.carter, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "호커스 포커스 2",
+      "funFact": "실제 세일럼에서는 해마다 10월 한 달 내내 핼러윈 축제가 열려요."
+    },
+    {
+      "id": "q14",
+      "type": "mystery_star",
+      "name": "제나 오르테가",
+      "clues": [
+        "Elena of Avalor에서 이사벨의 목소리를 연기해요.",
+        "Stuck in the Middle의 할리 디아즈예요.",
+        "넷플릭스에서 웬즈데이 아담스를 연기해요."
+      ],
+      "reveal": "웬즈데이 아담스와 애스트리드 디츠를 연기해요.",
+      "portrait": {
+        "silhouette": "../media/jenna-ortega-silhouette-fcd0a93f9c354392.webp",
+        "cutout": "../media/jenna-ortega-cutout-c81c49858683f870.webp",
+        "original": "../media/jenna-ortega-photo-2e33e20d8a7a41b7.webp",
+        "credit": "Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.51,
+          "y": 0.25
+        }
+      },
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Jenna_Ortega-63792_(cropped).jpg",
+        "CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "비틀쥬스 비틀쥬스",
+      "questionSeconds": 35,
+      "answerSeconds": 25,
+      "funFact": "웬즈데이의 유명한 춤은 1980년대에 춤추던 고스족에게서 영감을 받아 직접 만들었어요."
+    },
+    {
+      "id": "q15",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "몬스터 대학교에서 마이크와 설리가 참가하는 큰 대회는 무엇일까요?",
+      "options": [
+        "프라이트 컵",
+        "로어 올림픽",
+        "스케어 게임",
+        "부 볼"
+      ],
+      "answer": 2,
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "몬스터 대학교",
+      "funFact": "몬스터 대학교는 전편 이야기예요. 마이크와 설리가 대학생 때 어떻게 만났는지 보여 줘요."
+    },
+    {
+      "id": "q16",
+      "type": "true_false",
+      "statement": "헌티드 맨션(2023)에서 저택에는 유령이 정확히 13명 살아요.",
+      "answer": false,
+      "questionSeconds": 20,
+      "answerSeconds": 20,
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "헌티드 맨션",
+      "funFact": "저택에는 행복한 유령 999명이 살고 있고, 한 명이 더 들어올 자리도 늘 있어요."
+    },
+    {
+      "id": "q17",
+      "type": "multiple_choice",
+      "round": "who_said_it",
+      "prompt": "돌멩이를 받았어.",
+      "options": [
+        "찰리 브라운",
+        "라이너스",
+        "루시",
+        "스누피"
+      ],
+      "answer": 0,
+      "image": "../media/med-pumpkin-4f33084f82f7a2a2.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: NewFearOC, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "찰리 브라운의 위대한 호박",
+      "funFact": "불쌍한 찰리 브라운은 집집마다 돌멩이만 받아요. 이 특집은 1966년에 처음 방송됐어요."
+    },
+    {
+      "id": "q18",
+      "type": "emoji",
+      "emoji": "🐷🐉🛁🚂",
+      "images": [
+        "../media/twemoji-1f437-67afe3a7ea8c35ed.png",
+        "../media/twemoji-1f409-d5d0c8349a69f202.png",
+        "../media/twemoji-1f6c1-e5ae8e51e0c91800.png",
+        "../media/twemoji-1f682-4fb489b2ac038693.png"
+      ],
+      "answer": "센과 치히로의 행방불명",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "센과 치히로의 행방불명",
+      "funFact": "하쿠는 하얀 용으로 변할 수 있고, 목욕탕은 마녀 유바바가 운영해요."
+    },
+    {
+      "id": "q19",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "마녀 배달부 키키에서 키키의 말하는 검은 고양이 이름은 무엇일까요?",
+      "options": [
+        "토토",
+        "세일럼",
+        "모모",
+        "지지"
+      ],
+      "answer": 3,
+      "image": "../media/med-black-cat-8dd290eafab63e36.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Candeadly, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "마녀 배달부 키키",
+      "funFact": "영어 버전에서 지지의 목소리는 필 하트먼이 맡았어요. 필 하트먼은 심슨 가족의 목소리 배우이기도 해요."
+    },
+    {
+      "id": "q20",
+      "type": "mystery_star",
+      "name": "오웬 윌슨",
+      "clues": [
+        "헌티드 맨션에서 켄트 신부를 연기해요.",
+        "커다란 그레이트 데인 마마듀크의 목소리를 연기해요.",
+        "라이트닝 맥퀸의 목소리예요. 카-차우!"
+      ],
+      "reveal": "카 시리즈에서 라이트닝 맥퀸의 목소리를 연기해요.",
+      "portrait": {
+        "silhouette": "../media/owen-wilson-silhouette-5bc6a4687de4d498.webp",
+        "cutout": "../media/owen-wilson-cutout-e24e7ad9989389c1.webp",
+        "original": "../media/owen-wilson-photo-3a5b8b74c8a3cdcf.webp",
+        "credit": "Photo: aphrodite-in-nyc from new york city, CC BY 2.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.49,
+          "y": 0.25
+        }
+      },
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: aphrodite-in-nyc from new york city, CC BY 2.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:P1080145_(15297064969).jpg",
+        "CC BY 2.0: https://creativecommons.org/licenses/by/2.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "카",
+      "questionSeconds": 35,
+      "answerSeconds": 25,
+      "funFact": "카 세 편과 시리즈 Cars on the Road에서 모두 라이트닝 맥퀸의 목소리를 맡았어요."
+    },
+    {
+      "id": "q21",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "그렘린에서 귀엽고 털이 복슬복슬한 모과이의 이름은 무엇일까요?",
+      "options": [
+        "스트라이프",
+        "기즈모",
+        "모조",
+        "퍼비"
+      ],
+      "answer": 1,
+      "image": "../media/med-moon-1b575a30739f6c81.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Gregory H. Revera, CC BY-SA 3.0, via Wikimedia Commons"
+      ],
+      "movie": "그렘린",
+      "funFact": "기즈모는 노래하기를 좋아해요. 목소리는 TV 쇼 Deal or No Deal의 진행자 하위 맨델이 맡았어요."
+    },
+    {
+      "id": "q22",
+      "type": "mixed_up_title",
+      "title": "스쿠비 두",
+      "hint": "으스스한 수수께끼를 푸는 배고픈 그레이트 데인",
+      "questionSeconds": 35,
+      "answerSeconds": 25,
+      "movie": "스쿠비 두",
+      "funFact": "본명은 스쿠버트 두이고, 친구들이 타는 밴의 이름은 미스터리 머신이에요.",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요."
+      ]
+    },
+    {
+      "id": "q23",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "몬스터 하우스에서 무서운 집에 사는 심술궂은 할아버지는 누구일까요?",
+      "options": [
+        "그림스비 씨",
+        "크럼블바텀 씨",
+        "네버크래커 씨",
+        "할로웰 씨"
+      ],
+      "answer": 2,
+      "image": "../media/med-door-f25d0a21d530b876.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: David Adam Kess, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "몬스터 하우스",
+      "funFact": "몬스터 하우스는 아카데미 장편 애니메이션상 후보에 올랐지만, 해피 피트에게 상을 내줬어요."
+    },
+    {
+      "id": "q24",
+      "type": "finish_the_line",
+      "line": "누구를 ____?",
+      "answer": "부를래",
+      "fullLine": "누구를 부를래?",
+      "speaker": "레이 파커 주니어의 고스트버스터즈 주제가",
+      "image": "../media/med-vintage-car-b45d555252ed34c2.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: CZmarlin, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "고스트버스터즈",
+      "funFact": "고스트버스터즈 주제가는 1984년에 1위에 올랐고, 아카데미 주제가상 후보에도 올랐어요."
+    },
+    {
+      "id": "q25",
+      "type": "multiple_choice",
+      "round": "odd_one_out",
+      "prompt": "호커스 포커스에서 샌더슨 자매가 아닌 사람은 누구일까요?",
+      "options": [
+        "위니프레드",
+        "세라",
+        "메리",
+        "힐다"
+      ],
+      "answer": 3,
+      "image": "../media/med-candle-9cbac9de221c7e46.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: W.carter, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "호커스 포커스",
+      "funFact": "위니프레드는 대장 노릇을 하고, 메리는 아이들의 냄새를 맡아 찾아내고, 세라는 노래로 아이들을 불러 모아요."
+    },
+    {
+      "id": "q26",
+      "type": "mystery_star",
+      "name": "캐서린 오하라",
+      "clues": [
+        "프랑켄위니에서 세 가지 역할의 목소리를 연기해요.",
+        "잭을 사랑하는 헝겊 인형 샐리예요.",
+        "나 홀로 집에서 케빈의 엄마예요."
+      ],
+      "reveal": "델리아 디츠와 케빈의 엄마를 연기하고, 샐리의 목소리도 맡았어요.",
+      "portrait": {
+        "silhouette": "../media/catherine-ohara-silhouette-2f4236676a6957c1.webp",
+        "cutout": "../media/catherine-ohara-cutout-1215b311b1a3e21e.webp",
+        "original": "../media/catherine-ohara-photo-12c5fcef0bcdea3a.webp",
+        "credit": "Photo: John Sears / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.5,
+          "y": 0.25
+        }
+      },
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: John Sears / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Catherine_O%27Hara_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg",
+        "CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "나 홀로 집에",
+      "questionSeconds": 35,
+      "answerSeconds": 25,
+      "funFact": "크리스마스 악몽에서는 우기 부기의 부하 중 하나인 쇼크의 목소리도 맡았어요."
+    },
+    {
+      "id": "q27",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "토이 스토리 오브 테러!에서 보니의 장난감들은 밤새 어디에 갇혀 있을까요?",
+      "options": [
+        "길가의 모텔",
+        "귀신 들린 저택",
+        "으스스한 캠핑장",
+        "오래된 등대"
+      ],
+      "answer": 0,
+      "image": "../media/med-door-f25d0a21d530b876.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: David Adam Kess, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "토이 스토리 오브 테러!",
+      "funFact": "무리에 합류하는 군인 장난감 컴뱃 칼의 목소리는 록키에 나온 칼 웨더스가 맡았어요."
+    },
+    {
+      "id": "q28",
+      "type": "emoji",
+      "emoji": "🪡🚪🐈‍⬛🔑",
+      "images": [
+        "../media/twemoji-1faa1-091d5e68cd739850.png",
+        "../media/twemoji-1f6aa-60fc1707bc29308a.png",
+        "../media/twemoji-1f408-200d-2b1b-f2c872f7ddc8f112.png",
+        "../media/twemoji-1f511-6cfc774aa51b7898.png"
+      ],
+      "answer": "코렐라인: 비밀의 문",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "코렐라인: 비밀의 문",
+      "funFact": "또 다른 엄마의 정원은 위에서 내려다보면 코렐라인의 얼굴 모양으로 가꿔져 있어요."
+    },
+    {
+      "id": "q29",
+      "type": "multiple_choice",
+      "round": "where_in_the_world",
+      "prompt": "고스트버스터즈: 라이즈에서 가족은 미국 어느 주의 오래된 농장으로 이사할까요?",
+      "options": [
+        "캔자스",
+        "오클라호마",
+        "텍사스",
+        "오하이오"
+      ],
+      "answer": 1,
+      "image": "../media/med-vintage-car-b45d555252ed34c2.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: CZmarlin, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "고스트버스터즈: 라이즈",
+      "funFact": "서머빌이라는 마을은 가상의 마을이고, 영화는 실제로 캐나다 앨버타에서 촬영됐어요."
+    },
+    {
+      "id": "q30",
+      "type": "true_false",
+      "statement": "마녀를 잡아라에서 대마녀는 모든 아이를 쥐로 바꿀 계획을 세워요.",
+      "answer": true,
+      "questionSeconds": 20,
+      "answerSeconds": 20,
+      "image": "../media/med-mouse-b29444aca74d03a2.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Rasbak, CC BY-SA 3.0, via Wikimedia Commons"
+      ],
+      "movie": "마녀를 잡아라",
+      "funFact": "로알드 달의 이야기에서 마녀들은 발가락 없이 네모난 발을 가지고 있어요."
+    },
+    {
+      "id": "q31",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "오버 더 가든 월에서 꼬마 그레그는 어떤 동물을 데리고 다닐까요?",
+      "options": [
+        "거북이",
+        "고슴도치",
+        "개구리",
+        "새끼 고양이"
+      ],
+      "answer": 2,
+      "image": "../media/med-frog-74ababe0cc6879a6.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: LiquidGhoul, Public domain, via Wikimedia Commons"
+      ],
+      "movie": "오버 더 가든 월",
+      "funFact": "그레그는 개구리 이름을 자꾸 바꾸고, 투덜대는 파랑새 베아트리스가 따라다녀요."
+    },
+    {
+      "id": "q32",
+      "type": "mystery_star",
+      "name": "제이미 리 커티스",
+      "clues": [
+        "비버리힐스 치와와의 비브 이모예요.",
+        "수정 구슬 속에 머리만 있는 마담 레오타예요.",
+        "프리키 프라이데이에서 몸이 바뀌는 엄마예요."
+      ],
+      "reveal": "마담 레오타와 프리키 프라이데이의 엄마를 연기해요.",
+      "portrait": {
+        "silhouette": "../media/jamie-lee-curtis-silhouette-f87c5e4e7d158bbd.webp",
+        "cutout": "../media/jamie-lee-curtis-cutout-5524ccc7c3b8a4c1.webp",
+        "original": "../media/jamie-lee-curtis-photo-ccb079acf1da4882.webp",
+        "credit": "Photo: Gabriel Hutchinson / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.51,
+          "y": 0.24
+        }
+      },
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Gabriel Hutchinson / WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:2025_Jamie_Lee_Curtis_(cropped).jpg",
+        "CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "헌티드 맨션",
+      "questionSeconds": 35,
+      "answerSeconds": 25,
+      "funFact": "Freakier Friday(2025)에서는 첫 영화가 나온 지 22년 만에 린지 로한과 다시 함께했어요."
+    },
+    {
+      "id": "q33",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "파라노만에서 노먼에게는 어떤 특별한 능력이 있을까요?",
+      "options": [
+        "유령과 이야기할 수 있어요",
+        "하늘을 날 수 있어요",
+        "투명해질 수 있어요",
+        "마음을 읽을 수 있어요"
+      ],
+      "answer": 0,
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "파라노만",
+      "funFact": "노먼은 날마다 할머니 유령과 수다를 떨어요. 할머니 유령은 지금도 거실 소파에 앉아 있어요."
+    },
+    {
+      "id": "q34",
+      "type": "finish_the_line",
+      "line": "캐스퍼, 다정한 ____.",
+      "answer": "유령",
+      "fullLine": "캐스퍼, 다정한 유령.",
+      "speaker": "캐스퍼 주제가",
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "캐스퍼",
+      "funFact": "캐스퍼는 1945년 만화에 처음 등장했어요. 1995년 영화에서는 휩스태프 저택에 살아요."
+    },
+    {
+      "id": "q35",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "유령 신부에서 빅터는 무엇을 하다가 실수로 에밀리와 결혼하게 될까요?",
+      "options": [
+        "나비 쫓아가기",
+        "꽃 따기",
+        "보물 묻기",
+        "결혼 서약 연습하기"
+      ],
+      "answer": 3,
+      "image": "../media/med-forest-tree-1710bfc8f7bffc23.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Kuhnmi, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "유령 신부",
+      "funFact": "빅터는 나뭇가지처럼 보이는 것에 반지를 끼우는데, 사실은 에밀리의 손가락이에요."
+    },
+    {
+      "id": "q36",
+      "type": "emoji",
+      "emoji": "🧹🐈📦🥖",
+      "images": [
+        "../media/twemoji-1f9f9-e95222828c33964f.png",
+        "../media/twemoji-1f408-920868868a16823c.png",
+        "../media/twemoji-1f4e6-2ee806c9e77640d1.png",
+        "../media/twemoji-1f956-e0b97adf57055f9f.png"
+      ],
+      "answer": "마녀 배달부 키키",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "마녀 배달부 키키",
+      "funFact": "키키는 열세 살이고, 상냥한 오소노 아주머니가 운영하는 빵집에서 배달 일을 시작해요."
+    },
+    {
+      "id": "q37",
+      "type": "multiple_choice",
+      "round": "who_said_it",
+      "prompt": "트롤이에요! 지하 감옥에요! 알려 드려야 할 것 같아서요.",
+      "options": [
+        "해그리드",
+        "퀴렐 교수",
+        "네빌 롱바텀",
+        "스네이프 교수"
+      ],
+      "answer": 1,
+      "image": "../media/med-castle-c5dee3271709ce9a.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Ryanjoejohnmccleary, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "해리 포터와 마법사의 돌",
+      "funFact": "그는 이 말을 하자마자 기절해요. 해리의 첫 번째 핼러윈 연회에서 벌어진 일이에요."
+    },
+    {
+      "id": "q38",
+      "type": "mystery_star",
+      "name": "폴 러드",
+      "clues": [
+        "몬스터 vs 에이리언에서 데릭의 목소리를 연기해요.",
+        "유령을 좋아하는 선생님, 그루버슨 선생님이에요.",
+        "몸이 줄어들어 앤트맨이 돼요."
+      ],
+      "reveal": "고스트버스터즈에서 앤트맨과 그루버슨 선생님을 연기해요.",
+      "portrait": {
+        "silhouette": "../media/paul-rudd-silhouette-8cfe55f4714991dc.webp",
+        "cutout": "../media/paul-rudd-cutout-6ad12286f1fcb494.webp",
+        "original": "../media/paul-rudd-photo-da2bd3959726c12a.webp",
+        "credit": "Photo: Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.5,
+          "y": 0.25
+        }
+      },
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Paul_Rudd_at_the_2026_New_York_Film_Festival-003.jpg",
+        "CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "고스트버스터즈: 프로즌 엠파이어",
+      "questionSeconds": 35,
+      "answerSeconds": 25,
+      "funFact": "고스트버스터즈: 프로즌 엠파이어에서 그의 캐릭터는 뉴욕에서 스펭글러 가족과 함께 정식 고스트버스터가 돼요."
+    },
+    {
+      "id": "q39",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "핼러윈타운에서 마니와 형제들은 어떻게 핼러윈타운으로 갈까요?",
+      "options": [
+        "하늘을 나는 빗자루",
+        "귀신 들린 기차",
+        "마법 버스",
+        "호박 마차"
+      ],
+      "answer": 2,
+      "image": "../media/med-pumpkin-4f33084f82f7a2a2.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: NewFearOC, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "핼러윈타운",
+      "funFact": "오리건주 세인트헬렌스에서 촬영됐고, 지금은 그곳에서 해마다 가을에 핼러윈타운 축제가 열려요."
+    },
+    {
+      "id": "q40",
+      "type": "true_false",
+      "statement": "월레스와 그로밋에서 강아지 그로밋은 세련된 영국식 억양으로 수다를 떨어요.",
+      "answer": false,
+      "questionSeconds": 20,
+      "answerSeconds": 20,
+      "image": "../media/med-dog-fb2d97935a5924d2.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: CONTRERAS Roberto, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "월레스와 그로밋: 거대 토끼의 저주",
+      "funFact": "그로밋은 한마디도 하지 않는데도, 월레스와 그로밋: 거대 토끼의 저주는 아카데미 애니메이션상을 받았어요."
+    },
+    {
+      "id": "q41",
+      "type": "multiple_choice",
+      "round": "odd_one_out",
+      "prompt": "룸 온 더 브룸에서 마녀의 빗자루를 타지 못하는 동물은 무엇일까요?",
+      "options": [
+        "올빼미",
+        "고양이",
+        "개",
+        "개구리"
+      ],
+      "answer": 0,
+      "image": "../media/med-forest-tree-1710bfc8f7bffc23.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Kuhnmi, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "룸 온 더 브룸",
+      "funFact": "빗자루에 타는 동물은 고양이, 개, 초록 새, 개구리예요. 줄리아 도널드슨의 그림책이 원작이에요."
+    },
+    {
+      "id": "q42",
+      "type": "mixed_up_title",
+      "title": "몬스터 하우스",
+      "hint": "장난감을 먹어 치우는, 길 건너편의 배고픈 집",
+      "questionSeconds": 35,
+      "answerSeconds": 25,
+      "movie": "몬스터 하우스",
+      "funFact": "스티븐 스필버그와 로버트 저메키스가 제작했고, 배우들은 모션 캡처 슈트를 입고 연기했어요.",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요."
+      ]
+    },
+    {
+      "id": "q43",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "비틀쥬스 비틀쥬스에서 리디아 디츠가 진행하는 TV 쇼는 무엇에 관한 것일까요?",
+      "options": [
+        "요리",
+        "유령",
+        "강아지 미용",
+        "골동품"
+      ],
+      "answer": 1,
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "비틀쥬스 비틀쥬스",
+      "funFact": "그녀의 쇼 이름은 고스트 하우스예요. 위노나 라이더는 1988년에 처음 리디아를 연기했어요."
+    },
+    {
+      "id": "q44",
+      "type": "mystery_star",
+      "name": "앤 해서웨이",
+      "clues": [
+        "마녀를 잡아라에서 대마녀를 연기해요.",
+        "리오에서 파란 마코앵무 쥬얼의 목소리를 연기해요.",
+        "프린세스 다이어리의 미아예요."
+      ],
+      "reveal": "프린세스 미아와 대마녀를 연기하고, 리오에서 쥬얼의 목소리를 맡았어요.",
+      "portrait": {
+        "silhouette": "../media/anne-hathaway-silhouette-b42e2331ae1e052f.webp",
+        "cutout": "../media/anne-hathaway-cutout-a2fc732250cb93f4.webp",
+        "original": "../media/anne-hathaway-photo-ce73f955d86f90d4.webp",
+        "credit": "Photo: Harald Krichel, CC BY-SA 3.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.5,
+          "y": 0.24
+        }
+      },
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Harald Krichel, CC BY-SA 3.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Anne_Hathaway-68408_(cropped).jpg",
+        "CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "마녀를 잡아라",
+      "questionSeconds": 35,
+      "answerSeconds": 25,
+      "funFact": "팀 버튼의 이상한 나라의 앨리스에서는 하얀 여왕도 연기했어요."
+    },
+    {
+      "id": "q45",
+      "type": "multiple_choice",
+      "round": "where_in_the_world",
+      "prompt": "몬스터 호텔은 트란실바니아에 숨어 있어요. 트란실바니아는 어느 나라에 있는 실제 지역일까요?",
+      "options": [
+        "그리스",
+        "독일",
+        "러시아",
+        "루마니아"
+      ],
+      "answer": 3,
+      "image": "../media/med-castle-c5dee3271709ce9a.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Ryanjoejohnmccleary, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "몬스터 호텔",
+      "funFact": "트란실바니아에는 관광객들이 드라큘라 성이라고 즐겨 부르는 브란 성이 있어요."
+    },
+    {
+      "id": "q46",
+      "type": "emoji",
+      "emoji": "🧀🐶🐰🌕",
+      "images": [
+        "../media/twemoji-1f9c0-1d5cc5d381811dba.png",
+        "../media/twemoji-1f436-2b1e1f93e2c1ba6f.png",
+        "../media/twemoji-1f430-07d4ebe2dd42de43.png",
+        "../media/twemoji-1f315-9ce0513109099fc4.png"
+      ],
+      "answer": "월레스와 그로밋: 거대 토끼의 저주",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "월레스와 그로밋: 거대 토끼의 저주",
+      "funFact": "월레스가 가장 좋아하는 치즈는 웬슬리데일이고, 그 덕분에 진짜 웬슬리데일 치즈 판매량이 크게 늘었어요."
+    },
+    {
+      "id": "q47",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "몬스터 대학교에서 마이크와 설리가 속한 어설픈 동아리의 이름은 무엇일까요?",
+      "options": [
+        "로어 오메가 로어",
+        "에타 히스 히스",
+        "우즈마 카파",
+        "조스 세타 카이"
+      ],
+      "answer": 2,
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "몬스터 대학교",
+      "funFact": "우즈마 카파의 머리글자는 OK이고, 팀의 구호는 “우리는 OK!”예요."
+    },
+    {
+      "id": "q48",
+      "type": "true_false",
+      "statement": "몬스터 호텔 2에서 메이비스와 조니의 어린 아들 이름은 데니스예요.",
+      "answer": true,
+      "questionSeconds": 20,
+      "answerSeconds": 20,
+      "image": "../media/med-castle-c5dee3271709ce9a.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Ryanjoejohnmccleary, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "몬스터 호텔 2",
+      "funFact": "드락은 아이를 데니스비치라고 부르며, 손자에게 송곳니가 나기를 계속 바라요."
+    },
+    {
+      "id": "q49",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "해리 포터에서 그리핀도르 기숙사의 유령은 누구일까요?",
+      "options": [
+        "거의 목 없는 닉",
+        "피투성이 남작",
+        "뚱보 수사",
+        "우는 머틀"
+      ],
+      "answer": 0,
+      "image": "../media/med-castle-c5dee3271709ce9a.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Ryanjoejohnmccleary, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "해리 포터와 마법사의 돌",
+      "funFact": "그의 본명은 니컬러스 드 밈지 포핑턴 경이고, 존 클리즈가 연기해요."
+    },
+    {
+      "id": "q50",
+      "type": "mystery_star",
+      "name": "마이클 키턴",
+      "clues": [
+        "카에서 초록색 레이서 칙 힉스예요.",
+        "토이 스토리 3에서 켄의 목소리예요.",
+        "1989년에는 배트맨이었어요."
+      ],
+      "reveal": "배트맨과 비틀쥬스를 연기하고, 토이 스토리 3에서 켄의 목소리를 맡았어요.",
+      "portrait": {
+        "silhouette": "../media/michael-keaton-silhouette-6b4f2a6163121845.webp",
+        "cutout": "../media/michael-keaton-cutout-d4b8fa12d1408e9f.webp",
+        "original": "../media/michael-keaton-photo-a6826fa06ebba280.webp",
+        "credit": "Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.54,
+          "y": 0.25
+        }
+      },
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Michael_Keaton-63916_(cropped).jpg",
+        "CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "비틀쥬스",
+      "questionSeconds": 35,
+      "answerSeconds": 25,
+      "funFact": "2024년 속편에서 비틀쥬스로 돌아왔어요. 첫 영화가 나온 지 36년 만이에요."
+    },
+    {
+      "id": "q51",
+      "type": "multiple_choice",
+      "round": "who_said_it",
+      "prompt": "조인크스!",
+      "options": [
+        "프레드",
+        "섀기",
+        "벨마",
+        "대프니"
+      ],
+      "answer": 1,
+      "image": "../media/med-dog-fb2d97935a5924d2.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: CONTRERAS Roberto, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "스쿠비 두",
+      "funFact": "벨마의 말버릇은 “진키스!”이고, 대프니의 말버릇은 “지퍼스!”예요."
+    },
+    {
+      "id": "q52",
+      "type": "finish_the_line",
+      "line": "평범한 건 정말 ____.",
+      "answer": "과대평가됐단다",
+      "fullLine": "평범한 건 정말 과대평가됐단다.",
+      "speaker": "애기 할머니",
+      "image": "../media/med-pumpkin-4f33084f82f7a2a2.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: NewFearOC, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "핼러윈타운",
+      "funFact": "애기 할머니 역은 데비 레이놀즈가 맡았어요. 유명한 영화배우이고, 레이아 공주를 연기한 캐리 피셔의 엄마이기도 해요."
+    },
+    {
+      "id": "q53",
+      "type": "multiple_choice",
+      "round": "standard",
+      "prompt": "구스범스(2015)에서 장난꾸러기 복화술 인형의 이름은 무엇일까요?",
+      "options": [
+        "우디",
+        "피노키오",
+        "슬래피",
+        "노비"
+      ],
+      "answer": 2,
+      "image": "../media/med-lantern-42dc3b0ec990e8e7.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "구스범스",
+      "funFact": "슬래피는 1993년에 나온 책 “Night of the Living Dummy”에 처음 등장했어요."
+    },
+    {
+      "id": "q54",
+      "type": "emoji",
+      "emoji": "👻🚫🚗🗽",
+      "images": [
+        "../media/twemoji-1f47b-adae0465b4d887c4.png",
+        "../media/twemoji-1f6ab-49611651d019bd1d.png",
+        "../media/twemoji-1f697-920b9815d8b0c138.png",
+        "../media/twemoji-1f5fd-47a484c9c8df52ae.png"
+      ],
+      "answer": "고스트버스터즈",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "고스트버스터즈",
+      "funFact": "고스트버스터즈의 자동차는 1959년식 캐딜락 구급차이고, 별명은 엑토-1이에요."
+    },
+    {
+      "id": "q55",
+      "type": "mixed_up_title",
+      "title": "유령 신부",
+      "hint": "팀 버튼이 만든, 소심한 신랑과 되살아난 아내",
+      "questionSeconds": 35,
+      "answerSeconds": 25,
+      "movie": "유령 신부",
+      "funFact": "에밀리의 목소리는 헬레나 본햄 카터가 맡았어요. 영화 전체가 인형으로 만든 스톱모션이에요.",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요."
+      ]
+    },
+    {
+      "id": "q56",
+      "type": "mystery_star",
+      "name": "베트 미들러",
+      "clues": [
+        "Cats & Dogs 2에서 키티 갤로어의 목소리를 연기해요.",
+        "올리버와 친구들에서 조젯의 목소리를 연기해요.",
+        "호커스 포커스에서 대장 노릇을 하는 샌더슨 자매 위니프레드예요."
+      ],
+      "reveal": "호커스 포커스에서 위니프레드 샌더슨을 연기해요.",
+      "portrait": {
+        "silhouette": "../media/bette-midler-silhouette-0f7f8c5a00468aaa.webp",
+        "cutout": "../media/bette-midler-cutout-6499dec347876e31.webp",
+        "original": "../media/bette-midler-photo-723a553e00e69e0d.webp",
+        "credit": "Photo: Shawn Miller / Library of Congress (Library of Congress Life), CC0 1.0, via Wikimedia Commons",
+        "focus": {
+          "x": 0.48,
+          "y": 0.25
+        }
+      },
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Shawn Miller / Library of Congress (Library of Congress Life), CC0 1.0, via Wikimedia Commons",
+        "Source: https://commons.wikimedia.org/wiki/File:Bette_Midler_2021_Kennedy_Center_Honors_(cropped).jpg",
+        "CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/",
+        "Photo resized and converted to WebP. Cropped cut-out and silhouette share the source licence."
+      ],
+      "movie": "호커스 포커스",
+      "questionSeconds": 35,
+      "answerSeconds": 25,
+      "funFact": "호커스 포커스에서는 “I Put a Spell on You”를, 속편에서는 “One Way or Another”를 불러요."
+    },
+    {
+      "id": "q57",
+      "type": "true_false",
+      "statement": "찰리 브라운의 위대한 호박에서 라이너스는 밤새 옥수수밭에서 기다려요.",
+      "answer": false,
+      "questionSeconds": 20,
+      "answerSeconds": 20,
+      "image": "../media/med-pumpkin-4f33084f82f7a2a2.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: NewFearOC, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "찰리 브라운의 위대한 호박",
+      "funFact": "라이너스는 호박밭에서 기다려요. 그리고 호박은 엄밀히 따지면 채소가 아니라 과일이에요!"
+    },
+    {
+      "id": "q58",
+      "type": "finish_the_line",
+      "line": "내가 널 잡고 말 거야, 예쁜이, 네 작은 ____도 같이!",
+      "answer": "강아지",
+      "fullLine": "내가 널 잡고 말 거야, 예쁜이, 네 작은 강아지도 같이!",
+      "speaker": "사악한 마녀",
+      "image": "../media/med-forest-tree-1710bfc8f7bffc23.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: Kuhnmi, CC BY-SA 4.0, via Wikimedia Commons"
+      ],
+      "movie": "오즈의 마법사",
+      "funFact": "토토 역은 테리라는 케언 테리어가 맡았고, 출연료가 일부 사람 배우보다 더 많았어요."
+    },
+    {
+      "id": "q59",
+      "type": "emoji",
+      "emoji": "🧹🐱🐶🐸🐉",
+      "images": [
+        "../media/twemoji-1f9f9-e95222828c33964f.png",
+        "../media/twemoji-1f431-b002e1b3dea91f98.png",
+        "../media/twemoji-1f436-2b1e1f93e2c1ba6f.png",
+        "../media/twemoji-1f438-fcc57f4de67eb5ff.png",
+        "../media/twemoji-1f409-d5d0c8349a69f202.png"
+      ],
+      "answer": "룸 온 더 브룸",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Twemoji by Twitter, Inc. and other contributors. CC BY 4.0. Rendered from SVG. https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "movie": "룸 온 더 브룸",
+      "funFact": "마녀의 목소리는 질리언 앤더슨이 맡았고, 이 영화는 2014년 아카데미상 후보에 올랐어요."
+    },
+    {
+      "id": "q60",
+      "type": "finish_the_line",
+      "line": "이것이 핼러윈, 이것이 ____!",
+      "answer": "핼러윈",
+      "fullLine": "이것이 핼러윈, 이것이 핼러윈!",
+      "speaker": "핼러윈 마을",
+      "image": "../media/med-pumpkin-4f33084f82f7a2a2.webp",
+      "credits": [
+        "가족 무비 나이트 덱에서 가져온 문제예요.",
+        "Photo: NewFearOC, CC BY 4.0, via Wikimedia Commons"
+      ],
+      "movie": "크리스마스 악몽",
+      "funFact": "잭의 노래 목소리는 작곡가 대니 엘프먼이고, 대사는 크리스 새런던이 맡았어요."
+    }
+  ]
+}

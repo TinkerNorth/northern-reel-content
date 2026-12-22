@@ -1,0 +1,2354 @@
+{
+  "language": "ko",
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "movie": "E.T. the Extra-Terrestrial",
+      "en": "In E.T., what candy does Elliott use to lure E.T. into his house?",
+      "fields": {
+        "prompt": "E.T.에서 엘리엇은 E.T.를 집 안으로 꾀어내려고 어떤 캔디를 사용할까요?",
+        "options": [
+          "팝콘",
+          "젤리빈",
+          "리세스 피시스",
+          "초콜릿 칩"
+        ],
+        "funFact": "M&M's는 영화 출연을 거절했고, 그래서 대신 리세스 피시스가 그 역할을 맡게 됐어요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Moana",
+      "en": "Dwayne Johnson",
+      "fields": {
+        "name": "드웨인 존슨",
+        "clues": [
+          "슈퍼 능력을 가진 개 크립토의 목소리를 맡았어요.",
+          "쥬만지 비디오 게임 속에서 활약하는 영웅이에요.",
+          "모아나에서 반신반인 마우이의 목소리를 맡았어요."
+        ],
+        "reveal": "모아나와 모아나 2에서 마우이의 목소리를 맡았어요.",
+        "funFact": "마우이는 모아나 2에서 “유어 웰컴”과 “캔 아이 겟 어 치 후?”를 불러요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Inside Out 2",
+      "en": "In Inside Out 2, what sport is Riley trying out for at camp?",
+      "fields": {
+        "prompt": "인사이드 아웃 2에서 라일리는 캠프에서 어떤 운동 선발전에 도전할까요?",
+        "options": [
+          "축구",
+          "하키",
+          "체조",
+          "농구"
+        ],
+        "funFact": "인사이드 아웃 2에는 새 감정 네 가지가 더 나와요: 불안이, 부럽이, 당황이, 따분이예요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "Home Alone",
+      "en": "🏠🎄🍕😱",
+      "fields": {
+        "answer": "나 홀로 집에",
+        "funFact": "케빈은 “나 혼자 먹을 맛있는 치즈 피자”를 주문해서 혼자 다 먹어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Paddington 2",
+      "en": "In Paddington 2, what gift does Paddington save up to buy for Aunt Lucy?",
+      "fields": {
+        "prompt": "패딩턴 2에서 패딩턴은 루시 이모에게 선물하려고 무엇을 사려고 돈을 모을까요?",
+        "options": [
+          "빨간 비 모자",
+          "마멀레이드 한 병",
+          "팝업북",
+          "기차표"
+        ],
+        "funFact": "감옥에서 패딩턴은 마멀레이드 샌드위치로 심술궂은 요리사 낙클스 맥긴티의 마음을 얻어요."
+      }
+    },
+    {
+      "type": "true_false",
+      "movie": "Sonic the Hedgehog 3",
+      "en": "In Sonic the Hedgehog 3, Shadow the Hedgehog is voiced by Keanu Reeves.",
+      "fields": {
+        "statement": "수퍼 소닉 3에서 섀도우 더 헤지혹의 목소리는 키아누 리브스가 맡았어요.",
+        "funFact": "섀도우는 2001년 게임 소닉 어드벤처 2에서 처음 나왔어요. 영화보다 23년이나 앞선 거예요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "The Goonies",
+      "en": "In The Goonies, what are the kids hunting for under their town?",
+      "fields": {
+        "prompt": "구니스에서 아이들은 마을 아래에서 무엇을 찾고 있을까요?",
+        "options": [
+          "타임머신",
+          "해적의 보물",
+          "공룡 뼈",
+          "잃어버린 강아지"
+        ],
+        "funFact": "그 보물의 주인은 이름이 아주 멋진 해적, 애꾸눈 윌리였어요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Toy Story",
+      "en": "Tom Hanks",
+      "fields": {
+        "name": "톰 행크스",
+        "clues": [
+          "디즈니 영화 피노키오에서 제페토 할아버지를 연기했어요.",
+          "폴라 익스프레스의 차장이에요.",
+          "카우보이 우디의 목소리를 맡았어요."
+        ],
+        "reveal": "토이 스토리 시리즈에서 우디의 목소리를 맡았어요.",
+        "funFact": "1995년 토이 스토리에서 처음으로 우디의 목소리를 맡았어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Snow White and the Seven Dwarfs",
+      "en": "Which of these is not one of Snow White's seven dwarfs?",
+      "fields": {
+        "prompt": "다음 중 백설공주의 일곱 난쟁이가 아닌 이름은 무엇일까요?",
+        "options": [
+          "재채기쟁이",
+          "수줍음쟁이",
+          "투덜이",
+          "게으름뱅이"
+        ],
+        "funFact": "일곱 난쟁이는 박사, 투덜이, 행복이, 잠꾸러기, 수줍음쟁이, 재채기쟁이, 바보예요."
+      }
+    },
+    {
+      "type": "finish_the_line",
+      "movie": "Shrek",
+      "en": "Ogres are like ____.",
+      "fields": {
+        "line": "오거는 ____ 같아.",
+        "answer": "양파",
+        "fullLine": "오거는 양파 같아.",
+        "speaker": "슈렉",
+        "funFact": "슈렉은 오거에게도 양파처럼 겹겹의 속마음이 있다는 뜻으로 말해요. 동키는 “다들 케이크를 좋아하잖아!”라며 케이크라고 할걸 그랬다고 아쉬워해요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Harry Potter and the Sorcerer's Stone",
+      "en": "In Harry Potter, what is the name of Harry's pet owl?",
+      "fields": {
+        "prompt": "해리 포터에서 해리의 반려 올빼미 이름은 무엇일까요?",
+        "options": [
+          "에롤",
+          "크룩생크",
+          "폭스",
+          "헤드위그"
+        ],
+        "funFact": "헤드위그는 흰올빼미이고, 실제 올빼미 여러 마리가 이 역할을 나눠 맡았어요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "Up",
+      "en": "🎈🎈🏠🐶🦜",
+      "fields": {
+        "answer": "업",
+        "funFact": "알록달록한 커다란 새 케빈은 사실 암컷이에요. 새끼들을 지키는 엄마 새랍니다."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Lilo & Stitch",
+      "en": "Where in the world does Lilo & Stitch take place?",
+      "fields": {
+        "prompt": "릴로 & 스티치의 이야기는 세계 어디에서 펼쳐질까요?",
+        "options": [
+          "플로리다",
+          "하와이",
+          "자메이카",
+          "피지"
+        ],
+        "funFact": "릴로는 카우아이 섬에 살고, 2025년 실사 영화도 바로 그곳에서 촬영했어요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Kung Fu Panda",
+      "en": "Jack Black",
+      "fields": {
+        "name": "잭 블랙",
+        "clues": [
+          "마인크래프트 무비에서 스티브를 맡았어요.",
+          "쿠파의 목소리를 맡아 “피치스”를 불러요.",
+          "쿵푸팬더 포의 목소리를 맡았어요."
+        ],
+        "reveal": "쿵푸팬더에서 포의 목소리를 맡았어요.",
+        "funFact": "“스티브의 용암 치킨”은 34초밖에 안 되는데, 차트에 오른 노래 중 가장 짧아요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Mary Poppins",
+      "en": "How does Mary Poppins arrive at the Banks family's house?",
+      "fields": {
+        "prompt": "메리 포핀스는 어떻게 뱅크스 가족의 집에 도착할까요?",
+        "options": [
+          "하늘을 나는 우산을 타고",
+          "빗자루를 타고",
+          "열기구를 타고",
+          "굴뚝을 통해"
+        ],
+        "funFact": "줄리 앤드루스는 첫 영화 출연작으로 아카데미 여우주연상을 받았어요."
+      }
+    },
+    {
+      "type": "true_false",
+      "movie": "Spider-Man: Into the Spider-Verse",
+      "en": "In Spider-Man: Into the Spider-Verse, one of the Spider-heroes is a cartoon pig.",
+      "fields": {
+        "statement": "스파이더맨: 뉴 유니버스에 나오는 스파이더 히어로 중 한 명은 만화 속 돼지예요.",
+        "funFact": "스파이더 햄, 본명 피터 포커는 방사능 돼지에게 물린 거미였어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Finding Nemo",
+      "en": "Just keep swimming, just keep swimming!",
+      "fields": {
+        "prompt": "“계속 헤엄쳐, 계속 헤엄쳐!”",
+        "options": [
+          "도리",
+          "니모",
+          "말린",
+          "크러쉬"
+        ],
+        "funFact": "도리는 말린을 끌고 가면서 이 노래를 불러요. 목소리는 엘런 디제너러스가 맡았어요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "The Super Mario Bros. Movie",
+      "en": "🍄🔧🏰🐢",
+      "fields": {
+        "answer": "더 슈퍼 마리오 브라더스 무비",
+        "funFact": "영화에서 마리오와 루이지는 브루클린에서 막 문을 연 배관 사업을 운영해요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "How to Train Your Dragon",
+      "en": "In How to Train Your Dragon, what kind of dragon is Toothless?",
+      "fields": {
+        "prompt": "드래곤 길들이기에서 투슬리스는 어떤 종류의 드래곤일까요?",
+        "options": [
+          "나이트 퓨리",
+          "데들리 나더",
+          "그론클",
+          "몬스트러스 나이트메어"
+        ],
+        "funFact": "2025년에는 실사판 드래곤 길들이기가 극장에 날아왔어요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Spider-Man: Homecoming",
+      "en": "Zendaya",
+      "fields": {
+        "name": "젠데이아",
+        "clues": [
+          "새로 나온 스페이스 잼에서 롤라 버니를 맡았어요.",
+          "디즈니 채널 셰이크 잇 업에 출연했어요.",
+          "스파이더맨 영화에서 MJ를 연기해요."
+        ],
+        "reveal": "스파이더맨 영화에서 MJ를 연기해요.",
+        "funFact": "셰이크 잇 업으로 디즈니 채널 스타가 됐을 때 겨우 14세였어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Night at the Museum",
+      "en": "In Night at the Museum, what makes the exhibits come alive every night?",
+      "fields": {
+        "prompt": "박물관이 살아있다에서 매일 밤 전시물이 살아나는 이유는 무엇일까요?",
+        "options": [
+          "마법의 황금 석판",
+          "보름달",
+          "마법사의 주문",
+          "비밀 물약"
+        ],
+        "funFact": "래리의 작은 카우보이 친구 제데디아는 오언 윌슨이 연기해요."
+      }
+    },
+    {
+      "type": "mixed_up_title",
+      "movie": "WRECK IT RALPH",
+      "en": "WRECK IT RALPH",
+      "fields": {
+        "title": "주먹왕 랄프",
+        "hint": "영웅이 되고 싶은 비디오 게임 속 악당",
+        "funFact": "바넬로피가 사는 사탕 레이싱 게임 슈거 러시는 이 영화를 위해 새로 만든 게임이에요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Ghostbusters",
+      "en": "In Ghostbusters, what do the team wear on their backs to catch ghosts?",
+      "fields": {
+        "prompt": "고스트버스터즈에서 팀은 유령을 잡으려고 등에 무엇을 메고 있을까요?",
+        "options": [
+          "제트팩",
+          "청소기 봉투",
+          "나비채",
+          "프로톤 팩"
+        ],
+        "funFact": "고스트버스터즈의 소방서 본부는 뉴욕에 실제로 있는 소방서예요."
+      }
+    },
+    {
+      "type": "finish_the_line",
+      "movie": "Frozen",
+      "en": "Do you want to build a ____?",
+      "fields": {
+        "line": "같이 ____ 만들래?",
+        "answer": "눈사람",
+        "fullLine": "같이 눈사람 만들래?",
+        "speaker": "안나",
+        "funFact": "안나는 세월이 흐르는 동안 엘사의 닫힌 방문 앞에서 이 노래를 부르지만 대답을 듣지 못해요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Kung Fu Panda",
+      "en": "Which of these is not a member of the Furious Five in Kung Fu Panda?",
+      "fields": {
+        "prompt": "쿵푸팬더에서 다음 중 무적의 5인방이 아닌 사람은 누구일까요?",
+        "options": [
+          "타이그리스",
+          "맨티스",
+          "시푸 사부",
+          "바이퍼"
+        ],
+        "funFact": "시푸 사부는 5인방의 스승이에요. 5인방은 타이그리스, 몽키, 맨티스, 바이퍼, 크레인이에요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Harry Potter and the Sorcerer's Stone",
+      "en": "Emma Watson",
+      "fields": {
+        "name": "엠마 왓슨",
+        "clues": [
+          "데스페로에서 피 공주의 목소리를 맡았어요.",
+          "미녀와 야수에서 벨을 연기했어요.",
+          "“레비오우사지, 레비오사가 아냐!”라고 외치는 마녀예요."
+        ],
+        "reveal": "해리 포터 영화에서 헤르미온느 그레인저를 연기해요.",
+        "funFact": "헤르미온느 역에 캐스팅됐을 때 겨우 아홉 살이었어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Wicked",
+      "en": "In Wicked, what color is Elphaba's skin?",
+      "fields": {
+        "prompt": "위키드에서 엘파바의 피부는 무슨 색일까요?",
+        "options": [
+          "보라색",
+          "초록색",
+          "은색",
+          "밝은 파란색"
+        ],
+        "funFact": "위키드는 오즈의 마법사의 프리퀄이에요. 도로시가 오즈에 오기 전의 이야기죠."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "Willy Wonka & the Chocolate Factory",
+      "en": "🍫🎫🎩🏭",
+      "fields": {
+        "answer": "윌리 웡카와 초콜릿 공장",
+        "funFact": "전 세계의 웡카 초콜릿 바에는 황금 티켓이 단 다섯 장만 숨겨져 있어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Finding Nemo",
+      "en": "In Finding Nemo, which city is Nemo taken to after he is caught?",
+      "fields": {
+        "prompt": "니모를 찾아서에서 니모는 붙잡힌 뒤 어느 도시로 끌려갈까요?",
+        "options": [
+          "도쿄",
+          "리우데자네이루",
+          "시드니",
+          "로스앤젤레스"
+        ],
+        "funFact": "다이버의 물안경에는 “P. 셔먼, 시드니 월러비 웨이 42번지”라고 적혀 있어요."
+      }
+    },
+    {
+      "type": "true_false",
+      "movie": "The Lion King",
+      "en": "In The Lion King, Timon is a warthog and Pumbaa is a meerkat.",
+      "fields": {
+        "statement": "라이온 킹에서 티몬은 혹멧돼지이고 품바는 미어캣이에요.",
+        "funFact": "슬쩍 바꿔 놨네요! 티몬이 미어캣이고, 품바가 방귀를 잘 뀌는 덩치 큰 혹멧돼지예요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "The Wizard of Oz",
+      "en": "In The Wizard of Oz, what color are Dorothy's magic slippers?",
+      "fields": {
+        "prompt": "오즈의 마법사에서 도로시의 마법 구두는 무슨 색일까요?",
+        "options": [
+          "루비색 빨강",
+          "은색",
+          "에메랄드 초록",
+          "반짝이는 금색"
+        ],
+        "funFact": "원작 책에서는 은색이었어요. 컬러 영화에서는 빨간색이 더 눈에 띄었거든요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "The Super Mario Bros. Movie",
+      "en": "Chris Pratt",
+      "fields": {
+        "name": "크리스 프랫",
+        "clues": [
+          "라자냐를 좋아하는 고양이 가필드의 목소리를 맡았어요.",
+          "레고 무비의 에밋이에요.",
+          "마리오 영화에서 마리오의 목소리를 맡았어요."
+        ],
+        "reveal": "마리오와 가필드의 목소리를 맡았어요.",
+        "funFact": "연기를 하기 전에는 하와이의 새우 식당에서 웨이터로 일했어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "The Wild Robot",
+      "en": "In The Wild Robot, what baby animal does the robot Roz raise as her own?",
+      "fields": {
+        "prompt": "와일드 로봇에서 로봇 로즈가 자기 아이처럼 키우는 아기 동물은 무엇일까요?",
+        "options": [
+          "새끼 여우",
+          "새끼 곰",
+          "새끼 수달",
+          "새끼 거위"
+        ],
+        "funFact": "로즈는 새끼 거위에게 브라이트빌이라는 이름을 지어 주고, 겨울이 오기 전에 남쪽으로 날아가는 법을 가르쳐야 해요."
+      }
+    },
+    {
+      "type": "finish_the_line",
+      "movie": "E.T. the Extra-Terrestrial",
+      "en": "E.T. phone ____.",
+      "fields": {
+        "line": "E.T. 집에 ____.",
+        "answer": "전화",
+        "fullLine": "E.T. 집에 전화.",
+        "speaker": "E.T.",
+        "funFact": "작은 거티를 연기한 드류 배리모어는 영화를 찍을 때 겨우 여섯 살이었어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Moana 2",
+      "en": "In Moana 2, what is the name of Moana's little sister?",
+      "fields": {
+        "prompt": "모아나 2에서 모아나의 여동생 이름은 무엇일까요?",
+        "options": [
+          "탈라",
+          "시나",
+          "시메아",
+          "마탕이"
+        ],
+        "funFact": "모아나 2는 원래 디즈니+ TV 시리즈로 시작했다가 큰 극장 영화가 됐어요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "Zootopia",
+      "en": "🐰🦊🚓🦥",
+      "fields": {
+        "answer": "주토피아",
+        "funFact": "차량 등록소에서 일하는 엄청 느린 나무늘보 플래시는 알고 보니 속도를 즐기는 거리 레이서예요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Star Wars",
+      "en": "Do. Or do not. There is no try.",
+      "fields": {
+        "prompt": "“하거나, 하지 않거나. 해 본다는 건 없다.”",
+        "options": [
+          "다스 베이더",
+          "츄바카",
+          "요다",
+          "R2-D2"
+        ],
+        "funFact": "요다는 제국의 역습에서 다고바의 늪지대에서 루크를 가르치며 이 말을 해요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Sonic the Hedgehog",
+      "en": "Jim Carrey",
+      "fields": {
+        "name": "짐 캐리",
+        "clues": [
+          "코끼리 호튼의 목소리를 맡았어요.",
+          "크리스마스를 훔친 초록색 심술쟁이예요.",
+          "수퍼 소닉 영화에서 닥터 로보트닉이에요."
+        ],
+        "reveal": "그린치와 소닉의 닥터 로보트닉을 연기해요.",
+        "funFact": "그린치 의상은 초록색으로 염색한 따가운 야크 털로 만들었고, 분장에는 하루에 몇 시간씩 걸렸어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "The Karate Kid",
+      "en": "In The Karate Kid, what chore does Mr. Miyagi make Daniel repeat?",
+      "fields": {
+        "prompt": "베스트 키드에서 미야기 선생님은 다니엘에게 어떤 허드렛일을 계속 반복시킬까요?",
+        "options": [
+          "잔디 깎기",
+          "강아지 산책시키기",
+          "창문 닦기",
+          "차에 왁스 칠하기"
+        ],
+        "funFact": "팻 모리타는 미야기 선생님 역으로 아카데미상 후보에 올랐어요."
+      }
+    },
+    {
+      "type": "true_false",
+      "movie": "Shrek",
+      "en": "Shrek lives in a grand castle at the top of a hill.",
+      "fields": {
+        "statement": "슈렉은 언덕 꼭대기의 으리으리한 성에 살아요.",
+        "funFact": "슈렉은 진흙투성이 늪을 사랑해요. 동화 속 생물들이 몰려와 늪을 망쳐 놓기 전까지는요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Encanto",
+      "en": "Which of these is not a member of the Madrigal family in Encanto?",
+      "fields": {
+        "prompt": "엔칸토: 마법의 세계에서 다음 중 마드리갈 가족이 아닌 사람은 누구일까요?",
+        "options": [
+          "미겔",
+          "루이사",
+          "이사벨라",
+          "안토니오"
+        ],
+        "funFact": "미겔은 다른 영화, 픽사의 코코에서 기타를 치는 주인공이에요."
+      }
+    },
+    {
+      "type": "mixed_up_title",
+      "movie": "THE INCREDIBLES",
+      "en": "THE INCREDIBLES",
+      "fields": {
+        "title": "인크레더블",
+        "hint": "똑같은 빨간 슈트를 입은 초능력 가족",
+        "funFact": "인크레더블 2에서는 엘라스티걸이 히어로 일을 맡고, 밥은 아기 잭잭과 집에 남아요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Honey, I Shrunk the Kids",
+      "en": "In Honey, I Shrunk the Kids, what shrinks the kids by accident?",
+      "fields": {
+        "prompt": "애들이 줄었어요에서 아이들이 실수로 작아진 이유는 무엇일까요?",
+        "options": [
+          "아빠의 축소 광선",
+          "마법 물약",
+          "번개",
+          "청소기"
+        ],
+        "funFact": "작아진 아이들은 ‘앤티’라고 이름 붙인 다정한 개미를 타고 마당을 가로질러요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Aladdin",
+      "en": "Will Smith",
+      "fields": {
+        "name": "윌 스미스",
+        "clues": [
+          "비둘기로 변한 스파이의 목소리를 맡았어요.",
+          "샤크에서 물고기 오스카예요.",
+          "2019년 알라딘에서 파란 지니예요."
+        ],
+        "reveal": "2019년 실사 영화 알라딘에서 지니를 연기해요.",
+        "funFact": "지니로서 “프렌드 라이크 미”를 랩으로 부르고, 맨 인 블랙 주제가도 불렀어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Madagascar",
+      "en": "In Madagascar, which city's zoo do the animals live in before their adventure?",
+      "fields": {
+        "prompt": "마다가스카에서 동물들은 모험을 떠나기 전 어느 도시의 동물원에 살까요?",
+        "options": [
+          "런던",
+          "파리",
+          "시드니",
+          "뉴욕"
+        ],
+        "funFact": "그들의 집은 맨해튼 한가운데에 있는 실제 센트럴 파크 동물원이에요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "A Minecraft Movie",
+      "en": "⛏️🧱🟩🐷",
+      "fields": {
+        "answer": "마인크래프트 무비",
+        "funFact": "마인크래프트 무비는 멀리 뉴질랜드에서 촬영했어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Star Wars",
+      "en": "In Star Wars, what is the name of Han Solo's fast, beat-up spaceship?",
+      "fields": {
+        "prompt": "스타워즈에서 한 솔로의 빠르고 낡은 우주선 이름은 무엇일까요?",
+        "options": [
+          "X윙 전투기",
+          "밀레니엄 팰콘",
+          "스타 디스트로이어",
+          "스피더 바이크"
+        ],
+        "funFact": "한은 자기 우주선이 케셀 런을 12파섹도 안 되는 거리로 주파했다고 자랑해요."
+      }
+    },
+    {
+      "type": "true_false",
+      "movie": "Cars",
+      "en": "In Cars, Lightning McQueen's best friend Mater is a fire truck.",
+      "fields": {
+        "statement": "카에서 라이트닝 맥퀸의 단짝 메이터는 소방차예요.",
+        "funFact": "메이터는 녹슨 견인차예요. 소심하고 눈물이 많은 소방차는 레드예요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Elf",
+      "en": "In Elf, what does Buddy pour all over his spaghetti?",
+      "fields": {
+        "prompt": "엘프에서 버디는 스파게티 위에 무엇을 잔뜩 부을까요?",
+        "options": [
+          "케첩",
+          "메이플 시럽",
+          "핫소스",
+          "그레이비"
+        ],
+        "funFact": "버디는 엘프에게 네 가지 식품군이 있다고 말해요: 사탕, 지팡이 사탕, 캔디 콘, 시럽이에요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Despicable Me",
+      "en": "Steve Carell",
+      "fields": {
+        "name": "스티브 카렐",
+        "clues": [
+          "후빌의 시장 목소리를 맡았어요.",
+          "헷지에서 다람쥐 해미의 목소리를 맡았어요.",
+          "슈퍼 배드에서 그루의 목소리를 맡았어요."
+        ],
+        "reveal": "슈퍼 배드에서 그루의 목소리를 맡아요.",
+        "funFact": "슈퍼 배드 네 편과 미니언즈 2까지, 그루의 목소리는 모두 이 배우가 맡았어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Lilo & Stitch",
+      "en": "Ohana means family. Family means nobody gets left behind.",
+      "fields": {
+        "prompt": "“오하나는 가족이라는 뜻이야. 가족은 아무도 뒤에 홀로 남겨 두지 않는다는 뜻이지.”",
+        "options": [
+          "나니",
+          "릴로",
+          "점바",
+          "플리클리"
+        ],
+        "funFact": "“오하나”는 정말로 가족을 뜻하는 하와이어예요. 스티치도 나중에 이 말을 따라 해요."
+      }
+    },
+    {
+      "type": "finish_the_line",
+      "movie": "The Lion King",
+      "en": "Hakuna ____!",
+      "fields": {
+        "line": "하쿠나 ____!",
+        "answer": "마타타",
+        "fullLine": "하쿠나 마타타!",
+        "speaker": "티몬 & 품바",
+        "funFact": "“하쿠나 마타타”는 진짜 스와힐리어이고, 정말로 ‘걱정 마’라는 뜻이에요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "The Princess Bride",
+      "en": "In The Princess Bride, what does Westley mean by 'As you wish'?",
+      "fields": {
+        "prompt": "프린세스 브라이드에서 웨슬리가 “원하시는 대로”라고 말할 때 진짜 뜻은 무엇일까요?",
+        "options": [
+          "안녕, 잘 가요",
+          "조심해요!",
+          "사랑해요",
+          "나를 따라와요"
+        ],
+        "funFact": "이야기 전체는 할아버지가 손자에게 소리 내어 읽어 주는 책이에요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "Cars",
+      "en": "🏎️⚡🛞🌵",
+      "fields": {
+        "answer": "카",
+        "funFact": "라이트닝 맥퀸의 유행어는 “카-차우!”이고, 메이터의 유행어는 “대드-검!”이에요."
+      }
+    },
+    {
+      "type": "mixed_up_title",
+      "movie": "MONSTERS INC",
+      "en": "MONSTERS INC",
+      "fields": {
+        "title": "몬스터 주식회사",
+        "hint": "털북숭이 친구 둘이 부라는 어린 여자아이를 몰래 집에 데려다 줘요",
+        "funFact": "설리의 본명은 제임스 P. 설리번이고, 가장 친한 친구 마이크 와조스키는 눈이 하나뿐이에요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Raya and the Last Dragon",
+      "en": "Awkwafina",
+      "fields": {
+        "name": "아콰피나",
+        "clues": [
+          "배드 가이즈에서 타란툴라 씨예요.",
+          "새로 나온 인어공주에서 스커틀이에요.",
+          "라야와 마지막 드래곤에서 엉뚱한 용 시수예요."
+        ],
+        "reveal": "용 시수와 여우 젠의 목소리를 맡았어요.",
+        "funFact": "본명은 노라 럼이에요. ‘아콰피나’라는 이름은 열여섯 살 때 직접 지었어요."
+      }
+    },
+    {
+      "type": "true_false",
+      "movie": "Zootopia 2",
+      "en": "In Zootopia 2, Judy and Nick team up with a snake named Gary.",
+      "fields": {
+        "statement": "주토피아 2에서 주디와 닉은 게리라는 뱀과 팀을 이뤄요.",
+        "funFact": "게리 드 스네이크는 파란 살무사이고, 아카데미상 수상자 키 호이 콴이 목소리를 맡았어요."
+      }
+    },
+    {
+      "type": "finish_the_line",
+      "movie": "Aladdin",
+      "en": "A whole new ____!",
+      "fields": {
+        "line": "새로운 ____!",
+        "answer": "세상",
+        "fullLine": "새로운 세상!",
+        "speaker": "알라딘 & 자스민",
+        "funFact": "“어 홀 뉴 월드”는 아카데미 주제가상과 그래미 올해의 노래상을 받았어요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "Frozen",
+      "en": "❄️👑⛄🏔️",
+      "fields": {
+        "answer": "겨울왕국",
+        "funFact": "겨울왕국은 한스 크리스티안 안데르센의 동화 눈의 여왕을 바탕으로 느슨하게 만들었어요."
+      }
+    },
+    {
+      "type": "finish_the_line",
+      "movie": "Toy Story",
+      "en": "To infinity and ____!",
+      "fields": {
+        "line": "무한한 공간 저 ____!",
+        "answer": "너머로",
+        "fullLine": "무한한 공간 저 너머로!",
+        "speaker": "버즈 라이트이어",
+        "funFact": "버즈 라이트이어는 달 위를 두 번째로 걸은 우주비행사 버즈 올드린의 이름을 땄어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Casper",
+      "en": "In Casper, what are Casper's three troublemaking ghost uncles called?",
+      "fields": {
+        "prompt": "영화 캐스퍼에서 말썽꾸러기 유령 삼촌 세 명을 합쳐서 뭐라고 부를까요?",
+        "options": [
+          "부 브라더스",
+          "고스틀리 트리오",
+          "스푸크 스쿼드",
+          "하울링 쓰리"
+        ],
+        "funFact": "삼촌들의 이름은 스트레치, 스팅키, 팻소예요. 캐스퍼는 주인공을 완전히 CGI로 만든 첫 번째 영화예요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "Beetlejuice",
+      "en": "🪲🧃⚰️👻",
+      "fields": {
+        "answer": "비틀쥬스",
+        "funFact": "그의 이름은 영어로 Betelgeuse라고 쓰고, 오리온자리에 있는 거대한 붉은 별 베텔게우스와 같은 이름이에요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Frankenweenie",
+      "en": "In Frankenweenie, what is the name of Victor's beloved dog?",
+      "fields": {
+        "prompt": "프랑켄위니에서 빅터가 아끼는 강아지의 이름은 무엇일까요?",
+        "options": [
+          "제로",
+          "볼트",
+          "스파키",
+          "렉스"
+        ],
+        "funFact": "스파키는 불 테리어예요. 영화 전체가 옛날 괴물 영화처럼 흑백이에요."
+      }
+    },
+    {
+      "type": "true_false",
+      "movie": "Spirited Away",
+      "en": "In Spirited Away, Chihiro's parents turn into pigs after gobbling food meant for spirits.",
+      "fields": {
+        "statement": "센과 치히로의 행방불명에서 치히로의 부모님은 신들을 위한 음식을 게걸스럽게 먹고 돼지로 변해요.",
+        "funFact": "센과 치히로의 행방불명은 2003년에 아카데미 장편 애니메이션상을 받았어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "The Addams Family",
+      "en": "What exactly is Thing in The Addams Family?",
+      "fields": {
+        "prompt": "아담스 패밀리에서 싱은 정확히 무엇일까요?",
+        "options": [
+          "애완 박쥐",
+          "말하는 해골",
+          "검은 고양이",
+          "살아 움직이는 손"
+        ],
+        "funFact": "1991년 영화에서 싱은 진짜 손이 연기했어요. 마술사 크리스토퍼 하트의 손이에요!"
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Hotel Transylvania 2",
+      "en": "Selena Gomez",
+      "fields": {
+        "name": "셀레나 고메즈",
+        "clues": [
+          "처음 맡은 TV 역할은 바니와 친구들이었어요.",
+          "Wizards of Waverly Place의 알렉스 루소예요.",
+          "몬스터 호텔에서 메이비스의 목소리를 연기해요."
+        ],
+        "reveal": "몬스터 호텔에서 메이비스의 목소리를 연기해요.",
+        "funFact": "후속 시리즈 Wizards Beyond Waverly Place에서 다시 알렉스 루소로 돌아왔어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Gremlins",
+      "en": "Which is not one of the three rules for looking after a Mogwai in Gremlins?",
+      "fields": {
+        "prompt": "그렘린에서 모과이를 돌보는 세 가지 규칙에 들어 있지 않은 것은 무엇일까요?",
+        "options": [
+          "빛을 쬐지 않게 하기",
+          "물에 닿지 않게 하기",
+          "자정이 지나면 먹이 주지 않기",
+          "TV를 절대 보여 주지 않기"
+        ],
+        "funFact": "그렘린은 사실 크리스마스가 배경이에요. 모과이는 빌리의 아빠가 빌리에게 준 선물이에요."
+      }
+    },
+    {
+      "type": "finish_the_line",
+      "movie": "The Addams Family",
+      "en": "They're creepy and they're ____.",
+      "fields": {
+        "line": "그들은 으스스하고 ____.",
+        "answer": "별나요",
+        "fullLine": "그들은 으스스하고 별나요.",
+        "speaker": "아담스 패밀리 주제가",
+        "funFact": "손가락을 튕기는 주제가는 1964년 TV 시리즈에서 시작됐어요. 2019년 애니메이션 영화에서도 손가락을 튕겨요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Goosebumps",
+      "en": "In Goosebumps (2015), where do the monsters escape from?",
+      "fields": {
+        "prompt": "구스범스(2015)에서 괴물들은 어디에서 탈출할까요?",
+        "options": [
+          "R.L. 스타인의 책",
+          "귀신 들린 TV",
+          "오래된 비디오 게임",
+          "저주받은 카니발"
+        ],
+        "funFact": "잭 블랙이 작가 R.L. 스타인을 연기하고, 슬래피와 투명 소년의 목소리도 맡았어요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "The Nightmare Before Christmas",
+      "en": "🎃💀🎄🐕",
+      "fields": {
+        "answer": "크리스마스 악몽",
+        "funFact": "잭의 유령 강아지 제로는 반짝이는 잭오랜턴 코를 달고 둥둥 떠다녀요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Hocus Pocus 2",
+      "en": "In Hocus Pocus 2, the Sanderson sisters return to which real town?",
+      "fields": {
+        "prompt": "호커스 포커스 2에서 샌더슨 자매는 실제로 어느 마을로 돌아올까요?",
+        "options": [
+          "슬리피 할로우, 뉴욕",
+          "세일럼, 매사추세츠",
+          "서배너, 조지아",
+          "보스턴, 매사추세츠"
+        ],
+        "funFact": "실제 세일럼에서는 해마다 10월 한 달 내내 핼러윈 축제가 열려요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Beetlejuice Beetlejuice",
+      "en": "Jenna Ortega",
+      "fields": {
+        "name": "제나 오르테가",
+        "clues": [
+          "Elena of Avalor에서 이사벨의 목소리를 연기해요.",
+          "Stuck in the Middle의 할리 디아즈예요.",
+          "넷플릭스에서 웬즈데이 아담스를 연기해요."
+        ],
+        "reveal": "웬즈데이 아담스와 애스트리드 디츠를 연기해요.",
+        "funFact": "웬즈데이의 유명한 춤은 1980년대에 춤추던 고스족에게서 영감을 받아 직접 만들었어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Monsters University",
+      "en": "In Monsters University, what big competition do Mike and Sulley enter?",
+      "fields": {
+        "prompt": "몬스터 대학교에서 마이크와 설리가 참가하는 큰 대회는 무엇일까요?",
+        "options": [
+          "프라이트 컵",
+          "로어 올림픽",
+          "스케어 게임",
+          "부 볼"
+        ],
+        "funFact": "몬스터 대학교는 전편 이야기예요. 마이크와 설리가 대학생 때 어떻게 만났는지 보여 줘요."
+      }
+    },
+    {
+      "type": "true_false",
+      "movie": "Haunted Mansion",
+      "en": "In Haunted Mansion (2023), the mansion is home to exactly 13 ghosts.",
+      "fields": {
+        "statement": "헌티드 맨션(2023)에서 저택에는 유령이 정확히 13명 살아요.",
+        "funFact": "저택에는 행복한 유령 999명이 살고 있고, 한 명이 더 들어올 자리도 늘 있어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "It's the Great Pumpkin, Charlie Brown",
+      "en": "I got a rock.",
+      "fields": {
+        "prompt": "돌멩이를 받았어.",
+        "options": [
+          "찰리 브라운",
+          "라이너스",
+          "루시",
+          "스누피"
+        ],
+        "funFact": "불쌍한 찰리 브라운은 집집마다 돌멩이만 받아요. 이 특집은 1966년에 처음 방송됐어요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "Spirited Away",
+      "en": "🐷🐉🛁🚂",
+      "fields": {
+        "answer": "센과 치히로의 행방불명",
+        "funFact": "하쿠는 하얀 용으로 변할 수 있고, 목욕탕은 마녀 유바바가 운영해요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Kiki's Delivery Service",
+      "en": "In Kiki's Delivery Service, what is the name of Kiki's talking black cat?",
+      "fields": {
+        "prompt": "마녀 배달부 키키에서 키키의 말하는 검은 고양이 이름은 무엇일까요?",
+        "options": [
+          "토토",
+          "세일럼",
+          "모모",
+          "지지"
+        ],
+        "funFact": "영어 버전에서 지지의 목소리는 필 하트먼이 맡았어요. 필 하트먼은 심슨 가족의 목소리 배우이기도 해요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Cars",
+      "en": "Owen Wilson",
+      "fields": {
+        "name": "오웬 윌슨",
+        "clues": [
+          "헌티드 맨션에서 켄트 신부를 연기해요.",
+          "커다란 그레이트 데인 마마듀크의 목소리를 연기해요.",
+          "라이트닝 맥퀸의 목소리예요. 카-차우!"
+        ],
+        "reveal": "카 시리즈에서 라이트닝 맥퀸의 목소리를 연기해요.",
+        "funFact": "카 세 편과 시리즈 Cars on the Road에서 모두 라이트닝 맥퀸의 목소리를 맡았어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Gremlins",
+      "en": "In Gremlins, what is the name of the cute, furry Mogwai?",
+      "fields": {
+        "prompt": "그렘린에서 귀엽고 털이 복슬복슬한 모과이의 이름은 무엇일까요?",
+        "options": [
+          "스트라이프",
+          "기즈모",
+          "모조",
+          "퍼비"
+        ],
+        "funFact": "기즈모는 노래하기를 좋아해요. 목소리는 TV 쇼 Deal or No Deal의 진행자 하위 맨델이 맡았어요."
+      }
+    },
+    {
+      "type": "mixed_up_title",
+      "movie": "SCOOBY DOO",
+      "en": "SCOOBY DOO",
+      "fields": {
+        "title": "스쿠비 두",
+        "hint": "으스스한 수수께끼를 푸는 배고픈 그레이트 데인",
+        "funFact": "본명은 스쿠버트 두이고, 친구들이 타는 밴의 이름은 미스터리 머신이에요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Monster House",
+      "en": "In Monster House, who is the grumpy old man living in the scary house?",
+      "fields": {
+        "prompt": "몬스터 하우스에서 무서운 집에 사는 심술궂은 할아버지는 누구일까요?",
+        "options": [
+          "그림스비 씨",
+          "크럼블바텀 씨",
+          "네버크래커 씨",
+          "할로웰 씨"
+        ],
+        "funFact": "몬스터 하우스는 아카데미 장편 애니메이션상 후보에 올랐지만, 해피 피트에게 상을 내줬어요."
+      }
+    },
+    {
+      "type": "finish_the_line",
+      "movie": "Ghostbusters",
+      "en": "Who you gonna ____?",
+      "fields": {
+        "line": "누구를 ____?",
+        "answer": "부를래",
+        "fullLine": "누구를 부를래?",
+        "speaker": "레이 파커 주니어의 고스트버스터즈 주제가",
+        "funFact": "고스트버스터즈 주제가는 1984년에 1위에 올랐고, 아카데미 주제가상 후보에도 올랐어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Hocus Pocus",
+      "en": "Which of these is not one of the Sanderson sisters in Hocus Pocus?",
+      "fields": {
+        "prompt": "호커스 포커스에서 샌더슨 자매가 아닌 사람은 누구일까요?",
+        "options": [
+          "위니프레드",
+          "세라",
+          "메리",
+          "힐다"
+        ],
+        "funFact": "위니프레드는 대장 노릇을 하고, 메리는 아이들의 냄새를 맡아 찾아내고, 세라는 노래로 아이들을 불러 모아요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Home Alone",
+      "en": "Catherine O'Hara",
+      "fields": {
+        "name": "캐서린 오하라",
+        "clues": [
+          "프랑켄위니에서 세 가지 역할의 목소리를 연기해요.",
+          "잭을 사랑하는 헝겊 인형 샐리예요.",
+          "나 홀로 집에서 케빈의 엄마예요."
+        ],
+        "reveal": "델리아 디츠와 케빈의 엄마를 연기하고, 샐리의 목소리도 맡았어요.",
+        "funFact": "크리스마스 악몽에서는 우기 부기의 부하 중 하나인 쇼크의 목소리도 맡았어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Toy Story of Terror!",
+      "en": "In Toy Story of Terror!, where are Bonnie's toys stranded overnight?",
+      "fields": {
+        "prompt": "토이 스토리 오브 테러!에서 보니의 장난감들은 밤새 어디에 갇혀 있을까요?",
+        "options": [
+          "길가의 모텔",
+          "귀신 들린 저택",
+          "으스스한 캠핑장",
+          "오래된 등대"
+        ],
+        "funFact": "무리에 합류하는 군인 장난감 컴뱃 칼의 목소리는 록키에 나온 칼 웨더스가 맡았어요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "Coraline",
+      "en": "🪡🚪🐈‍⬛🔑",
+      "fields": {
+        "answer": "코렐라인: 비밀의 문",
+        "funFact": "또 다른 엄마의 정원은 위에서 내려다보면 코렐라인의 얼굴 모양으로 가꿔져 있어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Ghostbusters: Afterlife",
+      "en": "In Ghostbusters: Afterlife, the family moves to an old farm in which US state?",
+      "fields": {
+        "prompt": "고스트버스터즈: 라이즈에서 가족은 미국 어느 주의 오래된 농장으로 이사할까요?",
+        "options": [
+          "캔자스",
+          "오클라호마",
+          "텍사스",
+          "오하이오"
+        ],
+        "funFact": "서머빌이라는 마을은 가상의 마을이고, 영화는 실제로 캐나다 앨버타에서 촬영됐어요."
+      }
+    },
+    {
+      "type": "true_false",
+      "movie": "The Witches",
+      "en": "In The Witches, the Grand High Witch plans to turn every child into a mouse.",
+      "fields": {
+        "statement": "마녀를 잡아라에서 대마녀는 모든 아이를 쥐로 바꿀 계획을 세워요.",
+        "funFact": "로알드 달의 이야기에서 마녀들은 발가락 없이 네모난 발을 가지고 있어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Over the Garden Wall",
+      "en": "In Over the Garden Wall, what animal does little Greg carry around with him?",
+      "fields": {
+        "prompt": "오버 더 가든 월에서 꼬마 그레그는 어떤 동물을 데리고 다닐까요?",
+        "options": [
+          "거북이",
+          "고슴도치",
+          "개구리",
+          "새끼 고양이"
+        ],
+        "funFact": "그레그는 개구리 이름을 자꾸 바꾸고, 투덜대는 파랑새 베아트리스가 따라다녀요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Haunted Mansion",
+      "en": "Jamie Lee Curtis",
+      "fields": {
+        "name": "제이미 리 커티스",
+        "clues": [
+          "비버리힐스 치와와의 비브 이모예요.",
+          "수정 구슬 속에 머리만 있는 마담 레오타예요.",
+          "프리키 프라이데이에서 몸이 바뀌는 엄마예요."
+        ],
+        "reveal": "마담 레오타와 프리키 프라이데이의 엄마를 연기해요.",
+        "funFact": "Freakier Friday(2025)에서는 첫 영화가 나온 지 22년 만에 린지 로한과 다시 함께했어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "ParaNorman",
+      "en": "In ParaNorman, what special ability does Norman have?",
+      "fields": {
+        "prompt": "파라노만에서 노먼에게는 어떤 특별한 능력이 있을까요?",
+        "options": [
+          "유령과 이야기할 수 있어요",
+          "하늘을 날 수 있어요",
+          "투명해질 수 있어요",
+          "마음을 읽을 수 있어요"
+        ],
+        "funFact": "노먼은 날마다 할머니 유령과 수다를 떨어요. 할머니 유령은 지금도 거실 소파에 앉아 있어요."
+      }
+    },
+    {
+      "type": "finish_the_line",
+      "movie": "Casper",
+      "en": "Casper the friendly ____.",
+      "fields": {
+        "line": "캐스퍼, 다정한 ____.",
+        "answer": "유령",
+        "fullLine": "캐스퍼, 다정한 유령.",
+        "speaker": "캐스퍼 주제가",
+        "funFact": "캐스퍼는 1945년 만화에 처음 등장했어요. 1995년 영화에서는 휩스태프 저택에 살아요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Corpse Bride",
+      "en": "In Corpse Bride, what is Victor doing when he accidentally marries Emily?",
+      "fields": {
+        "prompt": "유령 신부에서 빅터는 무엇을 하다가 실수로 에밀리와 결혼하게 될까요?",
+        "options": [
+          "나비 쫓아가기",
+          "꽃 따기",
+          "보물 묻기",
+          "결혼 서약 연습하기"
+        ],
+        "funFact": "빅터는 나뭇가지처럼 보이는 것에 반지를 끼우는데, 사실은 에밀리의 손가락이에요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "Kiki's Delivery Service",
+      "en": "🧹🐈📦🥖",
+      "fields": {
+        "answer": "마녀 배달부 키키",
+        "funFact": "키키는 열세 살이고, 상냥한 오소노 아주머니가 운영하는 빵집에서 배달 일을 시작해요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Harry Potter and the Sorcerer's Stone",
+      "en": "Troll! In the dungeon! Thought you ought to know.",
+      "fields": {
+        "prompt": "트롤이에요! 지하 감옥에요! 알려 드려야 할 것 같아서요.",
+        "options": [
+          "해그리드",
+          "퀴렐 교수",
+          "네빌 롱바텀",
+          "스네이프 교수"
+        ],
+        "funFact": "그는 이 말을 하자마자 기절해요. 해리의 첫 번째 핼러윈 연회에서 벌어진 일이에요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Ghostbusters: Frozen Empire",
+      "en": "Paul Rudd",
+      "fields": {
+        "name": "폴 러드",
+        "clues": [
+          "몬스터 vs 에이리언에서 데릭의 목소리를 연기해요.",
+          "유령을 좋아하는 선생님, 그루버슨 선생님이에요.",
+          "몸이 줄어들어 앤트맨이 돼요."
+        ],
+        "reveal": "고스트버스터즈에서 앤트맨과 그루버슨 선생님을 연기해요.",
+        "funFact": "고스트버스터즈: 프로즌 엠파이어에서 그의 캐릭터는 뉴욕에서 스펭글러 가족과 함께 정식 고스트버스터가 돼요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Halloweentown",
+      "en": "In Halloweentown, how do Marnie and her siblings travel to Halloweentown?",
+      "fields": {
+        "prompt": "핼러윈타운에서 마니와 형제들은 어떻게 핼러윈타운으로 갈까요?",
+        "options": [
+          "하늘을 나는 빗자루",
+          "귀신 들린 기차",
+          "마법 버스",
+          "호박 마차"
+        ],
+        "funFact": "오리건주 세인트헬렌스에서 촬영됐고, 지금은 그곳에서 해마다 가을에 핼러윈타운 축제가 열려요."
+      }
+    },
+    {
+      "type": "true_false",
+      "movie": "Wallace & Gromit: The Curse of the Were-Rabbit",
+      "en": "In Wallace & Gromit, Gromit the dog chats away in a posh British accent.",
+      "fields": {
+        "statement": "월레스와 그로밋에서 강아지 그로밋은 세련된 영국식 억양으로 수다를 떨어요.",
+        "funFact": "그로밋은 한마디도 하지 않는데도, 월레스와 그로밋: 거대 토끼의 저주는 아카데미 애니메이션상을 받았어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Room on the Broom",
+      "en": "In Room on the Broom, which animal does not get a ride on the witch's broom?",
+      "fields": {
+        "prompt": "룸 온 더 브룸에서 마녀의 빗자루를 타지 못하는 동물은 무엇일까요?",
+        "options": [
+          "올빼미",
+          "고양이",
+          "개",
+          "개구리"
+        ],
+        "funFact": "빗자루에 타는 동물은 고양이, 개, 초록 새, 개구리예요. 줄리아 도널드슨의 그림책이 원작이에요."
+      }
+    },
+    {
+      "type": "mixed_up_title",
+      "movie": "MONSTER HOUSE",
+      "en": "MONSTER HOUSE",
+      "fields": {
+        "title": "몬스터 하우스",
+        "hint": "장난감을 먹어 치우는, 길 건너편의 배고픈 집",
+        "funFact": "스티븐 스필버그와 로버트 저메키스가 제작했고, 배우들은 모션 캡처 슈트를 입고 연기했어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Beetlejuice Beetlejuice",
+      "en": "In Beetlejuice Beetlejuice, Lydia Deetz hosts a TV show about what?",
+      "fields": {
+        "prompt": "비틀쥬스 비틀쥬스에서 리디아 디츠가 진행하는 TV 쇼는 무엇에 관한 것일까요?",
+        "options": [
+          "요리",
+          "유령",
+          "강아지 미용",
+          "골동품"
+        ],
+        "funFact": "그녀의 쇼 이름은 고스트 하우스예요. 위노나 라이더는 1988년에 처음 리디아를 연기했어요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "The Witches",
+      "en": "Anne Hathaway",
+      "fields": {
+        "name": "앤 해서웨이",
+        "clues": [
+          "마녀를 잡아라에서 대마녀를 연기해요.",
+          "리오에서 파란 마코앵무 쥬얼의 목소리를 연기해요.",
+          "프린세스 다이어리의 미아예요."
+        ],
+        "reveal": "프린세스 미아와 대마녀를 연기하고, 리오에서 쥬얼의 목소리를 맡았어요.",
+        "funFact": "팀 버튼의 이상한 나라의 앨리스에서는 하얀 여왕도 연기했어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Hotel Transylvania",
+      "en": "Hotel Transylvania is hidden in Transylvania, a real region of which country?",
+      "fields": {
+        "prompt": "몬스터 호텔은 트란실바니아에 숨어 있어요. 트란실바니아는 어느 나라에 있는 실제 지역일까요?",
+        "options": [
+          "그리스",
+          "독일",
+          "러시아",
+          "루마니아"
+        ],
+        "funFact": "트란실바니아에는 관광객들이 드라큘라 성이라고 즐겨 부르는 브란 성이 있어요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "Wallace & Gromit: The Curse of the Were-Rabbit",
+      "en": "🧀🐶🐰🌕",
+      "fields": {
+        "answer": "월레스와 그로밋: 거대 토끼의 저주",
+        "funFact": "월레스가 가장 좋아하는 치즈는 웬슬리데일이고, 그 덕분에 진짜 웬슬리데일 치즈 판매량이 크게 늘었어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Monsters University",
+      "en": "In Monsters University, what is the name of Mike and Sulley's misfit fraternity?",
+      "fields": {
+        "prompt": "몬스터 대학교에서 마이크와 설리가 속한 어설픈 동아리의 이름은 무엇일까요?",
+        "options": [
+          "로어 오메가 로어",
+          "에타 히스 히스",
+          "우즈마 카파",
+          "조스 세타 카이"
+        ],
+        "funFact": "우즈마 카파의 머리글자는 OK이고, 팀의 구호는 “우리는 OK!”예요."
+      }
+    },
+    {
+      "type": "true_false",
+      "movie": "Hotel Transylvania 2",
+      "en": "In Hotel Transylvania 2, Mavis and Johnny's little boy is named Dennis.",
+      "fields": {
+        "statement": "몬스터 호텔 2에서 메이비스와 조니의 어린 아들 이름은 데니스예요.",
+        "funFact": "드락은 아이를 데니스비치라고 부르며, 손자에게 송곳니가 나기를 계속 바라요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Harry Potter and the Sorcerer's Stone",
+      "en": "In Harry Potter, who is the ghost of Gryffindor house?",
+      "fields": {
+        "prompt": "해리 포터에서 그리핀도르 기숙사의 유령은 누구일까요?",
+        "options": [
+          "거의 목 없는 닉",
+          "피투성이 남작",
+          "뚱보 수사",
+          "우는 머틀"
+        ],
+        "funFact": "그의 본명은 니컬러스 드 밈지 포핑턴 경이고, 존 클리즈가 연기해요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Beetlejuice",
+      "en": "Michael Keaton",
+      "fields": {
+        "name": "마이클 키턴",
+        "clues": [
+          "카에서 초록색 레이서 칙 힉스예요.",
+          "토이 스토리 3에서 켄의 목소리예요.",
+          "1989년에는 배트맨이었어요."
+        ],
+        "reveal": "배트맨과 비틀쥬스를 연기하고, 토이 스토리 3에서 켄의 목소리를 맡았어요.",
+        "funFact": "2024년 속편에서 비틀쥬스로 돌아왔어요. 첫 영화가 나온 지 36년 만이에요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Scooby-Doo",
+      "en": "Zoinks!",
+      "fields": {
+        "prompt": "조인크스!",
+        "options": [
+          "프레드",
+          "섀기",
+          "벨마",
+          "대프니"
+        ],
+        "funFact": "벨마의 말버릇은 “진키스!”이고, 대프니의 말버릇은 “지퍼스!”예요."
+      }
+    },
+    {
+      "type": "finish_the_line",
+      "movie": "Halloweentown",
+      "en": "Being normal is vastly ____.",
+      "fields": {
+        "line": "평범한 건 정말 ____.",
+        "answer": "과대평가됐단다",
+        "fullLine": "평범한 건 정말 과대평가됐단다.",
+        "speaker": "애기 할머니",
+        "funFact": "애기 할머니 역은 데비 레이놀즈가 맡았어요. 유명한 영화배우이고, 레이아 공주를 연기한 캐리 피셔의 엄마이기도 해요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Goosebumps",
+      "en": "In Goosebumps (2015), what is the name of the mischievous ventriloquist dummy?",
+      "fields": {
+        "prompt": "구스범스(2015)에서 장난꾸러기 복화술 인형의 이름은 무엇일까요?",
+        "options": [
+          "우디",
+          "피노키오",
+          "슬래피",
+          "노비"
+        ],
+        "funFact": "슬래피는 1993년에 나온 책 “Night of the Living Dummy”에 처음 등장했어요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "Ghostbusters",
+      "en": "👻🚫🚗🗽",
+      "fields": {
+        "answer": "고스트버스터즈",
+        "funFact": "고스트버스터즈의 자동차는 1959년식 캐딜락 구급차이고, 별명은 엑토-1이에요."
+      }
+    },
+    {
+      "type": "mixed_up_title",
+      "movie": "CORPSE BRIDE",
+      "en": "CORPSE BRIDE",
+      "fields": {
+        "title": "유령 신부",
+        "hint": "팀 버튼이 만든, 소심한 신랑과 되살아난 아내",
+        "funFact": "에밀리의 목소리는 헬레나 본햄 카터가 맡았어요. 영화 전체가 인형으로 만든 스톱모션이에요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Hocus Pocus",
+      "en": "Bette Midler",
+      "fields": {
+        "name": "베트 미들러",
+        "clues": [
+          "Cats & Dogs 2에서 키티 갤로어의 목소리를 연기해요.",
+          "올리버와 친구들에서 조젯의 목소리를 연기해요.",
+          "호커스 포커스에서 대장 노릇을 하는 샌더슨 자매 위니프레드예요."
+        ],
+        "reveal": "호커스 포커스에서 위니프레드 샌더슨을 연기해요.",
+        "funFact": "호커스 포커스에서는 “I Put a Spell on You”를, 속편에서는 “One Way or Another”를 불러요."
+      }
+    },
+    {
+      "type": "true_false",
+      "movie": "It's the Great Pumpkin, Charlie Brown",
+      "en": "In It's the Great Pumpkin, Charlie Brown, Linus waits all night in a cornfield.",
+      "fields": {
+        "statement": "찰리 브라운의 위대한 호박에서 라이너스는 밤새 옥수수밭에서 기다려요.",
+        "funFact": "라이너스는 호박밭에서 기다려요. 그리고 호박은 엄밀히 따지면 채소가 아니라 과일이에요!"
+      }
+    },
+    {
+      "type": "finish_the_line",
+      "movie": "The Wizard of Oz",
+      "en": "I'll get you, my pretty, and your little ____ too!",
+      "fields": {
+        "line": "내가 널 잡고 말 거야, 예쁜이, 네 작은 ____도 같이!",
+        "answer": "강아지",
+        "fullLine": "내가 널 잡고 말 거야, 예쁜이, 네 작은 강아지도 같이!",
+        "speaker": "사악한 마녀",
+        "funFact": "토토 역은 테리라는 케언 테리어가 맡았고, 출연료가 일부 사람 배우보다 더 많았어요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "Room on the Broom",
+      "en": "🧹🐱🐶🐸🐉",
+      "fields": {
+        "answer": "룸 온 더 브룸",
+        "funFact": "마녀의 목소리는 질리언 앤더슨이 맡았고, 이 영화는 2014년 아카데미상 후보에 올랐어요."
+      }
+    },
+    {
+      "type": "finish_the_line",
+      "movie": "The Nightmare Before Christmas",
+      "en": "This is Halloween, this is ____!",
+      "fields": {
+        "line": "이것이 핼러윈, 이것이 ____!",
+        "answer": "핼러윈",
+        "fullLine": "이것이 핼러윈, 이것이 핼러윈!",
+        "speaker": "핼러윈 마을",
+        "funFact": "잭의 노래 목소리는 작곡가 대니 엘프먼이고, 대사는 크리스 새런던이 맡았어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Coraline",
+      "en": "In Coraline, what does the Other Mother have where her eyes should be?",
+      "fields": {
+        "prompt": "코렐라인: 비밀의 문에서 또 다른 엄마는 눈이 있어야 할 자리에 무엇을 달고 있을까요?",
+        "options": [
+          "단추",
+          "구슬",
+          "금화",
+          "진주"
+        ],
+        "funFact": "코렐라인은 파라노만을 만든 스톱모션 스튜디오 라이카의 첫 번째 영화예요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Hotel Transylvania",
+      "en": "Adam Sandler",
+      "fields": {
+        "name": "애덤 샌들러",
+        "clues": [
+          "74세 반려 도마뱀 레오의 목소리를 연기해요.",
+          "몬스터들을 위한 호텔을 운영하는 아빠예요.",
+          "몬스터 호텔에서 드락의 목소리를 연기해요."
+        ],
+        "reveal": "몬스터 호텔에서 드라큘라의 목소리를 연기해요.",
+        "funFact": "몬스터 호텔 4에는 출연하지 않아서, 성대모사 배우 브라이언 헐이 드락의 목소리를 맡았어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Rudolph the Red-Nosed Reindeer",
+      "en": "In Rudolph the Red-Nosed Reindeer, Hermey the elf doesn't want to make toys. What does he want to be?",
+      "fields": {
+        "prompt": "빨간 코 사슴 루돌프에서 엘프 허미는 장난감 만드는 일을 좋아하지 않아요. 허미가 되고 싶은 것은 무엇일까요?",
+        "options": [
+          "치과 의사",
+          "제빵사",
+          "조종사",
+          "가수"
+        ],
+        "funFact": "이 스톱모션 특집 방송은 1964년에 처음 방송됐고, 그 뒤로 해마다 크리스마스에 TV에 나와요."
+      }
+    },
+    {
+      "type": "true_false",
+      "movie": "A Charlie Brown Christmas",
+      "en": "In A Charlie Brown Christmas, Snoopy wins first prize for decorating his doghouse.",
+      "fields": {
+        "statement": "찰리 브라운의 크리스마스에서 스누피는 개집을 가장 멋지게 꾸며서 1등상을 받아요.",
+        "funFact": "스누피는 개집을 전구로 가득 덮고, 크리스마스 조명 장식 대회에서 큰 상을 받아요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "A Christmas Story",
+      "en": "In A Christmas Story, what strange \"major award\" does Ralphie's dad win?",
+      "fields": {
+        "prompt": "크리스마스 스토리에서 랠피의 아빠는 어떤 이상한 “대단한 상”을 받을까요?",
+        "options": [
+          "다리 모양 램프",
+          "커다란 트로피",
+          "말하는 물고기",
+          "황금 볼링공"
+        ],
+        "funFact": "상자에 FRAGILE이라고 쓰여 있는데, 아빠는 자랑스럽게 “프라-지-레이. 이탈리아어인가 봐!”라고 읽어요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "The Santa Clause",
+      "en": "Tim Allen",
+      "fields": {
+        "name": "팀 앨런",
+        "clues": [
+          "TV에서 “툴맨” 팀 테일러를 연기했어요.",
+          "산타 클로스에서 산타가 돼요.",
+          "“무한한 공간 저 너머로!” 버즈 라이트이어의 목소리를 맡았어요."
+        ],
+        "reveal": "산타 클로스에서 스콧 캘빈을 연기하고, 버즈 라이트이어의 목소리도 맡았어요.",
+        "funFact": "영화 세 편과 TV 시리즈 “The Santa Clauses”에서 산타를 연기했어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "A Christmas Carol",
+      "en": "Which of these is not one of the ghosts who visit Scrooge in A Christmas Carol?",
+      "fields": {
+        "prompt": "다음 중 크리스마스 캐럴에서 스크루지를 찾아오는 유령이 아닌 것은 무엇일까요?",
+        "options": [
+          "과거의 크리스마스 유령",
+          "현재의 크리스마스 유령",
+          "크리스마스 아침의 유령",
+          "미래의 크리스마스 유령"
+        ],
+        "funFact": "찰스 디킨스가 1843년에 쓴 이야기로, 지금까지 수십 편의 영화로 만들어졌어요."
+      }
+    },
+    {
+      "type": "finish_the_line",
+      "movie": "Elf",
+      "en": "The best way to spread Christmas cheer is singing loud for all to ____.",
+      "fields": {
+        "line": "크리스마스 기분을 퍼뜨리는 가장 좋은 방법은 모두가 들을 수 있게 크게 ____하는 거야.",
+        "answer": "노래",
+        "fullLine": "크리스마스 기분을 퍼뜨리는 가장 좋은 방법은 모두가 들을 수 있게 크게 노래하는 거야.",
+        "speaker": "버디",
+        "funFact": "엘프의 규칙 중 세 번째 규칙이에요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Miracle on 34th Street",
+      "en": "In the classic Miracle on 34th Street, which real New York store hires Kris Kringle as its Santa?",
+      "fields": {
+        "prompt": "고전 영화 34번가의 기적에서 크리스 크링글을 산타로 고용하는 뉴욕의 실제 백화점은 어디일까요?",
+        "options": [
+          "해러즈",
+          "토이저러스",
+          "월마트",
+          "메이시스"
+        ],
+        "funFact": "1947년 영화로, 퍼레이드 장면은 실제 메이시스 추수감사절 퍼레이드에서 촬영했어요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "The Polar Express",
+      "en": "🚂🎫🔔🎅",
+      "fields": {
+        "answer": "폴라 익스프레스",
+        "funFact": "춤추는 웨이터들이 기차 안에서 “핫 초콜릿”이라는 노래를 부르며 핫초코를 나눠 줘요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "How the Grinch Stole Christmas",
+      "en": "The Grinch lives in a cave high above Whoville. What is his mountain called?",
+      "fields": {
+        "prompt": "그린치는 후빌 마을 위 높은 곳에 있는 동굴에 살아요. 그가 사는 산의 이름은 무엇일까요?",
+        "options": [
+          "눈송이 봉우리",
+          "크럼핏 산",
+          "그럼프 산",
+          "후 산"
+        ],
+        "funFact": "닥터 수스의 책에는 크럼핏 산이 높이 3천 피트(약 900미터)라고 나와요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Elf",
+      "en": "Zooey Deschanel",
+      "fields": {
+        "name": "주이 디샤넬",
+        "clues": [
+          "트롤에서 브리짓의 목소리를 맡았어요.",
+          "TV 코미디 “뉴 걸”에서 제스를 연기해요.",
+          "엘프에서 버디와 함께 노래하는 조비를 연기해요."
+        ],
+        "reveal": "엘프에서 조비를 연기하고, 트롤에서 브리짓의 목소리를 맡았어요.",
+        "funFact": "노래도 직접 해요. 그녀의 밴드 She & Him은 크리스마스 앨범을 두 장 냈어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Rise of the Guardians",
+      "en": "In Rise of the Guardians, who really builds the toys at the North Pole?",
+      "fields": {
+        "prompt": "가디언즈에서 북극의 장난감을 진짜로 만드는 건 누구일까요?",
+        "options": [
+          "엘프",
+          "순록",
+          "펭귄",
+          "예티"
+        ],
+        "funFact": "“노스”라고 불리는 산타는 두 팔에 “나쁜 아이”와 “착한 아이”라는 문신이 있어요."
+      }
+    },
+    {
+      "type": "true_false",
+      "movie": "A Christmas Story",
+      "en": "In A Christmas Story, Ralphie's little brother Randy gets his tongue stuck to a frozen flagpole.",
+      "fields": {
+        "statement": "크리스마스 스토리에서 랠피의 동생 랜디는 얼어붙은 깃대에 혀가 붙어요.",
+        "funFact": "혀가 붙은 건 랠피의 친구 플릭이에요. 슈워츠가 “트리플 도그 데어”라며 부추겼거든요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Frosty the Snowman",
+      "en": "Happy Birthday!",
+      "fields": {
+        "prompt": "생일 축하해요!",
+        "options": [
+          "루돌프",
+          "눈사람 프로스티",
+          "엘프 버디",
+          "올라프"
+        ],
+        "funFact": "마법 모자가 프로스티를 살려 낼 때마다 가장 먼저 하는 말이에요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "The Nutcracker",
+      "en": "🥜🩰🐭👑",
+      "fields": {
+        "answer": "호두까기 인형",
+        "funFact": "발레 속 생쥐 왕과 슈거 플럼 요정은 1892년에 처음 무대에서 춤을 췄어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Toy Story",
+      "en": "At the end of the first Toy Story, Andy opens a Christmas present that makes Woody and Buzz nervous. What is it?",
+      "fields": {
+        "prompt": "첫 번째 토이 스토리의 마지막에 앤디가 크리스마스 선물을 열어요. 우디와 버즈를 불안하게 만드는 그 선물은 무엇일까요?",
+        "options": [
+          "로봇",
+          "새끼 고양이",
+          "장난감 공룡",
+          "강아지"
+        ],
+        "funFact": "그 강아지는 자라서 토이 스토리 2에 나오는 앤디의 닥스훈트 버스터가 돼요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "The Christmas Chronicles",
+      "en": "Kurt Russell",
+      "fields": {
+        "name": "커트 러셀",
+        "clues": [
+          "어릴 때 디즈니 영화에 많이 출연했어요.",
+          "가디언즈 오브 갤럭시 Vol. 2에서 스타로드의 아버지 에고를 연기해요.",
+          "크리스마스 연대기에서 멋지고 노래도 잘하는 산타를 연기해요."
+        ],
+        "reveal": "크리스마스 연대기에서 산타클로스를 연기해요.",
+        "funFact": "산타 부인은 실제 연인인 골디 혼이 연기해요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "The Nightmare Before Christmas",
+      "en": "In The Nightmare Before Christmas, what does Jack Skellington call Santa Claus?",
+      "fields": {
+        "prompt": "크리스마스 악몽에서 잭 스켈링턴은 산타클로스를 뭐라고 부를까요?",
+        "options": [
+          "샌디 클로스",
+          "서리 아버지",
+          "징글 씨",
+          "붉은 남작"
+        ],
+        "funFact": "이 스톱모션 영화는 작은 인형을 한 동작씩 움직여 가며 만드느라 약 3년이 걸렸어요."
+      }
+    },
+    {
+      "type": "mixed_up_title",
+      "movie": "KLAUS",
+      "en": "KLAUS",
+      "fields": {
+        "title": "클라우스",
+        "hint": "버릇없는 부잣집 도련님이 먼 북쪽에서 외로운 장난감 장인을 만나요",
+        "funFact": "클라우스는 3D처럼 보이지만 손으로 그린 거예요. 넷플릭스의 첫 번째 장편 애니메이션 영화였어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Jingle All the Way",
+      "en": "In Jingle All the Way, which sold-out action figure is dad Howard desperately hunting for?",
+      "fields": {
+        "prompt": "징글 올 더 웨이에서 아빠 하워드가 간절히 찾아다니는, 다 팔린 액션 피겨는 무엇일까요?",
+        "options": [
+          "캡틴 코멧",
+          "터보맨",
+          "메가 레인저",
+          "파워 파일럿"
+        ],
+        "funFact": "1996년 영화가 개봉할 때 실제 터보맨 장난감도 판매됐어요."
+      }
+    },
+    {
+      "type": "finish_the_line",
+      "movie": "It's a Wonderful Life",
+      "en": "Every time a bell rings, an angel gets his ____.",
+      "fields": {
+        "line": "종이 울릴 때마다 천사가 ____를 얻는대요.",
+        "answer": "날개",
+        "fullLine": "종이 울릴 때마다 천사가 날개를 얻는대요.",
+        "speaker": "주주 베일리",
+        "funFact": "1946년 고전 영화는 처음엔 흥행에 실패했지만, 나중에 TV 크리스마스의 전통이 됐어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Rudolph the Red-Nosed Reindeer",
+      "en": "Which of these is not one of Santa's reindeer?",
+      "fields": {
+        "prompt": "다음 중 산타의 순록이 아닌 것은 무엇일까요?",
+        "options": [
+          "대셔",
+          "범블",
+          "빅슨",
+          "코멧"
+        ],
+        "funFact": "범블은 빨간 코 사슴 루돌프에 나오는 무시무시한 눈 괴물이에요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "The Grinch",
+      "en": "Benedict Cumberbatch",
+      "fields": {
+        "name": "베네딕트 컴버배치",
+        "clues": [
+          "호빗에서 용 스마우그의 목소리를 맡았어요.",
+          "그린치(2018)에서 초록색 심술쟁이의 목소리를 맡아요.",
+          "마블 영화에서 마법사 닥터 스트레인지를 연기해요."
+        ],
+        "reveal": "일루미네이션의 2018년 영화에서 그린치의 목소리를 맡았어요.",
+        "funFact": "그린치에게 자신의 영국식 억양 대신 미국식 억양을 입히기로 했어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Harry Potter",
+      "en": "In the first Harry Potter movie, what surprise present does Harry get at Christmas?",
+      "fields": {
+        "prompt": "첫 번째 해리 포터 영화에서 해리가 크리스마스에 받는 깜짝 선물은 무엇일까요?",
+        "options": [
+          "날아다니는 빗자루",
+          "투명 망토",
+          "흰 올빼미",
+          "마법 지도"
+        ],
+        "funFact": "그 망토는 원래 해리의 아빠 제임스 포터의 것이었어요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "Rise of the Guardians",
+      "en": "🎅🐰🧚🦷❄️",
+      "fields": {
+        "answer": "가디언즈",
+        "funFact": "가디언즈는 산타, 부활절 토끼, 이빨 요정, 샌드맨, 잭 프로스트예요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Klaus",
+      "en": "Klaus is set in a gloomy, feuding town on a frozen island. What is it called?",
+      "fields": {
+        "prompt": "클라우스의 배경은 꽁꽁 언 섬에 있는, 음침하고 서로 다투기만 하는 마을이에요. 이 마을의 이름은 무엇일까요?",
+        "options": [
+          "아렌델",
+          "후빌",
+          "스미런스버그",
+          "핼러윈타운"
+        ],
+        "funFact": "1600년대에 실제로 있었던 북극의 고래잡이 기지 스미런버그에서 이름을 따왔어요."
+      }
+    },
+    {
+      "type": "true_false",
+      "movie": "The Polar Express",
+      "en": "In The Polar Express, Tom Hanks plays six different characters.",
+      "fields": {
+        "statement": "폴라 익스프레스에서 톰 행크스는 여섯 가지 역할을 연기해요.",
+        "funFact": "모션 캡처 덕분에 차장, 떠돌이, 산타, 소년의 아빠 등을 모두 그가 연기해요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "A Charlie Brown Christmas",
+      "en": "In A Charlie Brown Christmas, what kind of Christmas tree does Charlie Brown bring back?",
+      "fields": {
+        "prompt": "찰리 브라운의 크리스마스에서 찰리 브라운은 어떤 크리스마스트리를 가져올까요?",
+        "options": [
+          "반짝이는 분홍색 알루미늄 트리",
+          "커다란 가문비나무",
+          "작고 축 처진 진짜 나무",
+          "야자나무"
+        ],
+        "funFact": "1965년에 실제 어린이들이 피너츠 친구들의 목소리를 맡았는데, 당시 만화에서는 드문 일이었어요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Rise of the Guardians",
+      "en": "Hugh Jackman",
+      "fields": {
+        "name": "휴 잭맨",
+        "clues": [
+          "가디언즈에서 부활절 토끼의 목소리를 맡았어요.",
+          "위대한 쇼맨에서 흥행사 P.T. 바넘을 연기해요.",
+          "X맨 영화에서 울버린을 연기해요."
+        ],
+        "reveal": "울버린을 연기하고, 가디언즈에서 부활절 토끼의 목소리를 맡았어요.",
+        "funFact": "호주 사람이라서 가디언즈의 부활절 토끼가 부메랑을 던져요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Klaus",
+      "en": "In Klaus, spoiled Jesper is sent to a faraway island to do which job?",
+      "fields": {
+        "prompt": "클라우스에서 버릇없는 예스퍼는 먼 섬으로 보내져 어떤 일을 하게 될까요?",
+        "options": [
+          "우체부",
+          "장난감 장인",
+          "어부",
+          "선생님"
+        ],
+        "funFact": "1년 안에 편지 6,000통을 배달해야 해요. 못 하면 아빠가 모든 지원을 끊어요."
+      }
+    },
+    {
+      "type": "finish_the_line",
+      "movie": "A Christmas Story",
+      "en": "You'll shoot your ____ out!",
+      "fields": {
+        "line": "그러다 ____ 다친다!",
+        "answer": "눈",
+        "fullLine": "그러다 눈 다친다!",
+        "speaker": "랠피의 엄마",
+        "funFact": "랠피가 레드 라이더 BB총을 갖고 싶다고 할 때마다 어른들이 하는 말이에요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Olaf's Frozen Adventure",
+      "en": "In Olaf's Frozen Adventure, what does Olaf go door to door collecting for Anna and Elsa?",
+      "fields": {
+        "prompt": "올라프의 겨울왕국 어드벤처에서 올라프는 안나와 엘사를 위해 집집마다 돌아다니며 무엇을 모을까요?",
+        "options": [
+          "잃어버린 벙어리장갑",
+          "눈덩이",
+          "크리스마스 쿠키",
+          "명절 전통"
+        ],
+        "funFact": "21분짜리 이 단편은 2017년 극장에서 픽사의 코코 상영 직전에 처음 공개됐어요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "The Muppet Christmas Carol",
+      "en": "🐸🐷👻🎄",
+      "fields": {
+        "answer": "머펫 크리스마스 캐럴",
+        "funFact": "커밋은 밥 크래칫을, 미스 피기는 그의 아내 에밀리를 연기해요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Elf",
+      "en": "I'm a cotton-headed ninny-muggins!",
+      "fields": {
+        "prompt": "나는 솜털 머리 바보 멍청이야!",
+        "options": [
+          "그린치",
+          "엘프 허미",
+          "엘프 버디",
+          "눈사람 프로스티"
+        ],
+        "funFact": "다른 엘프들만큼 빨리 장난감을 만들지 못할 때 버디가 하는 말이에요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Jingle All the Way",
+      "en": "Arnold Schwarzenegger",
+      "fields": {
+        "name": "아널드 슈워제네거",
+        "clues": [
+          "영화에 출연하기 전에는 세계 챔피언 보디빌더였어요.",
+          "유치원에 간 사나이에서 어린아이들을 가르치는 잠복 경찰을 연기해요.",
+          "징글 올 더 웨이에서 다 팔린 장난감을 쫓는 아빠를 연기해요."
+        ],
+        "reveal": "터보맨 인형을 찾아다니는 하워드 랭스턴을 연기해요.",
+        "funFact": "2003년부터 2011년까지 캘리포니아 주지사이기도 했어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "The Santa Clause",
+      "en": "In The Santa Clause, how does Scott Calvin end up becoming the new Santa?",
+      "fields": {
+        "prompt": "산타 클로스에서 스콧 캘빈은 어떻게 새로운 산타가 될까요?",
+        "options": [
+          "대회에서 우승해요",
+          "마법 쿠키를 먹어요",
+          "마법 램프를 찾아요",
+          "산타의 옷을 입어요"
+        ],
+        "funFact": "제목의 “클로스(clause)”는 “조항”이라는 뜻으로, 산타의 주머니 속 카드에 아주 작은 글씨로 적힌 규칙이에요."
+      }
+    },
+    {
+      "type": "true_false",
+      "movie": "The Nightmare Before Christmas",
+      "en": "In The Nightmare Before Christmas, Jack Skellington is the Pumpkin King of Christmas Town.",
+      "fields": {
+        "statement": "크리스마스 악몽에서 잭 스켈링턴은 크리스마스타운의 호박 왕이에요.",
+        "funFact": "잭은 핼러윈타운을 다스려요. 그는 나무에 있는 문을 통해 크리스마스타운을 발견해요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Frosty the Snowman",
+      "en": "Which of these does Frosty the Snowman not have?",
+      "fields": {
+        "prompt": "다음 중 눈사람 프로스티에게 없는 것은 무엇일까요?",
+        "options": [
+          "옥수수 속대 파이프",
+          "단추 코",
+          "당근 코",
+          "석탄으로 만든 두 눈"
+        ],
+        "funFact": "노래에는 “옥수수 속대 파이프와 단추 코, 그리고 석탄으로 만든 두 눈”이라는 가사가 나와요."
+      }
+    },
+    {
+      "type": "mixed_up_title",
+      "movie": "ARTHUR CHRISTMAS",
+      "en": "ARTHUR CHRISTMAS",
+      "fields": {
+        "title": "아서 크리스마스",
+        "hint": "산타의 덜렁대는 둘째 아들이 멋지게 위기를 구해요",
+        "funFact": "월레스와 그로밋, 못말리는 어린양 숀을 만든 아드만 스튜디오에서 만들었어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "The Christmas Chronicles",
+      "en": "In The Christmas Chronicles, where does Santa end up singing a rock 'n' roll song with a band?",
+      "fields": {
+        "prompt": "크리스마스 연대기에서 산타는 어디에서 밴드와 함께 로큰롤 노래를 부르게 될까요?",
+        "options": [
+          "지붕 위",
+          "감옥 안",
+          "쇼핑몰",
+          "학교 무대"
+        ],
+        "funFact": "엘비스 프레슬리가 유명하게 만든 노래 “산타 클로스 이즈 백 인 타운”을 불러요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "The Muppet Christmas Carol",
+      "en": "Michael Caine",
+      "fields": {
+        "name": "마이클 케인",
+        "clues": [
+          "카 2에서 스파이 자동차 핀 맥미사일의 목소리를 맡았어요.",
+          "다크 나이트에서 배트맨의 충직한 집사 알프레드를 연기해요.",
+          "머펫 크리스마스 캐럴에서 스크루지를 연기해요."
+        ],
+        "reveal": "머펫 친구들과 함께 에베네저 스크루지를 연기해요.",
+        "funFact": "머펫들을 진짜 배우처럼 대하며 아주 진지하게 스크루지를 연기했어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Rudolph the Red-Nosed Reindeer",
+      "en": "In Rudolph the Red-Nosed Reindeer, where do the toys that nobody wants live?",
+      "fields": {
+        "prompt": "빨간 코 사슴 루돌프에서 아무도 원하지 않는 장난감들은 어디에 살까요?",
+        "options": [
+          "못난이 장난감 섬",
+          "토이랜드 산",
+          "잃어버린 장난감 호수",
+          "산타의 다락방"
+        ],
+        "funFact": "이 섬은 날개 달린 사자 문레이서 왕이 다스려요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "The Lion, the Witch and the Wardrobe",
+      "en": "🦁🧙‍♀️🚪❄️",
+      "fields": {
+        "answer": "나니아 연대기: 사자, 마녀 그리고 옷장",
+        "funFact": "하얀 마녀는 언제나 겨울이지만 크리스마스는 오지 않게 해요. 산타 할아버지가 돌아올 때까지요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Arthur Christmas",
+      "en": "In Arthur Christmas, what present does Arthur race around the world to deliver to little Gwen?",
+      "fields": {
+        "prompt": "아서 크리스마스에서 아서가 어린 그웬에게 전하려고 세계를 누비며 달려가는 선물은 무엇일까요?",
+        "options": [
+          "자전거",
+          "인형의 집",
+          "썰매",
+          "강아지"
+        ],
+        "funFact": "아서는 낡은 나무 썰매 에비를 타고, 할아버지 산타가 고삐를 잡아요."
+      }
+    },
+    {
+      "type": "true_false",
+      "movie": "Elf",
+      "en": "In Elf, Buddy is a real elf who was born at the North Pole.",
+      "fields": {
+        "statement": "엘프에서 버디는 북극에서 태어난 진짜 엘프예요.",
+        "funFact": "버디는 아기 때 산타의 선물 자루에 기어 들어가 엘프들 손에 자란 인간이에요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Jingle Jangle: A Christmas Journey",
+      "en": "In Jingle Jangle, what is the name of the little flying robot that Journey brings to life?",
+      "fields": {
+        "prompt": "징글 쟁글: 크리스마스 여행에서 저니가 되살리는 작은 하늘을 나는 로봇의 이름은 무엇일까요?",
+        "options": [
+          "버디 3000",
+          "스파키 500",
+          "로보 징글",
+          "팅커 2.0"
+        ],
+        "funFact": "그 로봇은 진심으로 믿는 사람 앞에서만 움직여요. 발명가 제로니쿠스 쟁글처럼요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Klaus",
+      "en": "J.K. Simmons",
+      "fields": {
+        "name": "J.K. 시몬스",
+        "clues": [
+          "쿵푸팬더 3에서 악당 카이의 목소리를 맡았어요.",
+          "클라우스에서 장난감 장인의 목소리를 맡았어요.",
+          "스파이더맨에서 툴툴대는 신문사 사장 J. 조나 제임슨을 연기해요."
+        ],
+        "reveal": "클라우스에서 나무꾼 클라우스의 목소리를 맡았어요.",
+        "funFact": "레드 원에서도 산타를 연기하고, TV에서는 노란색 M&M 캐릭터의 목소리도 맡아요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "A Charlie Brown Christmas",
+      "en": "I never thought it was such a bad little tree. It's not bad at all, really. Maybe it just needs a little love.",
+      "fields": {
+        "prompt": "난 이 작은 나무가 그렇게 나쁘다고 생각한 적 없어. 정말 나쁘지 않은걸. 그냥 사랑이 조금 필요한 거 아닐까?",
+        "options": [
+          "루시",
+          "찰리 브라운",
+          "스누피",
+          "라이너스"
+        ],
+        "funFact": "라이너스는 파란 담요로 작은 나무를 감싸서 세워 줘요."
+      }
+    },
+    {
+      "type": "finish_the_line",
+      "movie": "How the Grinch Stole Christmas",
+      "en": "Maybe Christmas doesn't come from a ____.",
+      "fields": {
+        "line": "어쩌면 크리스마스는 ____에서 오는 게 아닌지도 몰라.",
+        "answer": "가게",
+        "fullLine": "어쩌면 크리스마스는 가게에서 오는 게 아닌지도 몰라.",
+        "speaker": "그린치",
+        "funFact": "이걸 깨닫자마자 그린치의 작은 심장이 세 사이즈나 커져요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "Lady and the Tramp",
+      "en": "In Disney's Lady and the Tramp, how does puppy Lady arrive as a Christmas present?",
+      "fields": {
+        "prompt": "디즈니의 레이디와 트램프에서 강아지 레이디는 크리스마스 선물로 어떻게 도착할까요?",
+        "options": [
+          "양말 속에",
+          "모자 상자 속에",
+          "썰매 위에",
+          "소풍 바구니 속에"
+        ],
+        "funFact": "월트 디즈니는 실제로 아내에게 모자 상자에 담은 강아지를 선물한 적이 있고, 그 일이 이 장면의 영감이 됐어요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "The Star",
+      "en": "⭐🫏🐑🕊️",
+      "fields": {
+        "answer": "더 스타",
+        "funFact": "당나귀 보, 양 루스, 비둘기 데이브가 별을 따라 최초의 크리스마스로 가요."
+      }
+    },
+    {
+      "type": "mixed_up_title",
+      "movie": "NOELLE",
+      "en": "NOELLE",
+      "fields": {
+        "title": "노엘",
+        "hint": "산타의 딸이 크리스마스를 구해야 해요",
+        "funFact": "노엘은 2019년에 디즈니+를 위해 가장 먼저 만든 영화 중 하나예요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Noelle",
+      "en": "Anna Kendrick",
+      "fields": {
+        "name": "애나 켄드릭",
+        "clues": [
+          "노엘에서 산타의 딸을 연기해요.",
+          "피치 퍼펙트에서 “컵스” 노래를 불러요.",
+          "트롤에서 파피의 목소리를 맡아요."
+        ],
+        "reveal": "노엘 크링글을 연기하고, 트롤에서 파피 여왕의 목소리를 맡았어요.",
+        "funFact": "피치 퍼펙트의 “컵스” 노래는 실제로 라디오에서 큰 인기를 끌었어요."
+      }
+    },
+    {
+      "type": "true_false",
+      "movie": "The Santa Clause 2",
+      "en": "In The Santa Clause 2, Santa must find a Mrs. Claus or he will stop being Santa.",
+      "fields": {
+        "statement": "산타 클로스 2에서 산타는 산타 부인을 찾지 못하면 더는 산타로 있을 수 없어요.",
+        "funFact": "“미시즈 클로스” 조항이라는, 깨알 같은 글씨 속에 숨어 있던 또 하나의 규칙이에요."
+      }
+    },
+    {
+      "type": "finish_the_line",
+      "movie": "A Christmas Carol",
+      "en": "Bah, ____!",
+      "fields": {
+        "line": "흥, ____!",
+        "answer": "헛소리",
+        "fullLine": "흥, 헛소리!",
+        "speaker": "에베네저 스크루지",
+        "funFact": "영어 “humbug”는 헛소리나 속임수를 뜻하는 옛말이에요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "Miracle on 34th Street",
+      "en": "✨3️⃣4️⃣🛣️🎅",
+      "fields": {
+        "answer": "34번가의 기적",
+        "funFact": "이야기 속에서 우체국이 편지 자루를 법정에 실어 와서 크리스 크링글이 진짜 산타라는 걸 증명해요."
+      }
+    },
+    {
+      "type": "finish_the_line",
+      "movie": "The Santa Clause",
+      "en": "Merry Christmas to all, and to all a good ____!",
+      "fields": {
+        "line": "모두에게 메리 크리스마스, 그리고 모두 좋은 ____ 되세요!",
+        "answer": "밤",
+        "fullLine": "모두에게 메리 크리스마스, 그리고 모두 좋은 밤 되세요!",
+        "speaker": "산타클로스",
+        "funFact": "이 구절은 “크리스마스 전날 밤에”로 시작하는 1823년의 시에서 왔어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "How the Grinch Stole Christmas",
+      "en": "What is the name of the Grinch's loyal dog?",
+      "fields": {
+        "prompt": "그린치의 충직한 개 이름은 무엇일까요?",
+        "options": [
+          "렉스",
+          "제로",
+          "버디",
+          "맥스"
+        ],
+        "funFact": "1966년 만화에서 그린치는 맥스 머리에 뿔 하나를 묶어서 순록 역할을 시켜요."
+      }
+    },
+    {
+      "type": "mystery_star",
+      "movie": "Elf",
+      "en": "Will Ferrell",
+      "fields": {
+        "name": "윌 페럴",
+        "clues": [
+          "머리가 큰 파란색 악당 메가마인드의 목소리를 맡았어요.",
+          "레고 무비에서 로드 비즈니스를 연기해요.",
+          "크리스마스 영화 엘프에서 버디를 연기해요."
+        ],
+        "reveal": "엘프에서 엘프 버디를 연기해요.",
+        "funFact": "병원 장면에서 버디가 우물우물 먹는 솜뭉치는 사실 염색하지 않은 솜사탕이었어요."
+      }
+    },
+    {
+      "type": "multiple_choice",
+      "movie": "The Polar Express",
+      "en": "In The Polar Express, Santa lets the boy pick the first gift of Christmas. What does he choose?",
+      "fields": {
+        "prompt": "폴라 익스프레스에서 산타는 소년에게 올해 첫 번째 크리스마스 선물을 고르게 해요. 소년이 고른 것은 무엇일까요?",
+        "options": [
+          "장난감 기차",
+          "황금 티켓",
+          "은빛 썰매 방울",
+          "빨간 목도리"
+        ],
+        "funFact": "진심으로 믿는 사람만 방울 소리를 들을 수 있어요."
+      }
+    },
+    {
+      "type": "emoji",
+      "movie": "Frosty the Snowman",
+      "en": "⛄🎩🪄🎶",
+      "fields": {
+        "answer": "눈사람 프로스티",
+        "funFact": "1969년 만화는 진 오트리가 1950년에 처음 녹음한 히트곡에서 시작됐어요."
+      }
+    }
+  ]
+}
