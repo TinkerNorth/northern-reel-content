@@ -40,7 +40,10 @@ words, found by its type, English movie and English question text).
 and `build_bundle.py` runs it on every build. When an English question
 changes, the build stops until its translation matches, so no pack ships stale
 words. A mixed-up title's tiles are left to the app, which mixes the letters
-of the translated title itself, the same on every device.
+of the translated title itself, the same on every device. A translated pack
+gets its own copy of its pack's cover under a name that carries the language:
+the app loads a cover by its address, and a pack list with two packs that share
+one cover address has been seen to leave some covers blank.
 
 To add a language, add a folder named for its language tag with those three
 files, then run `python3 scripts/localize_packs.py` to add its packs to an

@@ -19,6 +19,8 @@ import argparse
 import copy
 import hashlib
 import json
+import re
+import shutil
 import sys
 from pathlib import Path
 
@@ -85,6 +87,18 @@ def file_manifest(output):
         if path != output / MANIFEST:
             files[path.relative_to(output).as_posix()] = hashlib.sha256(path.read_bytes()).hexdigest()
     return {"format": "tinkernorth-trivia-bundle-v1", "files": files}
+
+
+def own_cover(dist, cover, language):
+    """Copy a pack's cover under a name of its own and return the new address.
+
+    The app loads a cover by its address, and a pack list that shows two packs with one cover address
+    has been seen to leave some covers blank. A translated pack therefore gets its own copy of the
+    cover, named for its language.
+    """
+    own = re.sub(r"(-[0-9a-f]{16})?(\.\w+)$", lambda m: f"-{language}{m.group(1) or ''}{m.group(2)}", cover, count=1)
+    shutil.copyfile(dist / "v1" / cover, dist / "v1" / own)
+    return own
 
 
 def question_key(question, movie):
@@ -222,6 +236,7 @@ def apply(dist, localizations=LOCALIZATIONS):
                 questionCount=len(localized["questions"]),
                 language=language,
                 audience=entry_texts["audience"],
+                cover=own_cover(dist, entry["cover"], language),
                 updated=texts["updated"],
             )
             catalog["packs"].append(sibling)
